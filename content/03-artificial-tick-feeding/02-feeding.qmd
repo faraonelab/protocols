@@ -16,15 +16,14 @@ format:
 ::: callout-important
 ## Safety Requirements
 
--   Wear **gloves, lab coat, and safety goggles** at all times.
--   Treat bovine blood as **potentially biohazardous material**.
--   Handle blood inside a **Class II biological safety cabinet**.
--   Disinfect working surfaces before and after use with **70%
-    ethanol**.
--   Dispose of biological waste according to **institutional biosafety
-    regulations**.
--   When preparing membranes with **hexane or silicone reagents**, work
-    inside a **chemical fume hood**.
+- Wear **gloves, lab coat, and safety goggles** at all times.
+- Treat bovine blood as **potentially biohazardous material**.
+- Handle blood inside a **Class II biological safety cabinet**.
+- Disinfect working surfaces before and after use with **70% ethanol**.
+- Dispose of biological waste according to **institutional biosafety
+  regulations**.
+- When preparing membranes with **hexane or silicone reagents**, work
+  inside a **chemical fume hood**.
 :::
 
 # Purpose
@@ -36,10 +35,10 @@ blood**.
 Artificial feeding systems allow ticks to feed **without live vertebrate
 hosts**, enabling controlled experimental studies of:
 
--   tick physiology
--   pathogen transmission
--   toxicological exposure
--   host–vector interactions
+- tick physiology
+- pathogen transmission
+- toxicological exposure
+- host–vector interactions
 
 Artificial feeding systems have been successfully used to feed **all
 life stages of *Ixodes scapularis*** and can be adapted to other species
@@ -50,32 +49,32 @@ with minor adjustments to membrane thickness and chamber design
 
 This protocol applies to laboratory experiments involving:
 
--   **artificial membrane feeding of hard ticks (Ixodidae)**
+- **artificial membrane feeding of hard ticks (Ixodidae)**
 
 The system is suitable for species such as:
 
--   *Ixodes scapularis*
--   *Dermacentor variabilis*
--   other ixodid ticks
+- *Ixodes scapularis*
+- *Dermacentor variabilis*
+- other ixodid ticks
 
 # Roles and Responsibilities
 
 ### Principal Investigator
 
--   Ensures the protocol follows laboratory biosafety and experimental
-    standards.
--   Approves revisions to the SOP.
+- Ensures the protocol follows laboratory biosafety and experimental
+  standards.
+- Approves revisions to the SOP.
 
 ### Laboratory Personnel
 
--   Prepare feeding chambers and membranes.
--   Maintain sterile technique when handling blood.
--   Record feeding conditions and outcomes.
+- Prepare feeding chambers and membranes.
+- Maintain sterile technique when handling blood.
+- Record feeding conditions and outcomes.
 
 ### Laboratory Manager
 
--   Maintains required equipment and reagents.
--   Ensures proper functioning of incubators and water baths.
+- Maintains required equipment and reagents.
+- Ensures proper functioning of incubators and water baths.
 
 # Definitions
 
@@ -99,42 +98,42 @@ avoid contamination.
 
 ## Feeding chamber components
 
--   Polycarbonate feeding chambers
--   Rubber O-rings
--   Silicone (Ecoflex 00-10 or 00-50 hardness)
--   Silicone adhesive (Mold Star 30)
+- Polycarbonate feeding chambers
+- Rubber O-rings
+- Silicone (Ecoflex 00-10 or 00-50 hardness)
+- Silicone adhesive (Mold Star 30)
 
 ## Membrane preparation
 
--   Rayon lens paper
--   Plastic wrap
--   Hexane
--   Tape
--   Squeegee
+- Rayon lens paper
+- Plastic wrap
+- Hexane
+- Tape
+- Squeegee
 
 ## Blood and supplements
 
--   Defibrinated bovine blood
--   D-glucose
--   ATP solution (3 mM)
--   Penicillin/streptomycin/fungizone
+- Defibrinated bovine blood
+- D-glucose
+- ATP solution (3 mM)
+- Penicillin/streptomycin/fungizone
 
 ## Laboratory supplies
 
--   6-well tissue culture plates
--   Serological pipettes
--   Sterile pipette tips
--   Sterile PBS
--   Parafilm
--   Autoclaved filter paper
+- 6-well tissue culture plates
+- Serological pipettes
+- Sterile pipette tips
+- Sterile PBS
+- Parafilm
+- Autoclaved filter paper
 
 ## Equipment
 
--   Biological safety cabinet
--   Water bath (34–36 °C)
--   Refrigerator (4 °C)
--   Micrometer
--   Autoclave
+- Biological safety cabinet
+- Water bath (34–36 °C)
+- Refrigerator (4 °C)
+- Micrometer
+- Autoclave
 
 # Procedure
 
@@ -148,9 +147,9 @@ avoid contamination.
 
 4.  Prepare silicone mixture:
 
-    -   combine equal volumes of silicone A and B (5 mL each)
-    -   add **hexane** (2 mL)
-    -   mix until homogeneous
+    - combine equal volumes of silicone A and B (5 mL each)
+    - add **hexane** (2 mL)
+    - mix until homogeneous
 
 5.  Spread the silicone mixture across the lens paper using a
     **squeegee**. Make sure to remove the excess of silicone using a
@@ -219,9 +218,9 @@ reducing condensation and improving membrane self-sealing.
 
 2.  Supplement blood with:
 
-    -   **2 g/L glucose**
-    -   **5 µL of 3 mM ATP per 5 mL blood**
-    -   **50 µL penicillin/streptomycin/fungizone per 5 mL blood**
+    - **2 g/L glucose**
+    - **5 µL of 3 mM ATP per 5 mL blood**
+    - **50 µL penicillin/streptomycin/fungizone per 5 mL blood**
 
 3.  Warm blood to **36 °C** before feeding.
 
@@ -262,8 +261,8 @@ Continue until ticks detach from the membrane.
 
 If fungal contamination appears:
 
--   treat membranes with **nystatin solution**
--   repeat treatment every **2–3 days**
+- treat membranes with **nystatin solution**
+- repeat treatment every **2–3 days**
 :::
 
 # Expected outcomes
@@ -278,9 +277,9 @@ Typical feeding durations:
 
 Successful feeding results in:
 
--   engorged ticks detaching from the membrane
--   immature ticks molting to the next life stage
--   adult females producing egg masses
+- engorged ticks detaching from the membrane
+- immature ticks molting to the next life stage
+- adult females producing egg masses
 
 # Revision History
 
