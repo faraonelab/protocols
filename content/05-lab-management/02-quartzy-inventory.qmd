@@ -1,0 +1,270 @@
+---
+title: "SOP: Chemical and consumable inventory in Quartzy"
+author: Faraone Lab
+date: "2026-12-17"
+version: 1.0
+---
+
+::: callout-important
+## Safety Requirements
+
+- The inventory is a **safety document**, not just a shopping list. Emergency
+  responders, the Acadia EHS office and WHMIS inspections rely on it to know what
+  chemicals are in the lab and where.
+- Every chemical in Quartzy must have its **Safety Data Sheet (SDS)** attached, and
+  a paper copy in the Lab Safety Binder.
+- Never put a chemical on a shelf before it has been received in Quartzy and its
+  SDS is on file.
+:::
+
+# Purpose
+
+This SOP defines how the Faraone Lab records, orders and tracks chemicals, reagents,
+kits and consumables in **Quartzy**, so that:
+
+- anyone can find out in seconds whether we have a reagent, how much, and where
+- nothing runs out mid-experiment
+- every chemical in the lab is traceable, with an SDS and an expiry date
+- ordering, receiving and the budget are recorded in one place
+- the lab passes a WHMIS or EHS inspection without a scramble
+
+# Scope
+
+Applies to all lab members and to everything consumable:
+
+| In scope | Out of scope |
+|---|---|
+| Chemicals and solvents | Instruments and major equipment → the [equipment register](../02-equipments/01-index.qmd) |
+| Molecular biology kits and enzymes | Tick specimens, DNA extracts and client samples → [SENAITE LIMS](../06-lims/01-overview.qmd) |
+| Primers and probes | Office supplies |
+| Plasticware and consumables | |
+| Blood, media and buffers purchased ready-made | |
+| Lab-made stock solutions worth tracking | |
+
+# Roles and responsibilities
+
+**Principal Investigator (Dr. Nicoletta Faraone)**
+: Approves purchase requests and the budget. Owns the Quartzy lab group.
+
+**Laboratory Manager (Luis Anholeto)**
+: Quartzy Lab Admin. Maintains item types, custom fields, locations and
+  minimum-stock levels. Reviews and places orders. Runs the quarterly audit.
+
+**Laboratory personnel**
+: Submit requests in Quartzy rather than asking verbally. Update the quantity
+  **every time** they take or open something. Flag low stock and expired material.
+  Attach the SDS for anything new.
+
+# Definitions
+
+**Item**
+: A product in the inventory, e.g. "GoTaq Green Master Mix (2×), Promega M7123".
+
+**Instance**
+: One physical unit of an item, with its own serial number, lot, expiry and location.
+  Five bottles of ethanol are one item with five instances.
+
+**Request**
+: An order a lab member asks for. It moves Requested → Approved → Ordered →
+  Received → Inventory.
+
+**Minimum quantity**
+: The level at which Quartzy flags an item as low so it can be reordered before it
+  runs out.
+
+**Location**
+: Where the item physically lives, in our naming scheme (below).
+
+# How our Quartzy is set up
+
+## Item types
+
+| Type | Covers | Key fields |
+|---|---|---|
+| Chemical | Solvents, salts, acids, bases, stains | CAS number, grade, hazard class, SDS |
+| Kit | Extraction and qPCR kits | Catalogue no., lot, number of reactions left, storage temperature |
+| Enzyme / master mix | Polymerases, master mixes | Lot, storage temperature, freeze-thaw count |
+| Oligo | Primers and probes | Sequence, Tm, concentration, project |
+| Consumable | Tubes, tips, plates, films, gloves | Catalogue no., units per pack |
+| Biological | Blood, controls, reference DNA | Lot, supplier, expiry, biosafety note |
+
+## Location naming
+
+Use exactly this format so that searching and filtering work:
+
+```
+<Room> / <Unit> / <Shelf or drawer> / <Position>
+```
+
+Examples:
+
+- `INN250 / Freezer -80 / Shelf 2 / Rack C` — enzymes, master mixes, control DNA
+- `INN250 / Freezer -20 / Drawer 1` — primers, ATP aliquots, antibiotic stocks
+- `INN248 / Fridge / Shelf 2` — blood aliquots, glucose stock, kit buffers
+- `INN250 / Flammables cabinet` — ethanol, isopropanol, hexane
+- `INN250 / Corrosives cabinet` — acids, bases, bleach stock
+- `INN250 / Bench A / Cupboard 1` — room-temperature consumables
+
+::: callout-warning
+## Hexane, ethanol and isopropanol
+
+Flammable solvents are stored in the flammables cabinet and nowhere else. Record the
+**total volume on site** in Quartzy: fire-code limits are per room, and the
+inventory is how we demonstrate we are within them.
+:::
+
+## Required custom fields for chemicals
+
+| Field | Why |
+|---|---|
+| CAS number | Unambiguous identification for EHS and emergency response |
+| Hazard class (WHMIS pictograms) | Storage segregation and risk assessment |
+| SDS attachment | Legally required to be accessible to every worker |
+| Date received | Shelf-life tracking |
+| Date opened | Many reagents' clock starts at opening, not at receipt |
+| Expiry date | Quartzy can report on what is expiring |
+| Minimum quantity | Triggers reorder before stock-out |
+| Owner / project / grant | Cost allocation |
+
+# Procedure
+
+## 1. Requesting something
+
+1. Search Quartzy first. If we already have it, take it from stock and update the
+   quantity — do not order a duplicate.
+2. If it is not in stock, create a **Request**. Fill in: product name, supplier,
+   catalogue number, size, quantity, price, URL, and the project or grant.
+3. Add a note if it is urgent and say what is blocked without it.
+4. Submit. Do not email or verbally ask for an order: requests that are not in
+   Quartzy do not get tracked.
+
+## 2. Approving and ordering (Lab Manager)
+
+1. Review the queue weekly, and daily for anything marked urgent.
+2. Check the catalogue number and size against the supplier site, confirm the budget
+   line, then approve.
+3. Place the order and set the status to **Ordered** with the PO number and the
+   expected delivery date.
+
+## 3. Receiving
+
+Whoever opens the box does this, the same day:
+
+1. Check the contents against the packing slip. Report shortages or damage at once.
+2. In Quartzy, mark the request **Received**. It moves into the Inventory.
+3. Complete, for each instance: **lot number**, **expiry date**, **date received**,
+   **location**, and quantity.
+4. **Attach the SDS** for any new chemical, and file a paper copy in the Lab Safety
+   Binder.
+5. Write the **date received** and your initials on the physical container with a
+   marker.
+6. Put it away in the location recorded in Quartzy. Cold-chain items go away first.
+
+::: callout-important
+## Cold chain
+
+Kits and enzymes that arrive on dry ice go into the freezer **immediately**, before
+you finish the paperwork. Then record it. If a shipment arrived warm, photograph it,
+quarantine it, and tell the lab manager before using it.
+:::
+
+## 4. Using and updating
+
+1. Take what you need and **update the quantity in Quartzy the same day** — from
+   your phone at the bench is fine.
+2. When you open a new container, record the **date opened**.
+3. When you take the last one, set the quantity to zero and submit a request. Do not
+   leave an empty box on the shelf as the only signal.
+4. For kits, record how many reactions are left rather than "1 kit".
+5. For enzymes and panels, record the **freeze-thaw count**. The TrueMark panels
+   tolerate **≤ 5 freeze-thaw cycles**; GoTaq and master mixes degrade with repeated
+   thawing.
+
+## 5. Lab-made stock solutions
+
+Stocks we prepare ourselves are tracked too. Add them as items with the preparation
+date, the preparer's initials and the shelf life:
+
+| Stock | Storage | Shelf life |
+|---|---|---|
+| Glucose 100 mg/mL in PBS | 4 °C | 1–2 weeks |
+| ATP 3 mM in PBS | −20 °C, aliquoted | 3–6 months |
+| Penicillin/streptomycin/fungizone 100× | −20 °C | per supplier |
+| 5% sodium hypochlorite working solution | Room temperature | **Same day — make fresh** |
+| 20× SB buffer, 50× TAE | Room temperature | Until turbid or precipitated |
+| 1 mM Tris-HCl pH 7.0 | 4 °C | 6 months |
+
+Label every container with: name, concentration, solvent, date prepared, preparer's
+initials and expiry.
+
+## 6. Minimum stock levels
+
+Set a minimum quantity on everything we cannot be without. Quartzy flags items below
+it and can create an automatic request.
+
+Set minimums at least on: GoTaq Green Master Mix, TaqPath DuraPlex master mix,
+TrueMark panels, MagMAX CORE and MagMAX Prime kits, proteinase K, nuclease-free
+water, 100 bp ladder, SYBR Safe, agarose, ethanol, isopropanol, 70% ethanol,
+nitrile gloves, filter tips (all sizes), 1.5/2.0 mL tubes, bead-beating tubes and
+beads, MicroAmp optical plates and adhesive film, KingFisher combs and elution strips.
+
+Set the minimum to cover the **supplier's lead time plus two weeks**. Kits shipped
+from the US can take longer than you expect at the border.
+
+## 7. Quarterly audit
+
+Once a quarter the lab manager runs a physical audit with one other lab member:
+
+1. Export the inventory from Quartzy to Excel.
+2. Walk each location and check what is actually there against the export.
+3. Correct quantities and locations in Quartzy.
+4. Pull everything **expired** or degraded; dispose of it per the hazardous waste
+   procedure and remove it from the inventory.
+5. Check that every chemical has a legible label and an SDS on file.
+6. Review minimum levels against what we actually used in the quarter and adjust.
+7. Note the audit date and who did it.
+
+## 8. Leaving the lab
+
+Before anyone leaves: label or dispose of everything you own, hand over your items to
+a named person in Quartzy, and make sure nothing is left unidentified in a freezer.
+
+# Rules in one page
+
+| Do | Do not |
+|---|---|
+| Search Quartzy before ordering | Order a duplicate because looking felt slow |
+| Update the quantity the day you use something | Update "later" |
+| Record lot, expiry and location on receipt | Shelve a box and record it tomorrow |
+| Attach the SDS before the chemical goes on the shelf | Accept a chemical with no SDS |
+| Write date received and date opened on the container | Rely on memory for an open date |
+| Request in Quartzy | Ask verbally or by email |
+| Report low stock when you notice it | Take the last one silently |
+
+# Related
+
+- [Equipment register](../02-equipments/01-index.qmd) — instruments are tracked separately
+- [Welcome to the lab](../general_welcome.qmd) — SDS, hazardous waste and the Lab Safety Binder
+- [CTRIC LIMS](../06-lims/01-overview.qmd) — client samples and specimens are tracked in SENAITE, not Quartzy
+
+# Quartzy resources
+
+- [Quartzy Support — Inventory Module](https://support.quartzy.com/hc/en-us/categories/200151663-Inventory-Module)
+- [Add items to the inventory](https://support.quartzy.com/hc/en-us/articles/234440408)
+- [Import an inventory via Excel](https://support.quartzy.com/hc/en-us/articles/234448288)
+- [Inventory types and custom fields](https://support.quartzy.com/hc/en-us/articles/234451008)
+- [Edit item instances in bulk using Excel](https://support.quartzy.com/hc/en-us/articles/35739193825819-Edit-item-instances-in-bulk-using-Excel)
+- [Request items from the inventory](https://support.quartzy.com/hc/en-us/articles/233073108)
+- [Webinar: inventory best practices](https://support.quartzy.com/hc/en-us/articles/10591538209179)
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial SOP |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

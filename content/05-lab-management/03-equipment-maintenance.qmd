@@ -1,0 +1,122 @@
+---
+title: "SOP: Equipment maintenance, logs and training records"
+author: Faraone Lab
+date: "2026-12-17"
+version: 1.0
+---
+
+# Purpose
+
+To make sure every instrument is maintained, calibrated and used only by trained
+people, and that we can show when and by whom any piece of data was generated.
+
+# Scope
+
+All equipment in the [CTRIC register](../02-equipments/01-index.qmd), plus the
+shared departmental instruments we use.
+
+# The three records
+
+## 1. The equipment register
+
+The master spreadsheet, maintained by the lab manager. For each machine it holds:
+machine ID, asset tag, name, category, brand, model, serial, location, status,
+criticality, purchase date, warranty expiry, last and next maintenance, last and
+next calibration, responsible person, backup owner, vendor service contact, linked
+consumables, SOP link, manual link, QR URL, and the purchase order.
+
+Update it whenever anything changes: a service visit, a move to another room, a
+change of owner, a fault, or a disposal.
+
+## 2. The instrument log
+
+A paper log beside each major instrument. **Every use gets a line**: date, your
+name, what you ran, the settings, and anything unusual. For instruments with
+consumable-use limits (the QuantStudio 5 compression pads, for example) the log is
+also where the use count lives.
+
+The log is the first thing anyone reads when a result looks wrong, so write in it
+even when nothing went wrong.
+
+## 3. The training record
+
+One sheet per instrument listing who has been trained, by whom, and on what date.
+Nobody operates an instrument alone until that line exists.
+
+Training for a new lab member covers: what the instrument does, the safety points on
+its page here, start-up and shut-down, one supervised run, the maintenance tasks
+expected of the user, and how to report a fault.
+
+# Maintenance schedule at a glance
+
+| Instrument | User task, every use | Periodic | Annual |
+|---|---|---|---|
+| [−80 °C freezer](../02-equipments/02-cold-storage.qmd) | Read and log the temperature daily | Filter weekly; de-ice monthly | Vendor service, temperature verification |
+| [Bead Mill 24](../02-equipments/03-bead-mill.qmd) | Wipe chamber, check for leaked tubes | Gasket and latch weekly | Vendor service, speed/timer check |
+| [KingFisher Duo Prime](../02-equipments/04-kingfisher-duo-prime.qmd) | Wipe interior and magnet housing | Comb holder monthly | Vendor preventive maintenance |
+| [QuantStudio 5](../02-equipments/05-quantstudio5.qmd) | Wipe exterior, check block | Clean block monthly; background calibration 6-monthly | Full calibration and vendor PM |
+| [VeritiPro](../02-equipments/06-veritipro.qmd) | Check nothing left in the block | Clean wells weekly | Vendor PM, block temperature verification |
+| [NanoDrop Ultra](../02-equipments/07-nanodrop.qmd) | Wipe both pedestals | Performance verification every 6 months | Vendor service |
+| [iBright CL750](../02-equipments/08-ibright.qmd) | Wipe the tray | Clean tray glass weekly; archive images monthly | Vendor service |
+| [Power supply and tanks](../02-equipments/09-electrophoresis.qmd) | Check leads, rinse tanks | Electrodes monthly | Electrical safety inspection |
+| [Stereomicroscope](../02-equipments/10-stereomicroscope.qmd) | Wipe stage, replace dust cover | Optics monthly | Service if zoom is stiff |
+| [Centrifuges and sealer](../02-equipments/11-plate-handling.qmd) | Wipe rotor and chamber | Inspect rotors monthly | Service and speed verification |
+| [Biosafety cabinet](../02-equipments/13-biosafety-cabinet.qmd) | Wipe before and after; check airflow gauge | Clean UV lamp 6-monthly | **Certification to NSF/ANSI 49** |
+| [Autoclave](../02-equipments/14-autoclave.qmd) | Log the cycle; read indicators | **Biological indicator monthly**; descale 6-monthly | Vendor service and pressure vessel inspection |
+| [Environmental chambers](../02-equipments/15-environmental-chambers.qmd) | Log temperature and humidity daily | Clean monthly; verify sensors 6-monthly | Vendor service |
+| [Benchtop equipment](../02-equipments/12-benchtop-equipment.qmd) | Wipe after use | Water baths monthly; pH calibration per session | Balance external calibration |
+
+::: callout-warning
+## Status in December 2026
+
+Most CTRIC instruments were purchased in December 2025, with the first service and
+calibration due June 2026. Several are flagged **Overdue**. Before generating data
+for a client report, confirm the instrument's calibration status.
+:::
+
+# Procedure
+
+## Scheduling
+
+1. The lab manager reviews the register **monthly** and books anything due within
+   60 days.
+2. Vendor visits are booked with the service contacts on file.
+3. After a visit, record the date, what was done, the report number, and set the
+   next due date.
+4. Put a dated calibration sticker on the instrument.
+
+## When something breaks
+
+1. Stop using it. Put a dated **OUT OF SERVICE** sign on it with your name.
+2. Tell the lab manager the same day.
+3. Write in the instrument log: what you were doing, the exact error message, and
+   which samples were in progress.
+4. Do not attempt a repair.
+5. Assess the data: if client samples were affected, follow the retest and
+   invalidation rules in the [LIMS guide](../06-lims/05-retests-and-problems.qmd),
+   and tell the lab manager before anything is reported.
+6. When it is fixed, record the fix in the register and the log, and remove the sign.
+
+## Moving or retiring equipment
+
+- A move between rooms is recorded in the register the same day.
+- Before disposal or transfer, decontaminate the instrument and complete a
+  decontamination declaration. Set its status to Retired in the register; do not
+  delete the row — the history matters.
+
+# Related
+
+- [Equipment register and manuals](../02-equipments/01-index.qmd)
+- [Chemical inventory SOP](02-quartzy-inventory.qmd)
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial SOP |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

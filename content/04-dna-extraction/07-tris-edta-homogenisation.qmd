@@ -1,0 +1,130 @@
+---
+title: "Tris-EDTA homogenisation of ticks for macromolecules and DNA"
+author: Faraone Lab
+date: "2026-12-17"
+version: 1.0
+---
+
+::: callout-important
+## Safety Requirements
+
+- Lab coat, nitrile gloves and safety glasses.
+- Triton X-100 is an irritant: avoid skin and eye contact.
+- All tick handling and homogenisation in the
+  [biosafety cabinet](../02-equipments/13-biosafety-cabinet.qmd); treat ticks as
+  potentially infectious.
+- Bead-mill tubes can leak or burst. Use screw-cap tubes with O-rings and check the
+  caps before each burst — see the
+  [Bead Mill 24 page](../02-equipments/03-bead-mill.qmd).
+:::
+
+# Purpose
+
+A single homogenate from one tick (or a pool of five) that can be split for **lipid,
+protein, carbohydrate and DNA** work. Use this when the question is the tick's own
+biochemistry — physiology, nutritional state, feeding studies — rather than pathogen
+detection.
+
+For pathogen detection use the
+[MagMAX CORE extraction](02-dna-extraction.qmd) or the
+[MagMAX Prime Viral/Pathogen extraction](08-magmax-viral-pathogen.qmd) instead: the
+Tris-EDTA homogenate is not a purified nucleic acid preparation and is not suitable
+for the TrueMark panels.
+
+# Materials and equipment
+
+## Homogenising buffer
+
+| Component | Final concentration |
+|---|---|
+| Tris, pH 7.5 | 10 mM |
+| EDTA | 1 mM |
+| Triton X-100 | 0.2 % |
+
+Make up in nuclease-free water, adjust the pH with the
+[pH meter](../02-equipments/12-benchtop-equipment.qmd), filter-sterilise and store at
+4 °C. Label with the date; see the shelf-life table in the
+[Quartzy inventory SOP](../05-lab-management/02-quartzy-inventory.qmd).
+
+## Consumables
+
+- 2.0 mm zirconium beads
+- Screw-cap bead tubes, 2 mL
+- Analytical balance
+- Microcentrifuge tubes for the aliquots
+
+## Equipment
+
+- [Fisherbrand Bead Mill 24](../02-equipments/03-bead-mill.qmd)
+- Refrigerated microcentrifuge (4 °C)
+- [Dry bath or water bath](../02-equipments/12-benchtop-equipment.qmd) at 55 °C and 97 °C
+- [Stereomicroscope](../02-equipments/10-stereomicroscope.qmd) for identification first
+
+# Procedure
+
+1. **Identify** the tick and record life stage, sex and species before homogenising —
+   see [Tick identification and surface decontamination](01-tick-ID-decontamination.qmd).
+   This is the last chance to do it.
+2. **Weigh** the tick, individually or as a pool of five per replicate. Record the
+   mass.
+3. **Add buffer at 250× the tick mass by volume**: for a 2 mg tick, add 500 µL of
+   homogenising buffer.
+4. Add **2.0 mm zirconium beads** and homogenise at **4 m/s for 1.5 min** in the bead
+   mill.
+5. **Aliquot 150 µL of the raw homogenate** for lipid extraction. Do this before
+   centrifugation — lipids partition with the debris.
+6. **Centrifuge** the remaining homogenate at **3,000 × g, 4 °C, 10 min** to pellet
+   the debris.
+7. **Aliquot 100 µL of the supernatant for DNA extraction**; keep the rest for
+   carbohydrate and protein assays.
+8. **DNA fraction**: incubate at **55 °C**, then **97 °C**, centrifuge at high speed
+   (≈ 12,000 rpm) and keep the supernatant for quality inspection.
+9. Check concentration and purity on the [NanoDrop](../02-equipments/07-nanodrop.qmd):
+   A260/A280 ≥ 1.8, A260/A230 ≥ 1.5.
+10. Store the aliquots at −80 °C and record the positions — see
+    [cold storage](../02-equipments/02-cold-storage.qmd) and
+    [LIMS storage](../06-lims/03-samples-and-storage.qmd).
+
+::: callout-warning
+## Incubation times to be confirmed
+
+The source protocol gives the 55 °C and 97 °C incubations without durations. Record
+the times you use in the lab notebook, and update this page once the lab has settled
+on them.
+:::
+
+# Notes
+
+- Keep everything on ice between steps; the homogenate contains active proteases and
+  lipases.
+- Freeze–thaw degrades the lipid and protein fractions. Aliquot so each assay gets its
+  own tube.
+- 4 m/s for 1.5 min is gentler than the pathogen-extraction settings on purpose: it
+  disrupts the tick without shearing macromolecules excessively.
+
+# Troubleshooting
+
+| Problem | Likely cause | Action |
+|---|---|---|
+| Visible intact tick fragments after milling | Too little buffer, or too few beads | Add beads, repeat the burst; keep the 250× volume ratio |
+| Tube leaked in the mill | Cap not tightened, or no O-ring | Decontaminate the chamber, use screw-cap tubes with O-rings |
+| Very low DNA yield | Mass too small for the dilution, or supernatant taken with debris | Pool five ticks per replicate; take the supernatant carefully |
+| Low A260/A230 | Triton X-100 carry-over | Expected with this buffer; clean up before any downstream enzymology |
+
+# Related protocols
+
+- [Tick identification and surface decontamination](01-tick-ID-decontamination.qmd)
+- [DNA/RNA extraction for pathogen detection](02-dna-extraction.qmd)
+- [Artificial tick feeding](../03-artificial-tick-feeding/02-feeding.qmd)
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial protocol from the lab's homogenising-buffer method |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

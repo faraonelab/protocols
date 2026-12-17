@@ -1,0 +1,114 @@
+---
+title: "Environmental chambers (CTRIC-ENV-002 and CTRIC-ENV-003)"
+author: Faraone Lab
+date: last-modified
+---
+
+::: callout-important
+## Safety Requirements
+
+- The **Heratherm light chamber is in the containment room**. Follow the containment
+  room's entry and exit procedure: all tick containers must be sealed and
+  double-contained before they go in, and nothing leaves without being checked.
+- Ticks escape. Every container holding live ticks must be escape-proof: sealed with
+  Parafilm or a mesh lid, inside a secondary container with a barrier of
+  double-sided tape or Fluon around its rim.
+- Do not stare into the light modules of the light chamber at close range.
+- Switch off and unplug before cleaning the interior.
+:::
+
+# The two chambers
+
+| | Heratherm light chamber | Environmental chamber |
+|---|---|---|
+| Machine ID | CTRIC-ENV-002 | CTRIC-ENV-003 |
+| Asset tag | CTRIC-029 | CTRIC-030 |
+| Model / serial | Thermo Scientific ELG750 / 300673524 | Canden IRC20 / CP-24-THL-10 |
+| Capacity | 750 L, glass door | — |
+| Room | INN 250 **containment room** | INN 250 |
+| Criticality | High | High |
+
+# What they are for
+
+Both chambers hold ticks and tick life stages under controlled temperature, humidity
+and photoperiod: colony maintenance between feeds, moulting of engorged immatures,
+oviposition by engorged females, and acclimatising ticks before a behavioural assay.
+
+# Standard conditions
+
+| Parameter | Typical setting | Notes |
+|---|---|---|
+| Temperature | **22–25 °C** for colony maintenance | Confirm the value for your specific experiment against the protocol |
+| Relative humidity | **85–95%** for *Ixodes scapularis* | The single most important variable. Ticks desiccate and die quickly below this |
+| Photoperiod | **16 h light : 8 h dark** | Matches the feeding system's cycle |
+
+::: callout-warning
+## Humidity is what kills ticks
+
+In our first *Ixodes scapularis* feeding trial, engorged females died without laying
+eggs because the chambers were too warm and too dry. If a chamber has no active
+humidity control, use saturated salt solutions (for example saturated KNO₃ or K₂SO₄
+in an open dish, or distilled water with a wick) inside sealed containers to hold the
+relative humidity, and verify it with an independent hygrometer placed with the
+ticks — not with the chamber's own display.
+:::
+
+# Operating procedure
+
+1. Set the temperature and, where available, humidity and the light programme.
+   Allow the chamber to stabilise overnight before putting ticks in.
+2. Place an independent **thermometer and hygrometer** on the same shelf as the ticks
+   and record readings on the log sheet every working day.
+3. Label every container: species, life stage, number, origin, date placed in, and
+   the owner's name.
+4. Keep an inventory sheet on the chamber door listing what is inside and who owns it.
+5. Open the door as briefly as possible: each opening resets the humidity for hours.
+6. Check live ticks at least **weekly**. Record mortality, moulting and oviposition.
+
+# Maintenance
+
+| Interval | Task |
+|---|---|
+| Daily (working days) | Record temperature and humidity from the independent instruments; check the chamber display for alarms |
+| Weekly | Top up humidity reservoirs or salt solutions; check containers for escapees and damage |
+| Monthly | Clean shelves and interior with 70% ethanol; check the door seal |
+| Every 6 months | Verify the temperature display against a calibrated thermometer; clean the light modules |
+| Annually | Vendor service; replace worn door gaskets |
+
+::: callout-note
+## Light modules
+
+The Heratherm ELG750 is supplied **without light modules**. Note which modules are
+installed here, their spectrum and their replacement interval, so the photoperiod
+programme can be reproduced after a lamp change.
+:::
+
+# Troubleshooting
+
+| Problem | Likely cause | What to do |
+|---|---|---|
+| Humidity too low | Reservoir dry, door opened too often, seal leaking | Refill; cluster your work so the door opens less; check the seal |
+| Condensation on surfaces | Humidity too high, or a cold spot | Lower the set point slightly; move containers away from the wall |
+| Temperature overshoots | Overloaded chamber, blocked airflow | Leave space between containers; do not block the fan |
+| Ticks dying or desiccated | Low humidity, temperature too high | Verify with independent instruments, not the display; correct and record the incident |
+| Mould in containers | Humidity high with poor ventilation | Replace containers; add ventilation; for feeding membranes treat with nystatin every 2–3 days |
+| Display alarm | Sensor or control fault | Move ticks to the other chamber, tag out of service, call the vendor |
+
+# Manufacturer resources
+
+- [Heratherm environmental chamber operating instructions (Thermo Fisher knowledge base)](https://knowledge1.thermofisher.com/Lab_Equipment/Microbiological_Incubators_and_Environmental_Chambers/Environmental_Chambers/Environmental_Chambers_Operator_Manuals/Heratherm_Enviornmental_Chamber_Operating_Instructions_Manual)
+- [Heratherm Light Chamber 750 L, ELG750 — product page](https://www.thermofisher.com/order/catalog/product/ELG750)
+- [Heratherm environmental chambers brochure (PDF)](https://assets.thermofisher.com/TFS-Assets/LPD/brochures/heratherm-environmental-chambers-brochure%20.pdf)
+- Canden IRC20: request the manual from the supplier with serial CP-24-THL-10.
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial equipment SOP |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

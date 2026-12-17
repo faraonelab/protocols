@@ -1,0 +1,34 @@
+---
+title: Lab management
+author: Faraone Lab
+date: last-modified
+---
+
+# What is in this section
+
+The procedures that keep the lab running, as distinct from the bench protocols.
+
+| SOP | What it covers |
+|---|---|
+| [Chemical and consumable inventory in Quartzy](02-quartzy-inventory.qmd) | Ordering, receiving, tracking and auditing everything consumable |
+| [Equipment maintenance and logs](03-equipment-maintenance.qmd) | Maintenance schedules, instrument logs, training records, fault reporting |
+
+Related:
+
+- [Welcome to the lab](../general_welcome.qmd) — onboarding, safety, hazardous waste
+- [Equipment register](../02-equipments/01-index.qmd) — the instruments themselves
+- [CTRIC LIMS](../06-lims/01-overview.qmd) — client samples, results and reports
+
+# Who does what
+
+| Role | Person | Responsibility |
+|---|---|---|
+| Principal Investigator | Dr. Nicoletta Faraone | Approves SOPs and purchases; overall responsibility for safety and data |
+| Laboratory Manager | Luis Anholeto | Equipment, inventory, LIMS administration, training records, result verification and publishing |
+| Laboratory personnel | All lab members | Follow the SOPs, keep records current, report problems the day they happen |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

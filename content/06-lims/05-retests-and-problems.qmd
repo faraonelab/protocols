@@ -1,0 +1,110 @@
+---
+title: "LIMS: retests, rejections and troubleshooting"
+author: Faraone Lab
+date: "2026-12-17"
+version: 1.0
+---
+
+# Choosing the right option
+
+| Situation | Option | Who | Effect |
+|---|---|---|---|
+| A submitted result looks wrong, the run was invalid, or a blank/inconclusive call must be repeated | **Retract** (analysis) | Analyst or lab manager | The result is withdrawn but kept in the history, and a new analysis of the same test is created, waiting for a result |
+| A **verified** result has to be repeated | **Retest** (analysis) | Lab manager | A copy of the analysis is created for the repeat; the original stays as a record |
+| A **published** report contains an error | **Invalidate** (sample) | Lab manager | The sample is invalidated and a retest sample is created automatically. A reason is required |
+| A tick cannot be tested (broken, wrong tube) | **Reject** (sample) | Analyst or lab manager | Sample withdrawn with a reason; not invoiced |
+| Wrong sample registered before work started | **Cancel / Reject** (sample) | Analyst or lab manager | Sample withdrawn |
+
+# Repeating a qPCR analysis
+
+1. Open the sample or worksheet, select the analyses, click **Retract** (or **Retest**).
+   A new analysis appears as unplated / unassigned.
+2. Create a new worksheet from the same panel template and **Auto-place**: the
+   repeated analyses appear in the Unplated list.
+3. Prepare a new plate with only those samples plus the controls in H11 and H12, run
+   it, export and import the new Excel. Sample names must again be the Sample IDs.
+4. Review, submit, verify as usual. The old result stays visible under the
+   Analyses **All / Invalid** filter and in the audit log.
+
+Retest only the targets or panels that need it; the other results of the sample are
+not affected.
+
+# Invalid, reject, cancel
+
+- **Reject** or **Cancel** only before results are verified. Give a reason. No invoice.
+- **Invalidate** a published sample: lab manager only, with a reason. Tell the client
+  a corrected report will follow.
+- Find them with the **Rejected**, **Cancelled**, **Invalid** or **All** filters in
+  the Samples list.
+
+# Import errors
+
+When a file cannot be imported, the watcher moves it to `input_results/failed/` and
+writes `<time>_<file>.error.txt` beside it. The same message goes to
+`logs/history.txt`. Nothing reaches SENAITE, so it is always safe to fix the problem
+and copy a corrected file again.
+
+| Message or symptom | Cause | What to do |
+|---|---|---|
+| *No sheet in `<file>` has a results table (a row with Well, Sample and Target columns)* | The export is not the results table, or columns were removed | Re-export from Diomni with the results table, one row per well and target. Do not delete columns |
+| *Missing a 'Cq' / 'Call' … column* | A required column is missing or renamed | Export again with Well, Sample Name, Target Name, Cq and Consolidated Target Call. If a software version spells a heading differently, tell the lab manager — aliases can be added |
+| *Run controls failed: NTC … amplification of `<target>` → possible contamination* | A negative control amplified; the run is not valid | **Do not use the results.** Check the reagents and plate, repeat with fresh controls, import the new file, tell the lab manager |
+| *PAC / PC / POS: expected amplification … but call is …* | The positive control did not amplify | Repeat the run. Check the control was loaded in H11 |
+| *This file mixes targets of several panels* | More than one panel in one Excel file | Export each panel as its own file and copy them one by one |
+| *None of the targets in this file belongs to a panel* | Unknown target names | Lab manager: run the converter with `--list-targets` and add the spelling under aliases in `targets.json` |
+| *These targets are not in targets.json* | A new target name | Lab manager: add each target to `targets.json` |
+| *Unsupported file type* | Not `.xlsx` or `.csv` | Export as Excel or CSV |
+| *can't open file … qs5_to_senaite.py* | The converter script was moved or deleted | Call the lab manager. `senaite/qs5_import_kit` must contain `qs5_to_senaite.py` and `targets.json` |
+| Nothing happens after copying the file | The watcher is not running, the copy is incomplete, or SENAITE is down | Wait another minute, then ask the lab manager to check the service |
+| *SENAITE reported 1 problem line(s)* | Usually the known harmless warning about the KingFisher Duo Prime having no import folder | Harmless. Any other problem line (unknown sample ID) must be checked |
+| Results missing for some samples | The name in the Excel is not a SENAITE Sample ID, the sample did not order that panel, or it was rejected | Compare names against Sample IDs; check the sample's analyses; lab manager can check Instruments → QuantStudio 5 → Auto-Import Logs |
+| An existing result is not replaced | By design: SENAITE never overwrites | Retest the analysis and import the new run |
+| A converted CSV waits in `result_output` | SENAITE was down when it was converted | Start SENAITE; the watcher retries every minute |
+
+## Checking the watcher
+
+::: callout-important
+## LAB MANAGER ONLY
+
+On the LIMS laptop: `systemctl --user status qpcr-watcher` shows whether the watcher
+runs; `tail -n 30 ~/senaite/qpcr/logs/history.txt` shows the last events. In SENAITE:
+**Site Setup → Instruments → QuantStudio 5 → Auto-Import Logs**. Settings are in
+`~/senaite/qpcr/watcher.conf`; the `qpcr-import` login needs the LabManager role.
+:::
+
+# General troubleshooting
+
+| Problem | Likely cause | Solution |
+|---|---|---|
+| I cannot find my sample | The filter is **Active**, which hides stored and finished samples | Click **All** or **Stored**; search the Sample ID |
+| The **Add** button for a new worksheet is missing | Not logged in as an analyst, or the worksheet restriction was switched back on | Log in as yourself; ask the lab manager to check Site Setup → Security |
+| I cannot see a worksheet | It is in another filter | Click **All** and search the worksheet ID |
+| **Submit** does not appear | A selected analysis has no result | Fill it or untick the row |
+| **Verify** / **Publish** does not appear | You do not have the Verifier / Publisher role — by design | Ask the lab manager |
+| Wrong Client Sample ID saved | Typing error | Correct the header field and Save. Re-print the label |
+| Wrong panel selected | Typing error before results | Reject the sample (reason: registered by mistake) and register it again, or ask the lab manager to adjust the analyses |
+| H11 / H12 were filled by Auto-place | Worksheet created from the old template rule | Do not use it. Delete it and create a new one from the corrected template |
+| Page shows an error or will not load | SENAITE service stopped or restarting | Wait a minute and reload; if it persists tell the lab manager |
+| Report email not delivered | Missing or wrong contact email, or the Publication 'From' address is empty | Check the contact's email and the setup field; send the PDF manually |
+| I need to see who changed something | — | Open the sample, worksheet or batch and click **Audit Log** |
+
+# Instrument-side problems
+
+If the problem is the machine rather than the software, see:
+
+- [QuantStudio 5](../02-equipments/05-quantstudio5.qmd)
+- [KingFisher Duo Prime](../02-equipments/04-kingfisher-duo-prime.qmd)
+- [Bead Mill 24](../02-equipments/03-bead-mill.qmd)
+- [Equipment maintenance SOP](../05-lab-management/03-equipment-maintenance.qmd) — how to report a fault
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Adapted from CTRIC LIMS User Guide v1.0 |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

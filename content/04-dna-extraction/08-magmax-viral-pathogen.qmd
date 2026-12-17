@@ -1,0 +1,182 @@
+---
+title: "MagMAX Prime Viral/Pathogen nucleic acid extraction from ticks"
+author: Faraone Lab
+date: "2026-12-17"
+version: 1.0
+---
+
+::: callout-important
+## Safety Requirements
+
+- Lab coat, nitrile gloves and safety glasses throughout. All tick handling and
+  lysate transfers in the [biosafety cabinet](../02-equipments/13-biosafety-cabinet.qmd).
+- **The lysis and binding buffers contain guanidinium salts. Never put
+  guanidinium waste in contact with bleach — it releases cyanide gas.** Collect the
+  waste separately and label it.
+- Proteinase K is a sensitiser: avoid aerosols and skin contact.
+- Ethanol is flammable: keep it away from the hot plate and the autoclave.
+- Bead-mill tubes can leak. Screw caps with O-rings only; check them before each
+  burst — see the [Bead Mill 24 page](../02-equipments/03-bead-mill.qmd).
+:::
+
+# Purpose
+
+Extraction of total nucleic acid (DNA and RNA) from **one tick per reaction** using
+the MagMAX Prime Viral/Pathogen NA Isolation Kit with the MagMAX Prime Stool Lysis
+buffer on the [KingFisher Duo Prime](../02-equipments/04-kingfisher-duo-prime.qmd).
+
+Use this extraction when the panel includes **RNA targets** (panel 6, Powassan virus)
+or when a stronger lysis is needed than MagMAX CORE provides. For routine bacterial
+and protozoan panels the lab's standard route is the
+[MagMAX CORE extraction](02-dna-extraction.qmd).
+
+The kit was chosen for insect and arthropod work and the protocol is a **modified**
+version of the manufacturer's stool protocol: the sample is a tick, not stool.
+
+# Materials and equipment
+
+## Kit and reagents
+
+| Item | Catalogue | Notes |
+|---|---|---|
+| MagMAX Prime Viral/Pathogen NA Isolation Kit | A58145 | ~300 samples |
+| MagMAX Prime Stool Lysis accessory solution | A58154 | ~100 samples. **Required**; not included in the kit |
+| Proteinase K | supplied with the kit | 40 µL per sample |
+| Ethanol, molecular biology grade | — | For the 80% wash solutions |
+| Nuclease-free water or elution buffer | supplied | 100 µL per sample |
+
+## Beads
+
+Yttria-stabilised zirconia (YSZ) milling media, two sizes:
+
+| Size | Use per tube |
+|---|---|
+| 2.0–2.5 mm | 2 beads |
+| 0.1 mm (slurry) | ~100 µL |
+
+Available from [MSE Supplies](https://www.msesupplies.com/collections/yttrium-stabilized-zirconia-beads)
+— [2.0–2.5 mm YSZ media](https://www.msesupplies.com/products/mse-pro-2-0-2-5-mm-yttria-stabilized-zirconia-ysz-micro-milling-media-1-kg)
+and [0.1 mm zirconia beads](https://www.msesupplies.com/products/mse-pro-0-1-mm-zirconia-beads-100-g-for-dna-rna-and-protein-extraction-and-isolation).
+
+## Consumables
+
+- Screw-cap bead tubes, 2 mL, with O-rings
+- KingFisher Duo Prime deep-well plates and tip combs
+- Filter tips
+
+## Equipment
+
+- [Fisherbrand Bead Mill 24](../02-equipments/03-bead-mill.qmd)
+- [KingFisher Duo Prime](../02-equipments/04-kingfisher-duo-prime.qmd)
+- Microcentrifuge
+- [Biosafety cabinet](../02-equipments/13-biosafety-cabinet.qmd)
+
+# Procedure
+
+## 1. Lysis
+
+1. Place **one tick** in a 2 mL screw-cap tube. Identify and record it first — see
+   [Tick identification and surface decontamination](01-tick-ID-decontamination.qmd).
+2. Add **2 large beads (2.0–2.5 mm)** and **~100 µL of the 0.1 mm bead slurry**.
+3. Add **800 µL MagMAX Prime Stool Lysis buffer**.
+4. Bead-mill **3 × 30 s bursts** with about **1 min between bursts** to let the
+   samples cool. Put the tubes on ice if a tube feels warm — the contents must not
+   heat up.
+5. Spin down briefly to clear the cap and the beads.
+
+## 2. Plate set-up
+
+1. Transfer **400–500 µL of the lysate** to the sample plate.
+2. Add **40 µL proteinase K** to each well.
+3. Include one **negative extraction control (NEC)** per batch: lysis buffer in place
+   of a tick, carried through every step.
+4. Prepare the remaining wash and elution plates according to the script below.
+5. Load the plates and start the extraction script.
+
+## 3. The binding bead mix, added at the pause step
+
+During the **first ~20 min of the run** the instrument is in the proteinase K digest.
+Use that time to prepare the binding bead mix:
+
+| Component | Per sample |
+|---|---|
+| Binding buffer | 500 µL |
+| Magnetic beads | 15 µL |
+| **Total added at the pause** | **515 µL** |
+
+Prepare with ~10% overage, vortex the beads to a uniform suspension first. **At the
+instrument's pause step, add 515 µL to each sample and resume the run.**
+
+## 4. The KingFisher Duo Prime script
+
+The lab's modified script is **`Viral-Pathogen-Kit-V1-ticks-LAA`**. Its plate layout:
+
+| Position | Contents | Volume |
+|---|---|---|
+| A | Sample + PK | 400 µL (+ 550 µL bind mix added in-run: 530 µL binding buffer + 20 µL beads) |
+| C | Wash 1 | 500 µL |
+| E | Wash 2, 80% ethanol | 500 µL |
+| G | Wash 3, 80% ethanol | 250 µL |
+| Elution | Elution buffer | 100 µL |
+
+| Stage | Temperature |
+|---|---|
+| PK digest and binding | 65 °C |
+| Elution | 70 °C |
+
+::: callout-warning
+## Two versions of the bead mix
+
+The manufacturer's script adds **530 µL binding buffer + 20 µL beads** in-run; the
+insect-work protocol above has the operator add **500 µL + 15 µL** at a pause. Follow
+the script that is actually loaded on the instrument, and record which one you used.
+Do not mix the two.
+:::
+
+## 5. After the run
+
+1. Transfer the eluates to labelled nuclease-free tubes.
+2. Check concentration and purity on the [NanoDrop](../02-equipments/07-nanodrop.qmd)
+   if needed: A260/A280 ≥ 1.8.
+3. **Keep the eluates on ice for same-day qPCR.** If they were frozen, thaw on ice.
+   RNA targets are the limiting factor — do not leave them at room temperature.
+4. For longer storage, aliquot and freeze at −80 °C, and record the positions in
+   [the LIMS](../06-lims/03-samples-and-storage.qmd).
+5. Clean the instrument as described on the
+   [KingFisher Duo Prime page](../02-equipments/04-kingfisher-duo-prime.qmd).
+
+# Troubleshooting
+
+| Problem | Likely cause | Action |
+|---|---|---|
+| Low yield | Incomplete lysis; tick not disrupted | Check the beads are present and the cap sealed; add a fourth 30 s burst with cooling |
+| Beads carried into the eluate | Magnet not engaging, or tip comb mis-seated | Re-seat the comb, re-run the elution step; spin the eluate and take the supernatant |
+| NEC gives a signal in qPCR | Carry-over during plate set-up | Re-extract the whole batch; change gloves between wells; do not report |
+| Eluate cloudy or coloured | Debris carried over with the lysate | Spin the lysate harder before transfer; take from the clear layer |
+| Ixodida control absent downstream | Failed extraction or inhibition | Re-extract; try a 1:10 dilution of the eluate |
+| Run stops mid-script | Plate mis-positioned, or script edited | Check the plate positions against the script; do not edit a validated script |
+
+# Manufacturer resources
+
+- [MagMAX Prime Viral/Pathogen NA Isolation Kit (A58145)](https://www.thermofisher.com/order/catalog/product/A58145)
+- [MagMAX Prime Stool Lysis accessory (A58154)](https://www.thermofisher.com/order/catalog/product/A58154)
+- [KingFisher Duo Prime support and documents](https://www.thermofisher.com/ca/en/home/technical-resources/technical-reference-library/kingfisher-support.html)
+
+# Related protocols
+
+- [Tick identification and surface decontamination](01-tick-ID-decontamination.qmd)
+- [MagMAX CORE DNA/RNA extraction](02-dna-extraction.qmd)
+- [TrueMark multiplex qPCR, panels 1 and 2](06-truemark-panels.qmd)
+- [Multiplex qPCR, full CTRIC workflow](05-multplex-qpcr.qmd)
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial protocol, modified MagMAX Prime method for ticks |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

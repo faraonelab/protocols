@@ -1,0 +1,195 @@
+---
+title: "LIMS: clients, batches and sample registration"
+author: Faraone Lab
+date: "2026-12-17"
+version: 1.0
+---
+
+# The client registration form
+
+Clients cannot register their own samples. Every client receives the Excel file
+**CTRIC Client and Sample Registration Form.xlsx**, fills it in and sends it back with
+the ticks. The analyst then enters the information in SENAITE. The form's columns are
+in the same order as the SENAITE *Add sample* screen, so values can be copied across.
+
+## What the client must do
+
+Text you can forward to a client:
+
+> 1. **Sheet "1 Client"** — fill the yellow cells: organisation name, a short Client ID
+>    (letters and digits, no spaces), country, province, city, postal code and street
+>    address. Choose Yes/No for "billing same as physical address". Under Contacts
+>    enter at least one person: first name, surname and email — the report goes to
+>    that email. Add more people if they should also receive reports.
+> 2. **Sheet "2 Samples"** — one row per tick (one tube). Fill the yellow columns:
+>    Contact (from the drop-down), Client Sample ID, Date Sampled (YYYY-MM-DD) and
+>    Panel. Sample Type is pre-filled as "Tick – individual". Also give Sample
+>    Condition, Client Reference, and the collection site with GPS if you can.
+> 3. **Check** — the grey Check column must say OK on every row, and the counters on
+>    the Instructions sheet must match your number of ticks.
+> 4. **Send** the file by email, and put each tick in its own tube labelled with the
+>    same Client Sample ID.
+
+## Column guide
+
+| Column (SENAITE field) | Required | How to fill it | Example |
+|---|---|---|---|
+| Contact | Yes | From the list built from the Contacts table of sheet 1 | Madeline Macneil |
+| Client Sample ID | Yes | The client's own unique ID, same as on the tube. No duplicates in the file | `NS-LUN-0001` |
+| Date Sampled | Yes | When the tick was collected, YYYY-MM-DD, not in the future | 2026-06-16 |
+| Time Sampled | No | 24-hour HH:MM | 14:30 |
+| Sample Type | Yes | Always **Tick – individual** (pre-filled) | |
+| Panel (Analysis profile) | Yes | One of the 18 panels; the grey column shows the profile key | Borrelia + Anaplasma/Babesia (6 pathogens) |
+| Sample Condition | No | One of the seven conditions | Dead – intact |
+| Client Reference | No | The client's project or submission name | Tick Surveillance 2026 |
+| Collection site / GPS | No | Site code; latitude; longitude (decimal degrees); municipality. Goes into **Remarks**. The site is the client's responsibility | `NS-LUNWNL-1; 44.46598788; -64.61619613; Lunenburg` |
+| Priority | No | Highest, High, Medium (default), Low, Lowest | Medium |
+| Invoice comment | No | Printed on the invoice, e.g. a purchase order | PO 2026-0457 |
+
+The grey columns on the right (Profile key, Check, SENAITE Sample ID, Batch, Date
+received) are for the lab. After registration, paste the Sample IDs back into the
+file so the client and the lab share one list.
+
+::: callout-note
+## What Check catches, and what it does not
+
+**Catches:** missing Date Sampled, duplicate Client Sample ID, a contact or panel not
+chosen from the list.
+**Does not catch:** wrong GPS coordinates, or a Client Sample ID on the form that
+differs from the tube label. Check those by eye.
+:::
+
+A printable paper version of the same form exists for clients who cannot use Excel.
+
+# Registering a client
+
+Do this once per client. Check first that the client does not already exist:
+**Clients** in the left menu, then search the name.
+
+## Add the client
+
+1. **Clients → Add**.
+2. **Default tab**: Name (required), Client ID (required, unique, no spaces), VAT
+   number, Phone, Fax, Email Address. Leave the bulk and member discount boxes
+   unticked unless a discount was agreed. Drag signed agreements into Attachments.
+3. **Address tab**: three blocks — Physical, Postal and Billing — each with Country
+   (default Canada), State (province), District, City, Postal code and Address. Fill
+   the physical address, then use **Copy from** for the others when they are the same.
+4. Bank details: normally empty. Preferences: later, once a contact exists.
+5. **Save**.
+
+## Add contacts
+
+1. Open the client → **Contacts** tab → **Add**.
+2. **Default**: Salutation, Firstname (required), Middle initial, Middle name,
+   Surname (required), Job title, Department.
+3. **Email Telephone Fax**: Email Address — required in practice, because reports are
+   emailed here — plus phone numbers.
+4. **Publication preference**: other contacts to copy (CC) on reports.
+5. **Save**.
+
+## Set the primary contact
+
+Open the client → **Edit** → **Preferences** tab. Set **Primary Contact** (who
+receives the reports), **CC Contacts** and **CC Emails**. Leave Restrict categories
+empty. Default decimal mark: Dot. **Save**.
+
+::: callout-warning
+A wrong or missing email on the Primary Contact is the most common reason a report
+is never delivered. Check it when you create the contact.
+:::
+
+# Creating a batch
+
+A batch groups samples that belong together — one client submission, or one season.
+**Create one batch per submission (one Excel form) before registering its samples.**
+
+1. **Batches → Add** (or from the client's Batches tab, which pre-selects the client).
+2. Fill: **Client Batch ID** (the client's own reference), **Title** (a clear name;
+   if empty the Batch ID is used), **Client**, Description, Date (default today),
+   Batch Labels and Remarks.
+3. **Save**.
+
+Example:
+
+> Client Batch ID: `TS2026-01`
+> Title: LFerguson – Tick Surveillance 2026 – submission 01
+> Client: Laura Ferguson
+> Description: 94 ticks from Lunenburg and Wolfville, received 2026-12-08
+
+When every sample of a batch is published, open the batch and **Close** it.
+
+# Registering samples
+
+One row of the form = one sample = one tick. Register samples only when the tubes are
+physically in the lab: with Auto-receive ON, saving receives them.
+
+## Open the Add sample screen
+
+Open the client → **Samples** tab. Type how many ticks you are entering (1–50) in the
+box beside **Add Samples**, then click it. You get one column per sample.
+
+## Fill the fields
+
+| SENAITE field | Required | What to enter | From the form |
+|---|---|---|---|
+| Contact | Yes | The contact who receives the report | Contact |
+| Batch | — | This submission's batch | (lab) |
+| Analysis Profiles | — | The panel ordered; selecting it ticks all its analyses and sets the price | Panel |
+| Date Sampled | Yes | Date and time of collection (time optional) | Date / Time Sampled |
+| Sample Type | Yes | Tick – individual | Sample Type |
+| Client Sample ID | Lab rule | Exactly as on the tube and the form | Client Sample ID |
+| Remarks | — | Collection site and GPS, copied from the Excel cell | Collection site / GPS |
+| Number of samples | — | Leave at **1**. A higher number creates identical copies | — |
+| Sample Condition | — | Condition on arrival | Sample Condition |
+| Client Reference | — | Project name | Client Reference |
+| Invoice comment | — | Printed on the invoice | Invoice comment |
+| Priority | — | Default Medium | Priority |
+| Lab Analyses | — | Set by the profile. Check the list and the Subtotal / VAT / Total | — |
+
+## Several samples at once
+
+- Enter values identical for all ticks (Contact, Batch, Profile, Sample Type, Client
+  Reference) in the first column, then use the small copy icon at the right of the
+  field to copy across.
+- Paste the per-tick values straight from the Excel cells.
+- **Save and Copy** saves and reopens a pre-filled screen — useful when many ticks
+  share almost everything.
+
+## Save
+
+1. Click **Save**. If a required field is empty, SENAITE highlights it and saves nothing.
+2. SENAITE creates the samples with the next IDs (`TICK-0001`, `TICK-0002` …). With
+   Auto-receive ON they are already **Received**.
+3. Write the new Sample IDs into the grey column of the Excel form.
+4. Continue with [labels, tick ID and storage](03-samples-and-storage.qmd).
+
+::: callout-warning
+## Two things to get right
+
+**Check the Client Sample ID twice.** It is the link between the client's tube and
+your sample. It can be corrected later in the sample header, but the printed label
+and the audit log keep the history.
+
+**IDs are consumed even if a sample is later rejected.** Never register practice
+samples in the live system.
+:::
+
+# The sample view
+
+Click a Sample ID to open it. The header shows Client, Contact, Date Sampled, Batch,
+Analysis Profiles, Sample Type, Storage Location, Client Reference, Client Sample ID,
+Sample Condition, Priority, Date Sample Received, Internal use and Invoice comment.
+Edit a field and **Save**. Below are Remarks, Analyses and Results interpretation.
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Adapted from CTRIC LIMS User Guide v1.0 |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

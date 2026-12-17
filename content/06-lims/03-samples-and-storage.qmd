@@ -1,0 +1,164 @@
+---
+title: "LIMS: receiving, tick identification and storage"
+author: Faraone Lab
+date: "2026-12-17"
+version: 1.0
+---
+
+# Receiving
+
+Samples registered by lab staff are received automatically, so there is no separate
+receive click. The **Date Sample Received** is the moment of registration. Check that:
+
+- the number of tubes equals the number of rows in the Excel form;
+- every tube label carries a Client Sample ID that exists in the form;
+- the condition you entered matches what you see. Correct it in the sample header
+  and **Save** if not.
+
+If a sample is somehow in state **Due**, select it in the Samples list (filter Due)
+and click **Receive**, or use the status menu in the sample view.
+
+# Printing labels and stickers
+
+1. In the Samples list, tick the samples to label.
+2. Click **Print stickers** at the bottom. (In a sample view, the icons at the top
+   right of the header print stickers and barcodes for that sample.)
+3. Choose the template:
+
+| Template | Use |
+|---|---|
+| Tube 1.5 mL SampleID | The sample tube |
+| Storage Box Lid/Side | The lid and side of a storage box |
+| Storage Location | A freezer position |
+
+4. Choose the number of copies and print. Stick the label on the tube.
+
+The same **Sample ID** stays with the tick through extraction and qPCR.
+
+## Check the sample before work starts
+
+Open the sample view and confirm the analyses list matches the panel ordered. For
+"Borrelia + Anaplasma/Babesia (6 pathogens)" the analyses are: *Anaplasma
+phagocytophilum*, *Babesia microti*, *Babesia odocoilei*, *Borrelia burgdorferi*
+sensu stricto, *Borrelia* genus, *Borrelia miyamotoi*, the Ixodida tick DNA controls
+of panels 1 and 2, and the three manual tick-ID analyses.
+
+# Rejecting or cancelling a sample
+
+Use this when a tick cannot be tested — broken, wrong tube, registered by mistake.
+
+1. Open the sample and use the status menu in the top bar, or select it in the list
+   and use the buttons at the bottom.
+2. Choose **Reject** and pick a rejection reason (e.g. "Sample registered by
+   mistake"). Add a remark describing what happened.
+3. Email the client to say which tick was rejected and why. A rejected sample is not
+   invoiced.
+
+::: callout-warning
+Do not reject a sample because a qPCR result is unexpected. That is a
+[retest](05-retests-and-problems.qmd).
+:::
+
+# Tick identification (manual analyses)
+
+Every tick profile contains three analyses that do not come from the qPCR machine.
+The analyst enters them after looking at the tick under the
+[stereomicroscope](../02-equipments/10-stereomicroscope.qmd).
+
+| Analysis | Keyword | Choices |
+|---|---|---|
+| Life stage | `LIFESTAGE` | Larva, Nymph, Adult |
+| Sex | `SEX` | Female, Male, Not determined |
+| Tick species | `TICKSPP` | *Ixodes scapularis*, *Dermacentor variabilis*, *Ixodes cookei*, *Ixodes muris*, *Amblyomma americanum*, Other, Unidentified |
+
+1. Open the sample.
+2. In the Analyses table find the rows **Life stage**, **Sex** and **Tick species**.
+   Use the drop-down in the Result column of each.
+3. Editing a row ticks its check box automatically. Click **Submit** below the table,
+   or submit them later together with the qPCR results.
+4. For ticks ordered with the **Tick identification** profile (TICKID) these are the
+   only analyses; after Submit the sample is ready for verification.
+
+::: callout-important
+## Identify before you extract
+
+Do the tick ID before the tick is stored and used for extraction, while the
+morphology can still be checked. If identification is impossible, use **Unidentified**
+or **Not determined** rather than leaving a row empty, and add a remark with the
+reason (e.g. damaged tick).
+:::
+
+The morphological criteria are in
+[Tick identification and surface decontamination](../04-dna-extraction/01-tick-ID-decontamination.qmd).
+
+# Storage
+
+## How storage is organised
+
+The **Samples storage** add-on records the physical position of every tube:
+Facility → Storage position (freezer, shelf, drawer) → Sample container (box) →
+position inside the box.
+
+| Level | CTRIC name (example) |
+|---|---|
+| Facility | INN250 (Acadia University, room INN250, Wolfville) |
+| Freezer | Freezer −80 (expected temperature −80 °C) |
+| Shelf | Top shelf – CTRIC samples (the bottom shelf is general CTRIC use) |
+| Drawer | A grid of 4 columns × 10 rows, A1 to D10. **Drawer A1 holds ticks waiting to be processed**; the others hold DNA/RNA, e.g. "Drawer A3 – DNA" |
+| Box | 5 boxes per drawer, each 10 × 10 = 100 positions, e.g. "A3-B1 – SS-00011" |
+| Position | Row letter + column number inside the box, e.g. A8 |
+
+A full location reads:
+`INN250 › Freezer -80 › Top shelf - CTRIC samples › Drawer A3 - DNA › A3-B1 - SS-00011 (A8)`.
+
+The freezer itself is documented on the
+[cold storage page](../02-equipments/02-cold-storage.qmd).
+
+## Store a sample
+
+1. In the Samples list, tick the samples to store.
+2. Click **Store samples**. The "Store samples" page opens.
+3. Choose the container (box) from the storage tree under "Choose container
+   destination" and select a free position for each sample. A full box cannot be
+   used ("Samples container is full").
+4. Confirm. Each sample shows a blue "Stored sample" banner with its location, and
+   **Storage Location** is filled. The state becomes **Stored**, so it disappears from
+   the Active list — use the **Stored** or **All** filter.
+5. Print the Storage Location sticker if the position needs a label.
+
+## Retrieve a sample
+
+When you take a tube out of the freezer to work with it — extraction,
+re-extraction, retest — record it:
+
+1. Open the stored sample and choose **Retrieve sample** in the status menu, or
+   select it in a list and click **Retrieve samples**.
+2. If a list of reasons appears, choose one and confirm.
+3. After the work, store it again so the record always matches the freezer.
+
+::: callout-warning
+Never move a tube without recording it. The storage record must always show where
+the tube really is, and records must outlast publication: do not delete storage
+entries of published samples.
+:::
+
+::: callout-note
+## Who manages storage
+
+Analysts with the **StorageManager** role (Gemma, and the lab manager) can add a
+facility, freezer, shelf, drawer or box and print Box Lid/Side stickers, as well as
+storing and retrieving tubes. A user without the role can only store and retrieve;
+ask the lab manager to add **StorageAssistant / StorageManager** in Users and Groups.
+:::
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Adapted from CTRIC LIMS User Guide v1.0 |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

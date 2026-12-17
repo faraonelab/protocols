@@ -1,0 +1,298 @@
+---
+title: DNA extraction from tick specimens
+author: Luís Adriano Anholeto
+date: "2026-03-20"
+version: 1.0
+
+editor: 
+  markdown: 
+    wrap: 72
+
+format:
+  html: default
+bibliography: references.bib
+---
+
+::: callout-important
+## Safety Requirements
+
+- Wear **gloves, lab coat, and safety goggles** at all times.
+- Disinfect working surfaces before and after use with **freshly
+  prepared 10% solution of household bleach (equivalent to 0.5% to 1%
+  sodium hypochlorite)**.
+- Handle all tick specimens as **potentially infectious biological
+  material**.
+- All homogenization and extraction steps must be performed in a **Class
+  II A2 biological safety cabinet**.
+- Dispose of biological waste according to **institutional biosafety
+  regulations**.
+:::
+
+# Purpose
+
+This protocol describes the **DNA extraction from individual ixodid tick
+specimens** prior to downstream molecular detection of tick-borne
+pathogens, including nested PCR for *Borrelia burgdorferi*.
+
+The procedure uses a **chelation-based lysis approach** (Aquagenomic
+solution) combined with **mechanical homogenization** and **isopropanol
+precipitation** to yield PCR-compatible genomic DNA. This method has
+been validated for ixodid ticks of diverse species, life stages, and
+engorgement states, and has been applied in large-scale Canadian tick
+surveillance programmes [@wills2018; @lewis2021].
+
+Individual tick processing is required to:
+
+- enable per-specimen infection prevalence estimates
+- avoid cross-contamination between specimens
+- maintain traceability of molecular results to individual tick
+  identifications
+
+# Scope
+
+This protocol applies to:
+
+- **individual DNA extraction from hard ticks (Ixodidae)**
+- preparation of tick DNA for downstream **PCR-based pathogen
+  detection**
+
+The protocol is suitable for:
+
+- *Ixodes scapularis*
+- *Dermacentor variabilis*
+- other ixodid ticks collected in the field or reared in the laboratory,
+  at any life stage
+
+# Roles and Responsibilities
+
+### Principal Investigator
+
+- Ensures the protocol follows laboratory biosafety and experimental
+  standards.
+- Approves revisions to the SOP.
+
+### Laboratory Personnel
+
+- Perform individual tick bisection and homogenization under aseptic
+  conditions.
+- Carry out extraction following the procedure described here.
+- Record all sample metadata and extraction batch information.
+
+### Laboratory Manager
+
+- Maintains reagent inventory (Aquagenomic solution, isopropanol,
+  ethanol, Tris buffer).
+- Ensures equipment (water bath, microcentrifuge, vortex) is
+  operational.
+
+# Definitions
+
+**Aquagenomic solution**\
+A lytic chelation reagent (MultiTarget Pharmaceuticals) used to disrupt
+tick tissue and release nucleic acids without organic solvents. The
+chelating agent sequesters divalent cations required for DNase activity,
+thereby protecting extracted DNA.
+
+**Homogenate**\
+The disrupted tick tissue suspension produced by mechanical
+homogenization with a pestle; serves as the lysate input to the
+extraction procedure.
+
+**Isopropanol precipitation**\
+Addition of isopropanol to the clarified lysate to precipitate nucleic
+acids out of solution, forming a recoverable pellet upon centrifugation.
+
+**DNA pellet**\
+The precipitated nucleic acid visible as a small translucent or white
+pellet at the bottom of the tube after centrifugation with isopropanol.
+
+**Tris buffer (1 mM, pH 7.0)**\
+Low-ionic-strength buffer used to resuspend the DNA pellet following
+extraction; provides a stable storage vehicle.
+
+# Materials
+
+## Reagents
+
+- **Aquagenomic solution** (MultiTarget Pharmaceuticals)
+- Isopropanol (100%; molecular grade)
+- 70% ethanol (prepared from molecular grade absolute ethanol)
+- **1 mM Tris-HCl, pH 7.0** (prepared in nuclease-free water; filter
+  sterilised or autoclaved)
+- Nuclease-free water
+
+## Consumables
+
+- 1.5 mL microcentrifuge tubes (one per tick, labelled)
+- Disposable plastic micro-pestles (Eppendorf or equivalent)
+- Sterile fine-tipped forceps
+- Sterile razor blade or scalpel (for tick bisection)
+- Micropipettes and sterile aerosol-barrier tips
+
+## Equipment
+
+- Class II A2 biological safety cabinet
+- Water bath (set to 60 °C)
+- Desktop microcentrifuge (capable of 13,300 rpm / \~16,000 × *g*)
+- Vortex mixer
+- Timer
+
+## Personal protective equipment
+
+- Nitrile gloves
+- Lab coat
+- Safety goggles
+
+# Procedure
+
+## 1. Specimen preparation and bisection
+
+::: callout-warning
+## One tick per tube
+
+Each tick must be processed in a **separate, labelled tube**. Use
+**fresh forceps and a fresh scalpel blade** between specimens to prevent
+cross-contamination.
+:::
+
+1.  Retrieve surface-decontaminated tick specimens from −80 °C or
+    proceed directly from the surface decontamination protocol.
+
+2.  Under aseptic conditions in the biological safety cabinet, place the
+    tick on a clean surface. Using a sterile razor blade or scalpel,
+    **bisect the tick laterally** through the body.
+
+3.  Archive one half at **−80 °C** for future reference or repeat
+    testing.
+
+4.  Transfer the remaining half into a **labelled 1.5 mL microcentrifuge
+    tube** for DNA extraction.
+
+::: callout-note
+## Tip
+
+For small specimens (larvae, nymphs), it is acceptable to use the whole
+tick without bisection to maximise DNA recovery.
+:::
+
+## 2. Homogenization and lysis
+
+1.  Add **50–200 µL of Aquagenomic solution** to the tube containing the
+    tick fragment. The volume depends on the specimen's size and
+    engorgement status:
+
+    | Life stage / status | Aquagenomic volume |
+    |---------------------|--------------------|
+    | Larva or nymph      | 50 µL              |
+    | Unfed adult         | 100 µL             |
+    | Engorged adult      | 150–200 µL         |
+
+2.  Using a disposable plastic pestle, **homogenize the tick** against
+    the tube wall with grinding motions for 60–90 seconds until a
+    uniform suspension is obtained.
+
+3.  Incubate the homogenate in a **water bath at 60 °C for 45 minutes**.
+
+4.  **Vortex briefly** (5 seconds) after incubation.
+
+## 3. Clarification by centrifugation
+
+1.  Centrifuge samples for **4 minutes at 13,300 rpm** (\~16,276 × *g*)
+    in a desktop microcentrifuge.
+
+2.  Carefully transfer the **supernatant** into a fresh, labelled 1.5 mL
+    microcentrifuge tube containing **50–200 µL of isopropanol** (match
+    the volume of Aquagenomic used). Avoid disturbing the pellet of tick
+    debris.
+
+::: callout-warning
+## Troubleshooting
+
+If the supernatant is heavily pigmented (dark brown/red from blood
+meal), consider diluting the lysate 1:1 with Aquagenomic solution and
+re-centrifuging before proceeding. Excess haem compounds can inhibit
+downstream PCR.
+:::
+
+## 4. DNA precipitation
+
+1.  Mix the supernatant–isopropanol mixture by **inversion** (10–15
+    times).
+
+2.  **Centrifuge** again as in step 3.1 (**4 min at 13,300 rpm**).
+
+3.  Carefully **decant the supernatant**, taking care not to dislodge
+    the DNA pellet at the bottom of the tube.
+
+4.  Add **50 µL of 70% ethanol** to rinse the pellet. Do not vortex.
+
+5.  Remove the excess ethanol completely using a micropipette.
+
+6.  Allow the pellet to **air-dry for 15 minutes at room temperature**.
+    Do not over-dry, as this makes resuspension difficult.
+
+## 5. DNA resuspension and storage
+
+1.  Add **50 µL of 1 mM Tris-HCl, pH 7.0** directly onto the dried
+    pellet.
+
+2.  Incubate in a **water bath at 60 °C for 1 hour** to fully resuspend
+    the DNA.
+
+3.  Store samples at **−20 °C** until downstream use.
+
+::: callout-note
+## Note on DNA yield
+
+Extracted DNA quantity and quality are highly variable and depend on
+tick life stage, engorgement status, and specimen age. For the purposes
+of nested PCR, a pellet is not always visible — proceed to downstream
+assays regardless, as the DNA concentration required for nested PCR is
+very low.
+:::
+
+# Expected outcomes
+
+A successfully extracted tick specimen will yield:
+
+- a visible pellet of tick debris after the first centrifugation step
+- a small translucent or white DNA pellet after isopropanol
+  precipitation (may not be visible in all specimens)
+- a clear resuspension in 1 mM Tris pH 7.0 suitable for direct use in
+  nested PCR
+
+Typical processing time per batch:
+
+| Step                          | Duration         |
+|-------------------------------|------------------|
+| Bisection and homogenization  | 2–5 min per tick |
+| Lysis incubation              | 45 min           |
+| Centrifugation steps          | \~10 min         |
+| Air drying                    | 15 min           |
+| DNA resuspension (water bath) | 60 min           |
+| **Total**                     | **\~2.5 h**      |
+
+# Related protocols
+
+For surface decontamination of tick specimens prior to extraction see:
+[Tick identification and surface decontamination for
+PCR](01-tick-ID-decontamination.qmd)
+
+For nested PCR detection of *Borrelia burgdorferi* in tick DNA extracts
+see: [Nested PCR for *Borrelia burgdorferi* detection in
+ticks](03-nested-pcr.qmd)
+
+For long-term storage of tick specimens see: [Storage and preservation
+of tick specimens](../06-lims/03-samples-and-storage.qmd)
+
+# Revision History
+
+| Version | Date       | Author         | Description      |
+|---------|------------|----------------|------------------|
+| 1.0     | 2026-03-20 | L. A. Anholeto | Initial protocol |
+
+<button onclick="window.print()" class="print-button" title="Print Protocol">
+
+<i class="bi bi-printer"></i>
+
+</button>

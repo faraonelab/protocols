@@ -1,0 +1,128 @@
+---
+title: "Gel electrophoresis: power supply and tanks (CTRIC-PCR-005)"
+author: Faraone Lab
+date: last-modified
+---
+
+::: callout-important
+## Safety Requirements
+
+- Electrophoresis uses **lethal voltages**. Never open a tank lid while the power
+  supply is running. Press **Stop**, then disconnect the leads, then open the lid.
+- Connect leads with the power supply **off**. Red to red, black to black.
+- Wear **gloves** when handling gels and buffer.
+- Handle **ethidium bromide** only in the designated area, with dedicated gloves,
+  and dispose of gels and buffer as hazardous waste. Prefer **SYBR Safe**.
+- Never run a tank with cracked leads, a cracked lid, or buffer on the outside.
+:::
+
+# What it is
+
+| | |
+|---|---|
+| Machine ID | CTRIC-PCR-005 (asset tag CTRIC-011) |
+| Instrument | Thermo Scientific EC300XL electrophoresis power supply |
+| Serial | M1596251101970 |
+| Location | INN 250 |
+| Criticality | High |
+| Responsible | Luis Anholeto (backup: N. Faraone) |
+
+A programmable power supply with constant-voltage, constant-current and
+constant-power modes, used with the lab's horizontal agarose tanks. Imaging is on
+the [iBright CL750](08-ibright.qmd).
+
+# Standard run conditions in this lab
+
+| Assay | Gel | Buffer | Stain | Run |
+|---|---|---|---|---|
+| Nested PCR, *Borrelia* (FlaB/OspA) | 1.2% agarose | 1× SB (0.02 M NaOH, 0.075 M boric acid, pH 8) | EtBr or SYBR Safe | **107 V (5 V/cm), 1 h** |
+| Nested PCR, combined *Borrelia* + *Anaplasma* | 1.5% agarose | 1× TAE | SYBR Safe, 1:10,000 in the gel | **100 V, 60–75 min** |
+
+Load 10 µL of Round 2 product per lane, 5 µL of 100 bp ladder in the first and last
+lanes, plus NTC-B, NTC-A and the positive control. GoTaq Green includes tracking
+dyes, so **no separate loading dye is needed**.
+
+::: callout-note
+## Watch the yellow dye, not the blue
+
+In GoTaq Green the yellow dye runs ahead of the amplicons and leaves the gel early;
+the blue dye co-migrates with 3–5 kb and will stay well above your bands at 1.5%.
+Stop the run on time, not when the blue dye reaches the end.
+:::
+
+# Operating procedure
+
+## 1. Pour the gel
+
+1. Weigh the agarose (1.2 g per 100 mL for SB; 1.5 g per 100 mL for TAE) into a flask
+   with the buffer.
+2. Microwave in **30-second bursts**, swirling between bursts, until fully clear
+   (about 2 min). Use a heat glove. Do not let it boil over.
+3. Cool to about **60 °C** — warm to the touch, not setting.
+4. Add the stain: **10 µL SYBR Safe (10,000×) per 100 mL**, or EtBr per the protocol.
+   Swirl gently. Keep SYBR Safe away from strong light.
+5. Pour into the casting tray with combs in. Set for 20–30 min.
+
+## 2. Run
+
+1. Place the gel in the tank, wells at the **cathode (black)** end so DNA runs
+   towards the anode (red).
+2. Submerge in 1× running buffer, about 2–3 mm over the gel.
+3. Load the ladder and samples.
+4. Close the lid, connect the leads, then switch the power supply on.
+5. Set the mode and value (constant voltage, as in the table) and the time.
+6. Press **Run**. Confirm bubbles are rising from the electrodes within a few seconds —
+   no bubbles means no current, so stop and check the connections.
+7. When the timer ends, press **Stop**, disconnect the leads, then open the lid.
+
+## 3. Image
+
+Take the gel to the [iBright CL750](08-ibright.qmd). Annotate the image before saving.
+
+## 4. Clean up
+
+1. Pour buffer into the correct waste container. EtBr buffer is hazardous waste.
+2. Rinse the tank, tray and combs with deionised water. Do not autoclave acrylic tanks.
+3. Wipe the bench and the power supply. Log your run.
+
+# Maintenance
+
+| Interval | Task |
+|---|---|
+| Every run | Check leads for cracks and exposed wire; rinse the tank and combs |
+| Monthly | Inspect the platinum electrode wires in the tank for breaks or deposits; replace buffer stocks |
+| Every 6 months | Check the power supply's displayed voltage against a meter if available |
+| Annually | Vendor or in-house electrical safety inspection |
+
+Buffer stocks: 20× SB (0.2 M NaOH, 0.8 M boric acid) and 50× TAE. Label each with the
+date prepared and the preparer's initials.
+
+# Troubleshooting
+
+| Problem | Likely cause | What to do |
+|---|---|---|
+| No current / no bubbles | Lead disconnected, buffer level too low, broken electrode | Stop. Check connections and buffer level; inspect the electrode wire |
+| Power supply trips with an error | Short circuit, or buffer spilled onto the contacts | Stop, dry everything, inspect the leads, restart |
+| Bands smile or distort | Voltage too high, gel overheating | Lower the voltage, run longer; use fresh buffer |
+| Bands smeared | Too much product, overheated run, old buffer | Load less, lower the voltage, use fresh running buffer |
+| Faint bands | Too little product, under-stained gel, or stain degraded by light | Post-stain 30 min in 1:5,000 SYBR Safe in 1× TAE, rinse, re-image |
+| DNA ran off the gel | Run too long, or gel oriented backwards | Check wells are at the black end; shorten the run |
+| DNA ran the wrong way | Leads reversed | Check red/black before every run |
+
+# Manufacturer resources
+
+- [Thermo Scientific electrophoresis power supplies (owens / Thermo Fisher)](https://www.thermofisher.com/us/en/home/life-science/protein-biology/protein-gel-electrophoresis/protein-gel-electrophoresis-equipment/power-supplies.html)
+- [SYBR Safe DNA Gel Stain, S33102](https://www.thermofisher.com/order/catalog/product/S33102)
+- [100 bp DNA ladder, NEB N3231](https://www.neb.com/en/products/n3231-100-bp-dna-ladder)
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial equipment SOP |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

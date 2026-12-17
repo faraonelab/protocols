@@ -281,11 +281,94 @@ Successful feeding results in:
 - immature ticks molting to the next life stage
 - adult females producing egg masses
 
+# Lab experience and optimisation notes
+
+What follows is what this lab has actually observed, as distinct from the published
+method. Read it before setting up a feed.
+
+## Membrane material and thickness
+
+Three papers were trialled for *Ixodes scapularis* and *Dermacentor variabilis*:
+
+| Paper | Measured thickness | Verdict |
+|---|---|---|
+| Lens paper, Fisher brand, 100% rayon | 30 µm | **Works.** The lab's standard |
+| KimWipe | > 100 µm | Too thick for *I. scapularis* |
+| Unryu paper, mulberry fibre 10 g/m² | > 100 µm | Too thick for adults; its variable thickness is why it suits larvae, which find thin regions themselves |
+
+Working thickness ranges found in this lab:
+
+| Species | Target membrane thickness |
+|---|---|
+| *Ixodes scapularis* | 50–100 µm; **must stay below 150 µm** |
+| *Dermacentor variabilis* | 100–150 µm; **around 150 µm** |
+
+Measure the off-cuts with a micrometer, as in step 1. Unryu membranes cannot be
+measured reliably.
+
+## Phagostimulants and chemical cues
+
+::: callout-warning
+## The synthetic chemical cue mix did not work
+
+A mix of butyric acid 5 µg/µL, sulcatone 6 µg/µL and nonanoic acid 20 µg/µL gave
+**no attachment**. Butyric acid appears to be toxic at this concentration — it may
+work lower, but it has not been optimised. Do not use this mix as a routine
+phagostimulant.
+:::
+
+Tick frass remains the working phagostimulant. Collect faeces from a previous
+membrane feed or another feeding colony, store at −20 °C, crush the pellets and mix
+**0.1 g per 1 mL water**, add **1 mM reduced glutathione**, dissolve and vortex,
+filter-sterilise through a 0.1 µm syringe filter, and freeze at −20 °C until needed.
+
+## Attachment substrate by species
+
+- ***Ixodes scapularis*** attaches without a glass-fibre substrate.
+- ***Dermacentor variabilis*** needs **glass fibre** in the chamber. Without it, no
+  attachment was observed even at a correct membrane thickness. A later trial with
+  glass fibre did give attachment.
+
+Animal hair (dog hair from a donor not treated with acaricides) is used as the
+contact substrate in the standard set-up above.
+
+## First trial, *Ixodes scapularis*
+
+| | |
+|---|---|
+| Ticks | 75 pairs (75 females + 75 males) |
+| Chambers | 3 |
+| Membrane thickness | 100 µm |
+| Attached | 15 / 10 / 9 per chamber — 34 total |
+| Semi-engorged females | 6 |
+| Fully engorged females | 2 |
+| Eggs laid | None. All died |
+
+::: callout-important
+## Humidity killed the first trial
+
+The ticks desiccated: the chamber temperature was high and the **relative humidity
+too low**. Keep the chambers in the controlled range — 85–95% RH, 22–25 °C — and
+check the chamber log before and during a feed. See the
+[environmental chambers page](../02-equipments/15-environmental-chambers.qmd).
+:::
+
+## Blood
+
+Blood must be **fresh**. ATP is used at **3 mM**. See
+[blood preparation](01-blood.qmd).
+
+# Source
+
+Tick artificial membrane feeding for *Ixodes scapularis*, JoVE:
+<https://app.jove.com/t/64553/tick-artificial-membrane-feeding-for-ixodes-scapularis>
+
 # Revision History
 
 | Version | Date       | Author         | Description      |
 |---------|------------|----------------|------------------|
 | 1.0     | 2026-03-20 | L. A. Anholeto | Initial protocol |
+| 1.1     | 2026-12-17 | Faraone Lab    | Added lab experience: membrane thickness per species, failed chemical cue mix, glass fibre for *Dermacentor*, first-trial data and the humidity lesson |
 
 <button onclick="window.print()" class="print-button" title="Print Protocol">
 

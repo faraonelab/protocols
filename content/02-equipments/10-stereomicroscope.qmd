@@ -1,0 +1,118 @@
+---
+title: "Olympus SZ61 stereomicroscope (CTRIC-MIC-001)"
+author: Faraone Lab
+date: last-modified
+---
+
+::: callout-important
+## Safety Requirements
+
+- Wear **gloves**: ticks are handled as potentially infectious material.
+- Work over a tray or a Petri dish so that an escaping tick is contained.
+- Disinfect the stage plate and the forceps with 70% ethanol before and after each
+  specimen, and between specimens when identifying for molecular work.
+- Never clean an optical surface with ethanol on a paper towel: use lens tissue and
+  the approved lens cleaner only.
+:::
+
+# What it is
+
+| | |
+|---|---|
+| Machine ID | CTRIC-MIC-001 (asset tag CTRIC-009) |
+| Instrument | Olympus SZ61 zoom stereomicroscope on an SZ2-ILST LED illuminator stand |
+| Model / serial | SZ2-ILST / 5G46372 |
+| Location | INN 250 |
+| Criticality | High |
+| Responsible | Luis Anholeto (backup: N. Faraone) |
+
+A 6.7:1 zoom stereomicroscope, roughly **10–45×** with standard 10× eyepieces. It is
+the instrument used for **tick morphological identification** — species, life stage,
+sex and engorgement status — and for dissection and chamber work.
+
+# Where it is used
+
+- [Tick identification and surface decontamination for PCR](../04-dna-extraction/01-tick-ID-decontamination.qmd)
+- [LIMS: tick identification as a manual analysis](../06-lims/03-samples-and-storage.qmd)
+- [Artificial membrane feeding](../03-artificial-tick-feeding/02-feeding.qmd) — transferring ticks and checking attachment
+
+# Setting it up correctly
+
+Getting a sharp, comfortable image takes one minute and prevents eye strain and
+misidentification.
+
+1. **Interpupillary distance.** Move the eyepiece tubes until you see a single
+   circular field.
+2. **Dioptre.** Set both dioptre rings to 0. Zoom to the **highest** magnification,
+   focus on the specimen using the focus knob with your right eye only. Then zoom to
+   the **lowest** magnification and, looking with the left eye only, bring it into
+   focus by turning the **left dioptre ring**, not the focus knob. Repeat for the
+   other eye if your microscope has two dioptre rings.
+3. Now the image stays in focus across the whole zoom range.
+4. **Illumination.** The SZ2-ILST stand has transmitted and incident LED
+   illumination. For tick identification, **incident (top) light** at an angle shows
+   the scutum ornamentation and the capitulum best; transmitted light is useful for
+   engorgement and for thin structures.
+
+# Tick identification workflow
+
+1. Place the tick in a clean Petri dish under the microscope.
+2. Position it **dorsal side up** with fine forceps.
+3. Record: life stage (larva / nymph / adult), sex for adults, engorgement status,
+   scutum pattern (ornate or inornate), and species.
+
+| Species | Distinguishing feature |
+|---|---|
+| *Ixodes scapularis* | Inornate; anal groove anterior to the anus; elongated palps |
+| *Dermacentor variabilis* | Ornate; short blunt palps; rectangular basis capituli |
+
+4. Use a dichotomous key to confirm. If damage or decomposition prevents a confident
+   call, identify to genus or record **Unidentified**, and write the reason as a remark.
+5. Enter the result in SENAITE under Life stage, Sex and Tick species.
+
+::: callout-note
+## Identify before extraction
+
+Do the morphological identification while the tick is intact. Once it is bisected or
+bead-milled, the morphology is gone and only molecular identification is possible.
+:::
+
+# Maintenance
+
+| Interval | Task |
+|---|---|
+| Every use | Wipe the stage plate and the base with 70% ethanol; cover the microscope when finished |
+| Weekly | Blow dust off the objective and eyepieces with a blower bulb |
+| Monthly | Clean the optics with lens tissue and lens cleaner; check the focus knob tension |
+| Annually | Check the LED illumination output; service if the zoom is stiff or the image shifts during zoom |
+
+Keep the dust cover on at all times when the microscope is not in use. Dust on the
+objective is the most common cause of a poor image.
+
+# Troubleshooting
+
+| Problem | Likely cause | What to do |
+|---|---|---|
+| Image not sharp across the zoom range | Dioptre not set | Repeat the dioptre procedure above |
+| Double image / eye strain | Interpupillary distance wrong | Adjust the eyepiece tubes until the fields merge |
+| Dark or uneven field | Illumination angle, or a dirty optic | Adjust the LED angle; clean the objective with lens tissue |
+| Specimen drifts out of focus | Focus knob tension too loose | Adjust the tension ring on the focus knob |
+| Dirty spot that moves when you turn the eyepiece | Dirt on the eyepiece | Clean the eyepiece lens |
+
+# Manufacturer resources
+
+- [Olympus SZ61 / SZ51 instruction manual (PDF)](https://www.deakin.edu.au/__data/assets/pdf_file/0008/2536046/Olympus-SZ61-Instruction.pdf)
+- [SZ2-ILST LED illuminator stand instruction manual](https://manualmachine.com/olympus/sz2ilst/20700190-instructions-manual)
+- [SZ61 / SZ51 product page (Evident Scientific)](https://evidentscientific.com/en/products/upright/sz61-sz51)
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial equipment SOP |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

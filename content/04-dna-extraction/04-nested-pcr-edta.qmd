@@ -1,0 +1,653 @@
+---
+title: Nested PCR for tick-borne pathogen detection — *Borrelia burgdorferi* and *Anaplasma phagocytophilum*
+author: Luís Adriano Anholeto
+date: "2026-03-20"
+version: 1.0
+
+editor: 
+  markdown: 
+    wrap: 72
+
+format:
+  html: default
+bibliography: references.bib
+---
+
+::: callout-important
+## Safety Requirements
+
+- Wear **gloves, lab coat, and safety goggles** at all times.
+- All PCR setup must be performed in a dedicated **UV-irradiated PCR
+  cabinet** cleaned with **70% ethanol** before and after each use.
+- Keep **Round 1 and Round 2 PCR setups physically separated** from each
+  other, and from areas used for DNA extraction and gel electrophoresis.
+- Treat all tick-derived DNA as **potentially infectious biological
+  material**.
+- Dispose of gels and reaction tubes according to **institutional
+  biosafety and chemical waste regulations**.
+:::
+
+# Purpose
+
+This protocol describes the **nested polymerase chain reaction (nPCR)
+detection of *Borrelia burgdorferi* sensu lato and *Anaplasma
+phagocytophilum*** in DNA extracts from individual ixodid tick
+specimens.
+
+Both assays use **GoTaq Green Master Mix (2×)** (Promega) as a unified
+reagent, enabling the same reaction composition across all targets and
+rounds, with only the primer pairs and thermocycler conditions differing
+between pathogens.
+
+Two independent nPCR assays are run in parallel:
+
+**Section A — *Borrelia burgdorferi***\
+Two independent gene targets — Flagellin B (*FlaB*) and Outer surface
+protein A (*OspA*) — are amplified in parallel. A tick is considered
+positive for *B. burgdorferi* only when inner amplicons from **both FlaB
+and OspA** are detected [@wills2018; @lewis2021].
+
+**Section B — *Anaplasma phagocytophilum***\
+The 16S rRNA gene is targeted using the EC primer set (EC9/EC12a outer;
+SSAP2f/SSAP2r inner), the most sensitive nPCR assay for *A.
+phagocytophilum* in tick specimens among five evaluated [@yang2016].
+
+# Scope
+
+This protocol applies to:
+
+- **molecular surveillance of *B. burgdorferi*** in *Ixodes scapularis*,
+  *I. cookei*, and other ixodid ticks
+- **molecular detection of *A. phagocytophilum*** in ixodid and
+  non-ixodid tick specimens
+
+The protocol is validated for DNA extracts obtained from the Tris-EDTA
+bead homogenization procedure described in Fouzia Haider (2026 - not
+published).
+
+# Roles and Responsibilities
+
+### Principal Investigator
+
+- Ensures the protocol follows laboratory biosafety and experimental
+  standards.
+- Interprets ambiguous or equivocal results.
+- Approves revisions to the SOP.
+
+### Laboratory Personnel
+
+- Set up all PCR reactions in the UV-irradiated PCR cabinet.
+- Maintain strict spatial separation between Round 1 and Round 2 areas,
+  and between *Borrelia* and *Anaplasma* assay workspaces.
+- Prepare and run agarose gels; record all results and controls.
+
+### Laboratory Manager
+
+- Maintains GoTaq Master Mix inventory and primer stocks.
+- Ensures PCR cabinet UV lamp is functional; records irradiation time.
+- Oversees thermocycler calibration.
+
+# Definitions
+
+**GoTaq Green Master Mix (2×)**\
+A pre-optimised PCR master mix (Promega Corporation, Madison, WI, USA)
+containing GoTaq DNA Polymerase, dNTPs (400 µM each), MgCl₂ (3 mM final
+in 1× reaction), and reaction buffer (pH 8.5), with blue and yellow
+tracking dyes enabling direct gel loading without the addition of
+separate loading dye [@promega_gotaq].
+
+**Nested PCR (nPCR)**\
+A two-round amplification strategy in which the product of an outer PCR
+serves as the template for a second inner PCR using primers that anneal
+within the first amplicon, improving sensitivity and specificity.
+
+**No-template control — "before" (NTC-B)**\
+A negative control prepared before opening the sample tube; detects
+contamination of reagents.
+
+**No-template control — "after" (NTC-A)**\
+A negative control prepared after the sample tube has been opened;
+detects aerosol contamination from sample handling.
+
+**Positive control**\
+A confirmed pathogen-positive tick DNA extract or sequencing-validated
+reference DNA included to verify that amplification is functioning
+correctly in each run.
+
+# Materials
+
+## PCR reagents
+
+All PCR reactions in this protocol use the same reagent set:
+
+| Reagent | Supplier | Catalogue no. | Notes |
+|----|----|----|----|
+| GoTaq Green Master Mix (2×) | Promega | M7122 (100 rxn) / **M7123** (1000 rxn) | Store at −20 °C |
+| Nuclease-free water | Promega | P1193 | Supplied with M7123 |
+| Primers (see Sections A and B) | IDT, Sigma-Aldrich, or Eurofins Genomics | Custom synthesis | 10 µM working stocks |
+
+::: callout-note
+## Where to purchase GoTaq Green Master Mix
+
+- **Promega (direct):**
+  <https://www.promega.com/products/pcr/routine-pcr/gotaq-green-master-mix/>
+  — cat. no. M7122 (100 rxn) or M7123 (1000 rxn)
+- **Fisher Scientific:** <https://www.fishersci.ca/> — search cat. no.
+  PRM7122 or PRM7123
+- **VWR:** <https://ca.vwr.com/> — search cat. no. PAM7122 or PAM7123
+
+**Where to order primers:**
+
+- **IDT (Integrated DNA Technologies):**
+  <https://www.idtdna.com/pages/products/custom-dna-rna/dna-oligos>
+- **Sigma-Aldrich (Merck):**
+  <https://www.sigmaaldrich.com/CA/en/products/custom-synthesis>
+- **Eurofins Genomics:**
+  <https://eurofinsgenomics.eu/en/custom-dna-oligos/>
+:::
+
+## Gel electrophoresis {#gel-electrophoresis}
+
+| Reagent | Supplier | Notes |
+|----|----|----|
+| Agarose (molecular grade) | BioShop, Sigma-Aldrich, or equivalent | — |
+| 20× SB buffer stock (0.2 M NaOH, 0.8 M boric acid, pH 8) | In-house preparation | For *Borrelia* gel |
+| 50× TAE buffer stock | Commercial or in-house | For *Anaplasma* gel |
+| Ethidium bromide (10 mg/mL) or SYBR Safe DNA stain | Sigma-Aldrich / Thermo Fisher | Handle EtBr in designated area |
+| 100 bp DNA ladder | NEB (cat. N3231) or equivalent | — |
+
+## Equipment
+
+- UV-irradiated PCR cabinet (e.g., Misonix or AirClean Systems)
+- Thermal cycler with heated lid (≥ 105 °C)
+- Desktop microcentrifuge (pulse-spin capable)
+- Vortex mixer
+- Horizontal gel electrophoresis system
+- UV transilluminator / gel documentation system
+- Micropipettes (2, 10, 20, 100, 200 µL) with aerosol-barrier tips
+- 0.2 mL PCR strip tubes or 96-well PCR plate
+
+## Personal protective equipment
+
+- Nitrile gloves
+- Lab coat
+- Safety goggles; UV face shield for transilluminator use
+
+# Procedure
+
+## PCR cabinet preparation (all assays)
+
+::: callout-warning
+## Decontamination before every run is mandatory
+
+All stages of DNA handling — extraction, PCR setup, and gel
+electrophoresis — must be performed in **separate rooms with independent
+air flows**. Never bring amplified PCR products back into the PCR setup
+area.
+:::
+
+1.  Clean all interior surfaces of the PCR cabinet with **70% ethanol**.
+    Allow to dry completely.
+
+2.  Irradiate the cabinet with **UV light for ≥ 15 minutes** before each
+    session. Record irradiation time in the equipment log.
+
+3.  Change gloves immediately before entering the PCR cabinet.
+
+## Unified reaction composition (all targets, both rounds)
+
+All reactions across Section A (*Borrelia*) and Section B (*Anaplasma*)
+use the following identical 25 µL composition [@promega_gotaq]:
+
+| Component                           | Volume      |
+|-------------------------------------|-------------|
+| GoTaq Green Master Mix (2×)         | 12.5 µL     |
+| Nuclease-free water                 | 8.5 µL      |
+| 10 µM forward primer                | 1.0 µL      |
+| 10 µM reverse primer                | 1.0 µL      |
+| **Template DNA (or water for NTC)** | **2.0 µL**  |
+| **Total**                           | **25.0 µL** |
+
+::: callout-note
+## Why GoTaq works for both assays
+
+GoTaq Green Master Mix contains optimised concentrations of Taq DNA
+Polymerase, dNTPs, MgCl₂ (1.5 mM final in 1×), and reaction buffer.
+Promega validates GoTaq as a **direct substitution** for any standard
+Taq-based assay without requiring changes to thermocycler cycling
+parameters. This makes it fully compatible with both the Wills et al.
+[@wills2018] and Yang et al. [@yang2016] protocols, which were
+originally developed with GoTaq and TaKaRa Taq, respectively.
+
+Note: GoTaq Green Master Mix includes blue and yellow tracking dyes,
+allowing **direct gel loading without added loading dye**.
+:::
+
+**Preparation steps (for every reaction set):**
+
+1.  Prepare a master mix for the required number of reactions + 10%
+    overage, omitting the template.
+
+2.  Aliquot **23 µL** of master mix into each labelled PCR tube.
+
+3.  Add **2 µL** of template DNA (or nuclease-free water for NTC-B
+    before opening the sample tube, and NTC-A after).
+
+4.  Add **2 µL** of positive control DNA to the designated control tube.
+
+5.  Cap all tubes immediately after template addition;
+    **pulse-centrifuge 2–5 seconds** before placing in the thermocycler.
+
+------------------------------------------------------------------------
+
+# Section A — Nested PCR for *Borrelia burgdorferi*
+
+*Based on [@wills2018] and [@lewis2021].*
+
+## A.1. Primer sets
+
+Two independent targets are amplified in separate reactions for each
+specimen. Prepare primer working stocks at **10 µM** in nuclease-free
+water and store at −20 °C.
+
+### FlaB primers
+
+| Primer      | Role            | Sequence (5′ → 3′)      | Product | Annealing T |
+|-------------|-----------------|-------------------------|:-------:|:-----------:|
+| FlaB Out Fw | Round 1 forward | `gcatcactttcagggtctca`  | 503 bp  |    55 °C    |
+| FlaB Out Rv | Round 1 reverse | `tggggaacttgattagcctg`  | 503 bp  |    55 °C    |
+| FlaB In Fw  | Round 2 forward | `ctttaagagttcatgttggag` | 447 bp  |    58 °C    |
+| FlaB In Rv  | Round 2 reverse | `tcattgccattgcagattgt`  | 447 bp  |    58 °C    |
+
+### OspA primers
+
+| Primer      | Role            | Sequence (5′ → 3′)      | Product | Annealing T |
+|-------------|-----------------|-------------------------|:-------:|:-----------:|
+| OspA Out Fw | Round 1 forward | `cttgaagttttcaaagaagat` | 487 bp  |    55 °C    |
+| OspA Out Rv | Round 1 reverse | `caactgctgacccctctaat`  | 487 bp  |    55 °C    |
+| OspA In Fw  | Round 2 forward | `acaagagcagacggaaccag`  | 350 bp  |    58 °C    |
+| OspA In Rv  | Round 2 reverse | `ttggtgccatttgagtcgta`  | 350 bp  |    58 °C    |
+
+::: callout-note
+## Primer specificity
+
+FlaB primers detect *B. burgdorferi* s.s. and closely related *Borrelia*
+genospecies. OspA primers are specific for *B. burgdorferi* s.s.
+Amplification from **both** loci is required to confirm infection
+[@wills2018].
+:::
+
+## A.2. Round 1 thermocycler programme (outer primers, 55 °C)
+
+| Step                 | Temperature | Duration | Cycles |
+|----------------------|-------------|----------|--------|
+| Initial denaturation | 95 °C       | 5 min    | 1      |
+| Denaturation         | 95 °C       | 15 s     | × 40   |
+| Annealing            | **55 °C**   | 30 s     | × 40   |
+| Extension            | 72 °C       | 45 s     | × 40   |
+| Final extension      | 72 °C       | 5 min    | 1      |
+| Hold                 | 4 °C        | ∞        | —      |
+
+## A.3. Round 2 thermocycler programme (inner primers, 58 °C)
+
+::: callout-important
+## Change gloves and tips before Round 2 setup
+
+Round 1 products are high-copy amplicons. Set up Round 2 in the
+UV-irradiated PCR cabinet with fresh tips and freshly changed gloves.
+**Use 2 µL of Round 1 product as the template**; never open Round 1
+tubes in the setup area.
+:::
+
+| Step                 | Temperature | Duration | Cycles |
+|----------------------|-------------|----------|--------|
+| Initial denaturation | 95 °C       | 5 min    | 1      |
+| Denaturation         | 95 °C       | 15 s     | × 40   |
+| Annealing            | **58 °C**   | 30 s     | × 40   |
+| Extension            | 72 °C       | 45 s     | × 40   |
+| Final extension      | 72 °C       | 5 min    | 1      |
+| Hold                 | 4 °C        | ∞        | —      |
+
+## A.4. Gel electrophoresis
+
+See the **unified gel electrophoresis protocol** in [Section
+C](#gel-electrophoresis) below, which applies to all Round 2 products
+from both the *Borrelia* and *Anaplasma* assays.
+
+## A.5. Result interpretation — *Borrelia*
+
+| Result | Criterion |
+|----|----|
+| **Positive** | Inner amplicons at **both \~447 bp (FlaB) and \~350 bp (OspA)** |
+| **Negative** | No inner amplicons for either target |
+| **Equivocal** | Inner amplicon for only one target (see below) |
+| **Invalid** | Positive control failed; repeat entire assay |
+
+::: callout-warning
+## Equivocal results
+
+A single-positive result (one target only) must **not** be reported as
+positive. Re-extract and re-test. If reproducibly equivocal, record with
+the positive target noted and consider sequencing the amplicon
+[@wills2018]. Note that OspA single-positives are more common than FlaB
+single-positives; the latter may indicate a related *Borrelia*
+genospecies.
+:::
+
+::: callout-note
+## Controls
+
+- **NTC-B and NTC-A must be negative** for all targets and both rounds.
+  NTC-B positive → reagent contamination; discard reagents and
+  decontaminate cabinet. NTC-A positive → aerosol contamination;
+  decontaminate cabinet; results from that run are invalid.
+- **Positive control must amplify both targets.** Failure = invalid run.
+:::
+
+------------------------------------------------------------------------
+
+# Section B — Nested PCR for *Anaplasma phagocytophilum*
+
+*Based on [@yang2016].*
+
+## B.1. Primer set
+
+The **EC primer set** targets the 16S rRNA gene. Prepare working stocks
+at **10 µM** in nuclease-free water and store at −20 °C.
+
+| Primer | Role            | Sequence (5′ → 3′)       | Product | Annealing T |
+|--------|-----------------|--------------------------|:-------:|:-----------:|
+| EC9    | Round 1 forward | `TACCTTGTTACGACTT`       | 1462 bp |    55 °C    |
+| EC12a  | Round 1 reverse | `TGATCCTGGCTCAGAACGAACG` | 1462 bp |    55 °C    |
+| SSAP2f | Round 2 forward | `GCTGAATGTGGGGATAATTTAT` | 641 bp  |    55 °C    |
+| SSAP2r | Round 2 reverse | `ATGGCTGCTTCCTTTCGGTTA`  | 641 bp  |    55 °C    |
+
+::: callout-note
+## Primer specificity
+
+The EC primer set targets the 16S rRNA gene and was the most sensitive
+among five evaluated nPCR assays for *A. phagocytophilum*, achieving the
+highest detection rate in both ruminant (35.1% in sheep; 10.4% in
+cattle) and tick (14.9%) specimens in comparative testing [@yang2016].
+Confirmatory sequencing of positive amplicons is recommended.
+:::
+
+## B.2. Round 1 thermocycler programme (outer primers EC9/EC12a, 55 °C)
+
+The same reaction composition (Section above) applies. The extension
+time is **1.5 min** to accommodate the large 1,462 bp outer amplicon
+[@yang2016]:
+
+| Step                 | Temperature | Duration    | Cycles |
+|----------------------|-------------|-------------|--------|
+| Initial denaturation | 94 °C       | 4 min       | 1      |
+| Denaturation         | 94 °C       | 30 s        | × 35   |
+| Annealing            | **55 °C**   | 30 s        | × 35   |
+| Extension            | 72 °C       | **1.5 min** | × 35   |
+| Final extension      | 72 °C       | 10 min      | 1      |
+| Hold                 | 4 °C        | ∞           | —      |
+
+## B.3. Round 2 thermocycler programme (inner primers SSAP2f/SSAP2r, 55 °C)
+
+::: callout-important
+## Change gloves and tips before Round 2 setup
+
+Follow the same cross-contamination prevention procedures as Section
+A.3. Use **2 µL of Round 1 product** as template.
+:::
+
+Extension is reduced to **1 min** for the 641 bp inner amplicon:
+
+| Step                 | Temperature | Duration  | Cycles |
+|----------------------|-------------|-----------|--------|
+| Initial denaturation | 94 °C       | 4 min     | 1      |
+| Denaturation         | 94 °C       | 30 s      | × 35   |
+| Annealing            | **55 °C**   | 30 s      | × 35   |
+| Extension            | 72 °C       | **1 min** | × 35   |
+| Final extension      | 72 °C       | 10 min    | 1      |
+| Hold                 | 4 °C        | ∞         | —      |
+
+## B.4. Gel electrophoresis
+
+See the **unified gel electrophoresis protocol** in [Section
+C](#gel-electrophoresis) below.
+
+## B.5. Result interpretation — *Anaplasma*
+
+| Result       | Criterion                             |
+|--------------|---------------------------------------|
+| **Positive** | Inner amplicon at **\~641 bp**        |
+| **Negative** | No inner amplicon                     |
+| **Invalid**  | Positive control failed; repeat assay |
+
+::: callout-warning
+## Confirmatory sequencing
+
+*A. phagocytophilum* shows considerable genetic diversity across hosts
+and geographic locations. Confirmatory sequencing is recommended for
+positive samples: clone amplicons into pGEM-T Easy (Promega, cat. A1360;
+<https://www.promega.com/products/cloning/pcr-cloning/pgem-t-easy-vector-systems/>)
+and perform bidirectional sequencing. Compare with GenBank reference
+sequences via BLASTn [@yang2016].
+
+If maximum sensitivity is required, consider running the EE primer set
+(EE1/EE2 outer; EE3/EE4 inner; annealing 50 °C) in parallel, as this
+assay can capture samples missed by the EC set [@yang2016].
+:::
+
+::: callout-note
+## Controls
+
+- **NTC-B and NTC-A must be negative.** Any band in NTC lanes indicates
+  contamination; decontaminate the PCR cabinet and repeat the run.
+- **Positive control must show a band at \~641 bp.** Failure = invalid
+  run.
+:::
+
+------------------------------------------------------------------------
+
+# Section C — Agarose gel electrophoresis
+
+This unified procedure applies to all Round 2 PCR products in this
+protocol, covering amplicons from **350 bp (*B. burgdorferi* OspA inner)
+to 641 bp (*A. phagocytophilum* EC inner)**. A single gel condition
+resolves all targets simultaneously.
+
+**DNA stain:** SYBR™ Safe DNA Gel Stain (Invitrogen/Thermo Fisher, cat.
+no. **S33102**; 10,000× concentrate in DMSO) is used in place of
+ethidium bromide. SYBR Safe is non-mutagenic, passes the Ames test,
+offers sensitivity equivalent to or greater than ethidium bromide (\~500
+pg/band), and produces lower background fluorescence when imaged under
+blue light [@thermofisher_sybrsafe].
+
+::: callout-note
+## Where to purchase SYBR Safe DNA Gel Stain
+
+- **Thermo Fisher Scientific (direct):**
+  <https://www.thermofisher.com/order/catalog/product/S33102> — cat. no.
+  S33102 (400 µL; sufficient for ≥ 40 minigels)
+- **Fisher Scientific Canada:** <https://www.fishersci.ca/> — search
+  cat. no. S33102
+- **VWR Canada:** <https://ca.vwr.com/> — search "SYBR Safe S33102"
+
+SYBR Safe waste can be disposed of as **non-hazardous laboratory waste**
+in most Canadian jurisdictions, eliminating the need for dedicated EtBr
+inactivation and disposal procedures. Confirm disposal requirements with
+your institutional EHS office.
+:::
+
+## C.1. Materials
+
+| Item | Specification | Supplier |
+|----|----|----|
+| Agarose (molecular grade) | Standard agarose | BioShop, Sigma-Aldrich, or equivalent |
+| Running buffer | 1× TAE (40 mM Tris-acetate, 1 mM EDTA, pH 8.3) | In-house from 50× stock |
+| DNA stain | SYBR Safe DNA Gel Stain, 10,000× | Invitrogen, cat. S33102 |
+| DNA ladder | 100 bp, e.g., NEB cat. N3231 | New England Biolabs |
+| Transilluminator | Blue-light (preferred) or UV (302 nm) | e.g., Invitrogen Safe Imager 2.0, cat. G6600 |
+
+## C.2. Gel preparation
+
+1.  Weigh **1.5 g of agarose** per 100 mL of **1× TAE buffer** in an
+    Erlenmeyer flask.
+
+2.  Heat in a microwave in **30-second intervals**, swirling between
+    intervals, until the agarose is completely dissolved and the
+    solution is clear (\~2 min total). Do not allow to boil over.
+
+3.  Allow the molten agarose to cool to approximately **60 °C** (warm to
+    the touch but not setting).
+
+4.  Add **10 µL of SYBR Safe DNA Gel Stain (10,000×)** per 100 mL of
+    molten agarose (1:10,000 final dilution). Swirl gently to mix. Avoid
+    prolonged exposure to ambient light.
+
+5.  Pour into the casting tray with combs inserted. Allow to solidify at
+    room temperature for **20–30 minutes**. The gel will appear slightly
+    amber when set.
+
+::: callout-note
+## Pre-casting vs post-staining
+
+Pre-casting SYBR Safe directly into the agarose is the recommended
+approach — it is simpler and requires no additional staining step.
+Post-staining is also possible: submerge the gel in a 1:5,000 SYBR Safe
+solution in 1× TAE for **30 minutes** after electrophoresis, then rinse
+briefly with water before imaging.
+:::
+
+## C.3. Sample loading and electrophoresis
+
+1.  Place the solidified gel in the electrophoresis tank and submerge in
+    **1× TAE running buffer**.
+
+2.  Load samples as follows. GoTaq Green includes blue and yellow
+    tracking dyes — **no separate loading dye is required**:
+
+    | Lane  | Content                                 | Volume     |
+    |-------|-----------------------------------------|------------|
+    | 1     | 100 bp DNA ladder                       | 5 µL       |
+    | 2–*n* | Round 2 products (experimental samples) | 10 µL each |
+    | *n*+1 | NTC-B (before control)                  | 10 µL      |
+    | *n*+2 | NTC-A (after/aerosol control)           | 10 µL      |
+    | *n*+3 | Positive control                        | 10 µL      |
+    | Last  | 100 bp DNA ladder                       | 5 µL       |
+
+3.  **Electrophorese at 100 V for 60–75 minutes**, or until the yellow
+    GoTaq dye front has migrated approximately 80% of the gel length.
+
+::: callout-note
+## GoTaq dye front reference
+
+- **Yellow dye:** migrates faster than primers (\<50 bp) and will exit
+  the gel before the amplicons reach the front. It can be used to
+  monitor early migration progress.
+- **Blue dye:** comigrates with \~3–5 kb DNA in 1% agarose. At 1.5% this
+  dye will remain well above all amplicons of interest — **do not stop
+  the run when the blue dye reaches the far end of the gel.** Use the
+  60–75 min time or the yellow dye front as your endpoint.
+:::
+
+## C.4. Visualisation and documentation
+
+1.  Remove the gel from the tank and place it on the transilluminator:
+
+    | Transilluminator type | Notes |
+    |----|----|
+    | **Blue light (470 nm) — preferred** | Lower background, no UV exposure, safer for the user and sample DNA |
+    | UV (302 nm) | Works with SYBR Safe; wear UV face shield; minimise exposure time |
+
+2.  Capture the gel image. Annotate with sample identifications, run
+    date, gel percentage, voltage, and duration before saving.
+
+## C.5. Expected band sizes and interpretation
+
+| Target                | Round 2 amplicon  | Expected band |
+|-----------------------|-------------------|:-------------:|
+| *B. burgdorferi* OspA | OspA In Fw / Rv   |   \~350 bp    |
+| *B. burgdorferi* FlaB | FlaB In Fw / Rv   |   \~447 bp    |
+| *A. phagocytophilum*  | SSAP2f / SSAP2r   |   \~641 bp    |
+| Reference             | 100 bp DNA ladder |  100–1000 bp  |
+
+::: callout-warning
+## Interpretation reminder
+
+- **NTC-B and NTC-A lanes must be completely blank.** Any band in these
+  lanes indicates contamination — discard all Round 2 results and
+  decontaminate the PCR cabinet before repeating.
+- ***B. burgdorferi*** **positive:** bands must be present for **both**
+  FlaB (\~447 bp) **and** OspA (\~350 bp).
+- ***A. phagocytophilum*** **positive:** inner amplicon detected at
+  **\~641 bp**.
+:::
+
+**Gel timeline:**
+
+| Step                            | Duration      |
+|---------------------------------|---------------|
+| Agarose preparation and pouring | 15–20 min     |
+| Gel solidification              | 20–30 min     |
+| Electrophoresis                 | 60–75 min     |
+| Visualisation and documentation | 5–10 min      |
+| **Total**                       | **\~1.5–2 h** |
+
+------------------------------------------------------------------------
+
+# Summary of all primer sets and thermocycler conditions
+
+| Target | Round | Primers | Product | Annealing T | Extension | Cycles |
+|----|----|----|:--:|:--:|----|:--:|
+| *B. burgdorferi* FlaB | 1 | FlaB Out Fw / Rv | 503 bp | 55 °C | 45 s | 40 |
+| *B. burgdorferi* FlaB | 2 | FlaB In Fw / Rv | 447 bp | 58 °C | 45 s | 40 |
+| *B. burgdorferi* OspA | 1 | OspA Out Fw / Rv | 487 bp | 55 °C | 45 s | 40 |
+| *B. burgdorferi* OspA | 2 | OspA In Fw / Rv | 350 bp | 58 °C | 45 s | 40 |
+| *A. phagocytophilum* | 1 | EC9 / EC12a | 1462 bp | 55 °C | 1.5 min | 35 |
+| *A. phagocytophilum* | 2 | SSAP2f / SSAP2r | 641 bp | 55 °C | 1 min | 35 |
+
+*All reactions: 25 µL total; 12.5 µL GoTaq Green Master Mix (2×); 8.5 µL
+nuclease-free water; 1.0 µL each primer (10 µM); 2.0 µL template.*
+
+# Expected outcomes
+
+| Target                        | Positive band (Round 2) |
+|-------------------------------|-------------------------|
+| *B. burgdorferi* FlaB         | \~447 bp                |
+| *B. burgdorferi* OspA         | \~350 bp                |
+| *A. phagocytophilum* 16S rRNA | \~641 bp                |
+
+Typical processing time (all three targets, per working day):
+
+| Step                                | Duration                    |
+|-------------------------------------|-----------------------------|
+| PCR cabinet preparation             | 15–20 min                   |
+| Round 1 setup (all targets)         | 45–60 min                   |
+| Round 1 thermocycling               | \~2.5 h (*A. phago* longer) |
+| Round 2 setup                       | 30–45 min                   |
+| Round 2 thermocycling               | \~2–2.5 h                   |
+| Gel preparation and electrophoresis | \~1.5 h                     |
+| **Total**                           | **\~8–9 h**                 |
+
+# Related protocols
+
+For DNA extraction from tick specimens prior to nested PCR see: [DNA
+extraction and macromolecule isolation from tick
+specimens](02-dna-extraction.qmd)
+
+For tick identification and surface decontamination see: [Tick
+identification and surface decontamination for
+PCR](01-tick-ID-decontamination.qmd)
+
+For long-term storage of tick specimens see: [Storage and preservation
+of tick specimens](../06-lims/03-samples-and-storage.qmd)
+
+# Revision History
+
+| Version | Date       | Author         | Description      |
+|---------|------------|----------------|------------------|
+| 1.0     | 2026-03-20 | L. A. Anholeto | Initial protocol |
+
+<button onclick="window.print()" class="print-button" title="Print Protocol">
+
+<i class="bi bi-printer"></i>
+
+</button>

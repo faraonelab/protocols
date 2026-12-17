@@ -1,0 +1,123 @@
+---
+title: "Cold storage: −80 °C freezer, fridge and ice machine"
+author: Faraone Lab
+date: last-modified
+---
+
+::: callout-important
+## Safety Requirements
+
+- Wear **cryo-gloves** and eye protection when working in the −80 °C freezer. Bare
+  skin sticks to −80 °C metal and racks.
+- Keep the door open as briefly as possible. Plan what you need **before** you open it.
+- Never store flammable solvents in a laboratory fridge that is not spark-proof.
+- Never store food or drink in any laboratory fridge or freezer.
+- Ice from the ice machine is **not** food grade.
+:::
+
+# The three units
+
+| | −80 °C freezer | Fridge | Ice machine |
+|---|---|---|---|
+| Machine ID | CTRIC-STO-001 | CTRIC-STO-002 | CTRIC-GEN-014 |
+| Asset tag | CTRIC-001 | CTRIC-033 | CTRIC-032 |
+| Model | Thermo Scientific TSX40086FA | Electrolux FFHT1814YW | Scotsman UF1415AX-1A |
+| Serial | 1160321701260100 | 8A52702976 | 25121320012389 |
+| Room | INN 250 | INN 248 | INN 248 |
+| Criticality | **High** | Low | Low |
+| Responsible | Luis Anholeto | Luis Anholeto | Luis Anholeto |
+| Service contact | gianluca.situm@thermofisher.com | — | — |
+
+# The −80 °C freezer (CTRIC-STO-001)
+
+## What is stored here
+
+Tick specimens awaiting processing, archived tick halves, DNA and RNA extracts for
+long-term storage, and positive control DNA. Capacity is 549 L / about 400 two-inch
+cryoboxes.
+
+Every tube's position is recorded in SENAITE under
+**Samples storage**: facility INN250 → Freezer −80 → shelf → drawer → box → position.
+See [Storing samples in the LIMS](../06-lims/03-samples-and-storage.qmd).
+
+::: callout-warning
+## Never move a tube without recording it
+
+The storage record must always match what is physically in the freezer. Retrieve
+the sample in SENAITE when you take it out and store it again when it goes back.
+:::
+
+## Daily and weekly checks
+
+1. **Every working day**: read the display temperature and write it on the log sheet
+   on the door. The set point is **−80 °C**; the alarm set point is typically −70 °C.
+2. Check the door gasket for ice build-up; wipe frost from the gasket and the door frame.
+3. **Weekly**: check that the air filter at the front is clean. Remove it, rinse or
+   vacuum it, dry it fully and refit.
+4. **Monthly**: defrost the inner doors' frost with a plastic (never metal) scraper.
+5. **Annually**: vendor preventive maintenance, condenser cleaning, and verification
+   of the temperature display against a calibrated reference thermometer.
+
+## If the freezer alarms
+
+1. Do not open the door.
+2. Read the display and note which alarm it is: high temperature, power failure,
+   filter, or door ajar.
+3. If it is **door ajar**, close it firmly and wait for the temperature to recover.
+4. If it is **high temperature** and the freezer is warming:
+   - Tell Luis Anholeto immediately.
+   - Do not open the door while help is on the way; a closed −80 °C freezer holds
+     temperature for hours.
+   - Prepare the backup plan: identify space in another −80 °C freezer in the
+     department, and dry ice if samples must be moved.
+5. Record the event, the temperature reached and the duration in the equipment log.
+   Any sample set that warmed must be flagged before results from it are reported.
+
+## Organisation rules
+
+- Label every box on the **lid and the side** with its content, owner and date.
+  SENAITE prints Storage Box Lid/Side stickers.
+- One sample type per box where possible. Keep a box map inside the box or in SENAITE.
+- Nothing goes into the freezer without a recorded position.
+- Review the contents once a year and discard what is past its retention period.
+
+### Manufacturer resources
+
+- [Thermo Scientific TSX Universal ULT installation and operation manual, 333480H01 (PDF)](https://documents.thermofisher.com/TFS-Assets/LED/manuals/333480H01_RevC_EN.pdf)
+- [TSX series user manual, rev M (PDF)](https://documents.thermofisher.com/TFS-Assets/LPD/manuals/TSX%20User%20Manual%20EN_revM.pdf)
+- [Thermo Fisher ULT freezer operator manuals (knowledge base)](https://knowledge1.thermofisher.com/Lab_Equipment/Cold_Storage_Systems/Cold_Storage_Equipment_Operator_Manuals/ULT_Freezer_Operator_Manuals/Thermo_Scientific_Operator_Manuals/333480H01_-_Thermo_Scientific_ULT_TSX_Universal_Series_-_Installation_and_Operation_Manual)
+
+# The fridge (CTRIC-STO-002)
+
+Used for reagents at 4 °C: defibrinated bovine blood and its aliquots, glucose stock,
+buffers, and kit components that must not freeze.
+
+- Set point **4 °C**. Record the temperature weekly on the door log.
+- Blood aliquots: label with product, lot, date opened, volume and planned expiry.
+  Best practice is to use within **3–5 days of opening**, with 7 days at 4 °C as the
+  absolute limit. See [Storage and preparation of defibrinated bovine blood](../03-artificial-tick-feeding/01-blood.qmd).
+- Defrost and clean the interior with 70% ethanol every 6 months, or whenever
+  anything spills.
+- Discard unlabelled items at each clean-out. Anything with no owner and no date goes.
+
+# The ice machine (CTRIC-GEN-014)
+
+- Use the dedicated scoop and keep it in its holder, never buried in the ice.
+- Never put a sample tube, a bottle or your hand directly into the ice bin.
+- Clean and sanitise the bin and scoop monthly with a food-safe sanitiser, and
+  descale per the manufacturer's schedule depending on local water hardness.
+- If the ice looks cloudy, smells, or production drops, stop using it and tell
+  Luis Anholeto: it usually means the filter or the water line needs service.
+- [Scotsman service and manuals](https://www.scotsman-ice.com/support)
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial equipment SOP |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

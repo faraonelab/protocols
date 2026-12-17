@@ -1,0 +1,209 @@
+---
+title: "TrueMark multiplex qPCR: panels 1 and 2"
+author: Faraone Lab
+date: "2026-12-17"
+version: 1.0
+---
+
+::: callout-important
+## Safety Requirements
+
+- Lab coat, nitrile gloves and safety glasses throughout.
+- Prepare the reaction mix in the clean pre-PCR area. **Never bring amplified
+  product back into it.** Separate pipettes, tips and lab coat for pre- and post-PCR.
+- Use filter tips for every template transfer, and a dedicated pipette for the
+  controls.
+- TaqPath master mix and the 20X panels are light-sensitive and must stay cold.
+- Treat tick lysates as potentially infectious: all handling in the
+  [biosafety cabinet](../02-equipments/13-biosafety-cabinet.qmd).
+:::
+
+# Purpose
+
+Detection of tick-borne pathogens in individual tick DNA extracts using the TrueMark
+custom multiplex panels (cat. A40000627) on the
+[QuantStudio 5](../02-equipments/05-quantstudio5.qmd), 96-well 0.2 mL block.
+This page covers **panels 1 and 2 only**, run side by side on one plate.
+
+For the full six-panel CTRIC service workflow and the Presence/Absence analysis used
+for client reports, see [Multiplex qPCR](05-multplex-qpcr.qmd) and
+[LIMS: worksheets, plates and results](../06-lims/04-plates-and-results.qmd).
+
+| Panel | Multiplex ID | Targets |
+|---|---|---|
+| 1 | `Ba00000292_gmplx` | *Borrelia* genus; *Borrelia burgdorferi* s.s.; *Borrelia miyamotoi*; Ixodida spp. mitochondrial control |
+| 2 | `Ba00000296_gmplx` | *Anaplasma phagocytophilum*; *Babesia odocoilei*; *Babesia microti*; Ixodida spp. mitochondrial control |
+
+Research use only. Not for diagnostic procedures.
+
+# Materials and equipment
+
+## Reagents
+
+| Item | Catalogue | Notes |
+|---|---|---|
+| TaqPath 1-Step Multiplex Master Mix (No ROX) | A28521–A28523 | Keep on ice, protect from light |
+| TrueMark Panel 1 (20X) | A40000627 | Aliquot to avoid freeze–thaw |
+| TrueMark Panel 2 (20X) | A40000627 | |
+| Nuclease-free water | — | **Not DEPC-treated** |
+| Amplification control | TrueMark Custom DNA Control or Amplification Control I | Dilute to the working concentration validated by the lab |
+
+## Consumables
+
+- MicroAmp Optical 96-Well Reaction Plate (0.2 mL)
+- MicroAmp Optical Adhesive Film, 4311971 or 4360954
+- MicroAmp Optical Film Compression Pad
+- Filter tips; nuclease-free tubes
+
+## Equipment
+
+- [QuantStudio 5 Real-Time PCR System](../02-equipments/05-quantstudio5.qmd)
+- [Plate centrifuge and vortex](../02-equipments/11-plate-handling.qmd)
+- [Biosafety cabinet](../02-equipments/13-biosafety-cabinet.qmd)
+
+# Procedure
+
+## 1. DNA extraction
+
+Extract one tick per reaction. Use the
+[MagMAX Prime Viral/Pathogen extraction protocol](08-magmax-viral-pathogen.qmd),
+which includes bead milling, proteinase K digestion and the pause step for the binding
+bead mix. Include one **negative extraction control (NEC)** per extraction batch —
+lysis buffer in place of a tick, carried through every step.
+
+Keep the eluates **on ice** for same-day qPCR. If they were frozen, thaw on ice.
+
+## 2. Reaction mix
+
+Prepare one mix per panel. The example is for n = 48 wells including 20% overage.
+
+| Component | Per well | Per panel mix (n = 48 + 20%) |
+|---|---|---|
+| TaqPath 1-Step Multiplex Master Mix | 5 µL | 288 µL |
+| TrueMark Panel (20X) | 1 µL | 57.6 µL |
+| Nuclease-free water | 9 µL | 518.4 µL |
+| **Total mix** | **15 µL** | **864 µL** |
+
+For a full plate of 96 reactions per panel: 576 µL master mix, 115.2 µL panel,
+1,036.8 µL water.
+
+::: callout-note
+## 96 wells or 96 samples?
+
+96 **samples** across both panels is 192 reactions, so **two plates** — one per
+panel, each holding up to 93 samples plus three controls.
+:::
+
+## 3. Plate setup
+
+1. Thaw reagents and eluates on ice. Vortex gently, then spin down. Keep the panels
+   out of the light and everything cold.
+2. Dilute the amplification control to its working concentration.
+3. Prepare the panel 1 and panel 2 reaction mixes.
+4. Dispense **15 µL per well**: panel 1 mix in **columns 1–6**, panel 2 mix in
+   **columns 7–12**.
+5. Add **5 µL template per well** — eluate, diluted amplification control, water
+   (NTC) or the extracted NEC. Filter tips; a separate pipette for the controls.
+6. Seal with **MicroAmp Optical Adhesive Film only** and press firmly across the
+   whole plate.
+7. Vortex on a flat rubber surface for 30–60 s (centre, corners, centre), then
+   centrifuge **1–2 min at ≥ 650 × g**.
+8. Hold at 2–8 °C and start the run **within 1 hour**.
+
+::: callout-warning
+## Never heat-seal a qPCR plate
+
+Use the optical adhesive film. The [heat sealer](../02-equipments/11-plate-handling.qmd)
+is for storage and extraction plates only — its seal is not optically clear and will
+ruin the run.
+:::
+
+## 4. Instrument setup
+
+Design and Analysis Software v2.7 or later, Quantification–TaqMan template, Standard
+run mode, Standard Curve analysis.
+
+| Setting | Value |
+|---|---|
+| Block | 96-well, 0.2 mL |
+| Reaction volume | 20 µL |
+| Heated cover | 105 °C |
+| Passive reference | None |
+| Targets | Only the dyes present in each panel (FAM, VIC, ABY, JUN); Ixodida internal control = Cy5 |
+| Quencher | None |
+
+Rename the targets for each panel so the output is readable. Place the compression
+pad **grey side down** on the plate, load it, and start the run.
+
+## 5. Cycling
+
+| Step | Temperature | Time | Cycles | Ramp |
+|---|---|---|---|---|
+| UNG incubation | 25 °C | 2 min | 1 | 1.6 °C/s |
+| Preincubation | 85 °C | 10 min | 1 | 1.6 °C/s |
+| Activation | 95 °C | 2 min | 1 | 1.6 °C/s |
+| Denaturation | 95 °C | 3 s | 40 | 1.6 °C/s |
+| Annealing / extension | 60 °C | 32 s | (40) | 1.6 °C/s |
+
+The 53 °C reverse-transcription step is **omitted**: it applies only to panels with
+RNA targets, and panels 1 and 2 are DNA-only. Panel 6 (Powassan virus) does need it.
+
+## 6. Analysis
+
+- Automatic baseline, start cycle 5, end cycle auto.
+- Set a **manual threshold per target**. Do not use automatic thresholds.
+- Cq cutoffs follow the lab validation (the CTRIC service uses a Cq cutoff of 37 in
+  the Presence/Absence module).
+
+The run is valid when:
+
+- the amplification control is **positive**;
+- the NTC and the NEC are **negative**;
+- the **Ixodida control amplifies in every tick sample**. If it does not, the
+  Absence calls for that tick are unreliable — re-extract or retest.
+
+::: callout-note
+## To confirm before running
+
+- **Dye per target.** The user guide gives a generic dye list only; check the panel
+  product information sheet for the exact assignment.
+- **Extraction script and plate volumes.** Follow the KingFisher script and the
+  MagMAX Prime kit manual — see the
+  [KingFisher Duo Prime page](../02-equipments/04-kingfisher-duo-prime.qmd).
+:::
+
+# Troubleshooting
+
+| Problem | Likely cause | Action |
+|---|---|---|
+| No amplification anywhere, controls included | Master mix or panel omitted; wrong dye set; plate upside down | Check the plate setup and the target/dye list; repeat |
+| NTC amplifies | Contamination of mix, water or work area | Discard the mix, decontaminate the pre-PCR area, use fresh aliquots, repeat |
+| NEC amplifies | Carry-over during extraction | Re-extract the whole batch; do not report |
+| Ixodida control absent in a tick | Failed extraction, inhibition, or degraded tick | Re-extract; consider a 1:10 dilution of the eluate for inhibition |
+| Low or jagged curves | Plate not sealed, not spun, or bubbles | Reseal, spin again, repeat |
+| High baseline / noisy signal | Passive reference set, or film not optical | Set passive reference None; use optical adhesive film |
+
+# Manufacturer resources
+
+- [TaqPath 1-Step Multiplex Master Mix (No ROX)](https://www.thermofisher.com/order/catalog/product/A28521)
+- [TrueMark tick-borne pathogen assays](https://www.thermofisher.com/ca/en/home/life-science/pcr/real-time-pcr/real-time-pcr-assays/truemark-assays.html)
+- [QuantStudio 5 support and documents](https://www.thermofisher.com/ca/en/home/technical-resources/technical-reference-library/quantstudio-real-time-pcr-system-support.html)
+
+# Related protocols
+
+- [Tick identification and surface decontamination](01-tick-ID-decontamination.qmd)
+- [MagMAX Prime Viral/Pathogen extraction](08-magmax-viral-pathogen.qmd)
+- [Multiplex qPCR, full CTRIC workflow](05-multplex-qpcr.qmd)
+- [LIMS: worksheets, plates and results](../06-lims/04-plates-and-results.qmd)
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial protocol, panels 1 and 2 |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

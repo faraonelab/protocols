@@ -1,0 +1,450 @@
+---
+title: Nested PCR for *Borrelia burgdorferi* detection in ticks
+author: Luís Adriano Anholeto
+date: "2026-03-20"
+version: 1.0
+
+editor: 
+  markdown: 
+    wrap: 72
+
+format:
+  html: default
+bibliography: references.bib
+---
+
+::: callout-important
+## Safety Requirements
+
+- Wear **gloves, lab coat, and safety goggles** at all times.
+- All PCR setup must be performed in a dedicated **UV-irradiated PCR
+  cabinet** cleaned with **70% ethanol** before and after each use.
+- Keep **Round 1 (outer) and Round 2 (inner) PCR setups physically
+  separated** from each other, and from the spaces used for DNA
+  extraction and gel electrophoresis.
+- Treat all tick-derived DNA as **potentially infectious biological
+  material**.
+- Handle **ethidium bromide** (if used) in a designated area following
+  institutional hazardous chemical protocols.
+- Dispose of gels and reaction tubes according to **institutional
+  biosafety and chemical waste regulations**.
+:::
+
+# Purpose
+
+This protocol describes the **nested polymerase chain reaction (nPCR)
+detection of *Borrelia burgdorferi* sensu lato** in DNA extracts from
+individual ixodid ticks, as applied in Canadian tick surveillance
+programmes [@wills2018; @lewis2021].
+
+Two successive rounds of PCR are performed per target gene: a first
+round using **outer (external) primers** that produce a long amplicon,
+followed by a second round using **inner (internal) primers** that
+anneal within the first amplicon to generate a shorter, confirmatory
+fragment. The nested approach improves both **sensitivity** and
+**specificity** relative to conventional single-round PCR [@wills2018].
+
+Two independent *B. burgdorferi* gene targets are amplified in parallel
+to maximise specificity:
+
+- **FlaB** (Flagellin B / *flaB*): encodes a major flagellar filament
+  protein; chromosomally encoded. The interior variable region targeted
+  by these primers discriminates *B. burgdorferi* sensu lato from
+  relapsing fever spirochetes and other bacteria.
+- **OspA** (Outer surface protein A / *ospA*): encodes a tick
+  midgut-colonisation lipoprotein; plasmid-encoded. OspA primers in this
+  protocol are specific for *B. burgdorferi* sensu stricto.
+
+A tick specimen is considered **positive for *B. burgdorferi*** only
+when inner amplicons from **both FlaB and OspA** targets are detected by
+agarose gel electrophoresis [@wills2018; @lewis2021]. The protocol has
+been estimated to yield false-positive and false-negative rates of 0.17%
+and 0.0063%, respectively [@wills2018].
+
+# Scope
+
+This protocol applies to:
+
+- **molecular detection of *Borrelia burgdorferi* sensu stricto** in DNA
+  extracts from individual ixodid ticks
+- **surveillance studies** measuring *B. burgdorferi* infection
+  prevalence in field-collected or passively received tick populations
+
+The protocol is validated for DNA extracts from:
+
+- *Ixodes scapularis*
+- *Ixodes cookei*
+- *Dermacentor variabilis*
+- other ixodid tick species processed as per
+  [the DNA extraction protocol](02-dna-extraction.qmd)
+
+# Roles and Responsibilities
+
+### Principal Investigator
+
+- Ensures the protocol follows laboratory biosafety and experimental
+  standards.
+- Interprets ambiguous or equivocal results.
+- Approves revisions to the SOP.
+
+### Laboratory Personnel
+
+- Set up PCR reactions in the designated UV-irradiated PCR cabinet.
+- Maintain strict spatial separation between Round 1 and Round 2
+  reagents and workspaces.
+- Prepare and run agarose gels; record all results including controls.
+
+### Laboratory Manager
+
+- Maintains primer stocks, GoTaq Master Mix inventory, and buffer
+  stocks.
+- Ensures PCR cabinet UV lamp is functional and irradiation time is
+  recorded in the equipment log.
+- Oversees thermocycler calibration.
+
+# Definitions
+
+**Nested PCR (nPCR)**\
+A two-round amplification strategy in which the product of an outer PCR
+serves as the template for an inner PCR, with primers that bind within
+the first amplicon.
+
+**Outer primers**\
+Primers used in Round 1, flanking a large region of the target gene;
+produce a long amplicon.
+
+**Inner primers**\
+Primers used in Round 2, binding within the Round 1 amplicon to produce
+a shorter, internal confirmation fragment.
+
+**No-template control — "before" (NTC-B)**\
+A negative control tube prepared before opening the sample tube; detects
+contamination of reagents or the PCR environment.
+
+**No-template control — "after" (NTC-A)**\
+A negative control tube prepared after the sample tube has been opened;
+detects aerosol contamination arising from handling of the sample DNA.
+
+**Positive control**\
+A confirmed *B. burgdorferi*-positive tick DNA extract included to
+verify that amplification is proceeding correctly.
+
+**Annealing temperature**\
+The temperature at which primers bind to the template; varies between
+outer (55 °C) and inner (58 °C) primer pairs in this protocol.
+
+# Materials
+
+## Reagents
+
+- **GoTaq Green Master Mix (2×)** (Promega, cat. M7123)
+- Nuclease-free water
+- Primer stocks (see [Section 5.2](#primer-sets)) reconstituted to 100
+  µM in nuclease-free water; working stocks at **10 µM**, stored at −20
+  °C
+- Tick DNA extracts (from
+  [the DNA extraction protocol](02-dna-extraction.qmd))
+- Positive control DNA (confirmed *B. burgdorferi*-positive tick
+  extract)
+- Round 1 PCR products (for Round 2 template)
+
+## Gel electrophoresis
+
+- Agarose (molecular grade)
+- **SB buffer (1×)**: 0.02 M NaOH, 0.075 M boric acid, pH 8 (diluted
+  from 20× stock: 0.2 M NaOH, 0.8 M boric acid)
+- Ethidium bromide (10 mg/mL stock) **or** alternative intercalating DNA
+  stain (e.g., SYBR Safe)
+- 100 bp DNA ladder
+- Electrophoresis tank, power supply, gel tray, combs
+
+## Equipment
+
+- UV-irradiated PCR cabinet (e.g., Misonix or equivalent; UV lamp
+  functional)
+- Thermal cycler with heated lid (≥105 °C)
+- Desktop microcentrifuge (pulse-spin capable)
+- Vortex mixer
+- Horizontal gel electrophoresis system
+- UV transilluminator or gel documentation system (e.g., BioRad Fluor-S
+  MultiImager with Quantity One software)
+- Micropipettes (2, 10, 20, 100, 200 µL) with aerosol-barrier tips
+- 0.2 mL PCR strip tubes or 96-well PCR plate
+
+## Personal protective equipment
+
+- Nitrile gloves
+- Lab coat
+- Safety goggles
+- UV-protective face shield (for transilluminator use)
+
+# Procedure
+
+## 1. PCR cabinet preparation
+
+::: callout-warning
+## Decontamination is mandatory
+
+Amplicon carry-over contamination is the most common source of
+false-positive results in nested PCR. All stages of DNA handling (tick
+homogenisation, DNA extraction, PCR setup, and gel electrophoresis)
+**must be performed in separate rooms with independent air flows**.
+Never bring Round 1 or Round 2 PCR products back into the area used for
+reaction setup.
+:::
+
+1.  Clean all interior surfaces of the PCR cabinet with **70% ethanol**.
+    Allow to dry completely.
+
+2.  Irradiate the cabinet with **UV light for a minimum of 15 minutes**
+    before beginning reaction setup. Record irradiation time in the
+    equipment log.
+
+3.  Confirm all consumables and reagents destined for PCR setup have
+    never been exposed to post-amplification areas.
+
+4.  Change gloves immediately before working in the PCR cabinet.
+
+## 2. Primer sets {#primer-sets}
+
+Two independent gene targets are amplified in separate reactions for
+each tick sample. The following primer pairs are used as described in
+[@wills2018] and [@lewis2021]:
+
+### FlaB primers
+
+| Primer name | Role            | Sequence (5′ → 3′)      | Product size | Annealing T |
+|--------------|--------------|------------------|:------------:|:------------:|
+| FlaB Out Fw | Round 1 forward | `gcatcactttcagggtctca`  |    503 bp    |    55 °C    |
+| FlaB Out Rv | Round 1 reverse | `tggggaacttgattagcctg`  |    503 bp    |    55 °C    |
+| FlaB In Fw  | Round 2 forward | `ctttaagagttcatgttggag` |    447 bp    |    58 °C    |
+| FlaB In Rv  | Round 2 reverse | `tcattgccattgcagattgt`  |    447 bp    |    58 °C    |
+
+### OspA primers
+
+| Primer name | Role            | Sequence (5′ → 3′)      | Product size | Annealing T |
+|--------------|--------------|------------------|:------------:|:------------:|
+| OspA Out Fw | Round 1 forward | `cttgaagttttcaaagaagat` |    487 bp    |    55 °C    |
+| OspA Out Rv | Round 1 reverse | `caactgctgacccctctaat`  |    487 bp    |    55 °C    |
+| OspA In Fw  | Round 2 forward | `acaagagcagacggaaccag`  |    350 bp    |    58 °C    |
+| OspA In Rv  | Round 2 reverse | `ttggtgccatttgagtcgta`  |    350 bp    |    58 °C    |
+
+::: callout-note
+## Primer specificity note
+
+FlaB primers detect *B. burgdorferi* sensu stricto and other closely
+related *Borrelia* genospecies of the Lyme borreliosis complex. OspA
+primers are specific for *B. burgdorferi* sensu stricto. Amplification
+from both loci is required to confirm *B. burgdorferi* s.s.
+[@wills2018].
+:::
+
+## 3. Reaction setup — Round 1 (outer primers)
+
+Prepare **four sets of reactions** per sample run:
+
+- FlaB Round 1 for each tick specimen
+- OspA Round 1 for each tick specimen
+- Two negative controls per target: NTC-B (before) and NTC-A (after)
+- One positive control per target
+
+Reactions are **25 µL total volume**. Prepare a separate master mix for
+each target. Add template DNA **last** and **one tube at a time**; close
+each tube immediately after addition before opening the next.
+
+**Per reaction composition:**
+
+| Component                           | Volume      |
+|-------------------------------------|-------------|
+| GoTaq Green Master Mix (2×)         | 12.5 µL     |
+| Nuclease-free water                 | 8.5 µL      |
+| 10 µM forward primer                | 1.0 µL      |
+| 10 µM reverse primer                | 1.0 µL      |
+| **DNA template (or water for NTC)** | **2.0 µL**  |
+| **Total**                           | **25.0 µL** |
+
+1.  Prepare master mix (all components except template) for the total
+    number of reactions + 10% overage.
+
+2.  Aliquot **23 µL** of master mix into each labelled PCR tube.
+
+3.  Add **2 µL** of the appropriate template (tick DNA, nuclease-free
+    water for NTC, or positive control DNA) to each tube.
+
+4.  Cap tubes and **pulse-centrifuge** (2–5 seconds) to consolidate the
+    reaction mixture.
+
+## 4. Thermocycler programme — Round 1
+
+Programme the thermal cycler as follows [@wills2018; @lewis2021]:
+
+| Step                 | Temperature | Duration | Cycles |
+|----------------------|-------------|----------|--------|
+| Initial denaturation | 95 °C       | 5 min    | 1      |
+| Denaturation         | 95 °C       | 15 s     | × 40   |
+| Annealing            | **55 °C**   | 30 s     | × 40   |
+| Extension            | 72 °C       | 45 s     | × 40   |
+| Final extension      | 72 °C       | 5 min    | 1      |
+| Hold                 | 4 °C        | ∞        | —      |
+
+Place samples in the thermocycler and run the programme. Round 1
+products may be stored at 4 °C overnight or at −20 °C for longer periods
+before proceeding to Round 2.
+
+## 5. Reaction setup — Round 2 (inner primers)
+
+::: callout-important
+## Change gloves and tips before Round 2
+
+Round 1 products contain high copy-number amplicons. **Set up Round 2
+reactions in the UV-irradiated PCR cabinet using fresh tips and freshly
+changed gloves.** Round 1 product tubes must not be opened in the same
+area as Round 2 reaction setup.
+:::
+
+Round 2 uses **2 µL of the Round 1 product** as template. Reaction
+composition is identical to Round 1 except that inner primers replace
+outer primers.
+
+**Per reaction composition:**
+
+| Component                                                 | Volume      |
+|-----------------------------------------------------------|-------------|
+| GoTaq Green Master Mix (2×)                               | 12.5 µL     |
+| Nuclease-free water                                       | 8.5 µL      |
+| 10 µM inner forward primer                                | 1.0 µL      |
+| 10 µM inner reverse primer                                | 1.0 µL      |
+| **Round 1 product (or Round 1 NTC product for controls)** | **2.0 µL**  |
+| **Total**                                                 | **25.0 µL** |
+
+Include:
+
+- A Round 2 NTC-B using 2 µL of the Round 1 NTC-B product.
+- A Round 2 NTC-A using 2 µL of the Round 1 NTC-A product.
+- A Round 2 positive control using 2 µL of the Round 1 positive control
+  product.
+
+## 6. Thermocycler programme — Round 2
+
+Use the **same thermocycler programme as Round 1**, but adjust the
+**annealing temperature to 58 °C** to accommodate the inner primers
+[@wills2018; @lewis2021]:
+
+| Step                 | Temperature | Duration | Cycles |
+|----------------------|-------------|----------|--------|
+| Initial denaturation | 95 °C       | 5 min    | 1      |
+| Denaturation         | 95 °C       | 15 s     | × 40   |
+| Annealing            | **58 °C**   | 30 s     | × 40   |
+| Extension            | 72 °C       | 45 s     | × 40   |
+| Final extension      | 72 °C       | 5 min    | 1      |
+| Hold                 | 4 °C        | ∞        | —      |
+
+## 7. Agarose gel electrophoresis
+
+1.  Prepare a **1.2% agarose gel** in **1× SB buffer** (0.02 M NaOH,
+    0.075 M boric acid, pH 8). Add approximately **5 µL of ethidium
+    bromide** (or equivalent DNA stain) to the molten agarose before
+    pouring, if pre-staining the gel. Allow to solidify (15–20 min).
+
+2.  Place the gel in the electrophoresis tank submerged in 1× SB running
+    buffer.
+
+3.  Load **10 µL** of each Round 2 PCR product. Include:
+
+    - **5 µL of 100 bp DNA ladder** in the first and last lanes
+    - NTC-B and NTC-A lanes for each target
+    - Positive control lane for each target
+
+4.  **Electrophorese at 107 V (5 V/cm) for 1 hour.**
+
+5.  Visualise and document the gel using a transilluminator and gel
+    documentation system. Save gel images with sample identifications
+    annotated.
+
+## 8. Result interpretation
+
+| Result | Criterion |
+|------------------------------------|------------------------------------|
+| **Positive** | Inner amplicons of the expected size detected for **both FlaB (\~447 bp) and OspA (\~350 bp)** |
+| **Negative** | No inner amplicons detected for either target |
+| **Equivocal** | Inner amplicon detected for only one target |
+| **Invalid** | Positive control failed; repeat entire assay |
+
+::: callout-warning
+## Equivocal results
+
+A specimen showing an inner amplicon for **only one** of the two targets
+(FlaB or OspA alone) is equivocal and must not be classified as
+positive. Possible explanations include:
+
+- Low template DNA at or near the detection limit — re-test with
+  undiluted extract.
+- Reagent or aerosol contamination (OspA single-positive) — check NTC-A;
+  if positive, discard run.
+- FlaB single-positive could indicate a related *Borrelia* genospecies
+  not captured by the OspA primers.
+
+Equivocal samples should be re-extracted and re-tested. Reproducibly
+equivocal results should be recorded as such with the target gene noted.
+For confirmation, amplicons can be sequenced and compared with reference
+*B. burgdorferi* sequences [@wills2018].
+:::
+
+::: callout-note
+## Controls
+
+- **Both NTC-B and NTC-A must be negative** for both rounds and both
+  targets. A band in NTC-B indicates reagent contamination — discard all
+  reagents and decontaminate the PCR cabinet. A band in NTC-A indicates
+  aerosol contamination — decontaminate the PCR cabinet and discard
+  results from that run.
+- **The positive control must show bands for both FlaB and OspA.** A
+  failed positive control means results for that run are invalid.
+:::
+
+# Expected outcomes
+
+A correctly executed nested PCR assay will produce:
+
+- clear, discrete inner amplicon bands at the expected sizes (\~447 bp
+  FlaB; \~350 bp OspA) in positive specimens
+- no bands in any NTC lane
+- *B. burgdorferi* infection prevalence in *I. scapularis* from endemic
+  Canadian Maritime regions typically in the range of **9–21%**, which
+  serves as a benchmark for assay performance [@lewis2021]
+
+Typical processing time:
+
+| Step                                    | Duration                    |
+|-----------------------------------------|-----------------------------|
+| PCR cabinet preparation                 | 15–20 min                   |
+| Round 1 setup (per batch of 24 samples) | 30–45 min                   |
+| Round 1 thermocycling                   | \~2.5 h                     |
+| Round 2 setup                           | 30–45 min                   |
+| Round 2 thermocycling                   | \~2.5 h                     |
+| Gel preparation and electrophoresis     | \~1.5 h                     |
+| **Total**                               | **\~8 h (one working day)** |
+
+# Related protocols
+
+For DNA extraction from tick specimens prior to nested PCR see: [DNA
+extraction from tick specimens](02-dna-extraction.qmd)
+
+For tick identification and surface decontamination see: [Tick
+identification and surface decontamination for
+PCR](01-tick-ID-decontamination.qmd)
+
+For long-term storage of tick specimens see: [Storage and preservation
+of tick specimens](../06-lims/03-samples-and-storage.qmd)
+
+# Revision History
+
+| Version | Date       | Author         | Description      |
+|---------|------------|----------------|------------------|
+| 1.0     | 2026-03-20 | L. A. Anholeto | Initial protocol |
+
+<button onclick="window.print()" class="print-button" title="Print Protocol">
+
+<i class="bi bi-printer"></i>
+
+</button>

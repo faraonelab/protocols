@@ -1,0 +1,132 @@
+---
+title: "Bead Mill 24 Homogenizer (CTRIC-EXT-001)"
+author: Faraone Lab
+date: last-modified
+---
+
+::: callout-important
+## Safety Requirements
+
+- Wear **gloves, lab coat and safety goggles**.
+- Load and unload tubes containing tick material inside the **Class II A2 biosafety cabinet**.
+- Only use tubes rated for bead milling (screw-cap, O-ring sealed). Snap-cap tubes
+  burst and aerosolise the sample.
+- Never run the instrument with the lid open or the interlock defeated.
+- Let samples cool between bursts. Hot lysates degrade nucleic acids and can build
+  pressure inside the tube.
+:::
+
+# What it is
+
+| | |
+|---|---|
+| Machine ID | CTRIC-EXT-001 (asset tag CTRIC-002) |
+| Instrument | Fisherbrand Bead Mill 24 Homogenizer |
+| Catalogue / serial | 15340163 / FBU21463 |
+| Location | INN 250 |
+| Criticality | High |
+| Responsible | Luis Anholeto (backup: N. Faraone) |
+| Service contact | Arun.Balachandran@thermofisher.com |
+
+The Bead Mill 24 disrupts tissue by shaking tubes filled with beads at a set speed
+for a set time. In this lab it is the **first step of every tick nucleic-acid
+extraction**: it breaks the chitinous cuticle so that lysis buffer can reach the
+internal tissue. It holds 24 × 2 mL tubes.
+
+# Where it is used
+
+- [Tick pathogen detection by multiplex real-time PCR](../04-dna-extraction/05-multplex-qpcr.qmd) — MagMAX CORE mechanical lysis
+- [Tick DNA extraction for TrueMark panels](../04-dna-extraction/06-truemark-panels.qmd) — MagMAX Prime, yttria-stabilised zirconia beads
+- [Tris-EDTA homogenisation for DNA and macromolecules](../04-dna-extraction/07-tris-edta-homogenisation.qmd)
+
+# Settings used in this lab
+
+| Workflow | Beads | Buffer | Speed | Time |
+|---|---|---|---|---|
+| MagMAX CORE (fecal-validated default) | 3 glass microbeads (A37489) | 400 µL Clarifying Solution | 6 m/s | 3 min |
+| Tris-EDTA macromolecule workflow | 2.0 mm zirconium | 250× volume homogenising buffer | 4 m/s | 1.5 min |
+| MagMAX Prime (TrueMark panels) | 2 × (2–2.5 mm) + ~100 µL 0.1 mm slurry | 800 µL Stool Lysis Buffer | per kit | 3 × 30 s, ~1 min cooling between bursts |
+
+::: callout-warning
+## The 6 m/s setting is not validated for ticks
+
+The manufacturer's 6 m/s / 3 min setting was validated for bacteria in faecal
+matrices, not for tick cuticle. Before standardising on it, run it side by side
+against 4 m/s / 1.5 min and compare DNA yield, A~260~/A~280~ and downstream Cq.
+Record which setting you used in the extraction log for every batch.
+:::
+
+# Operating procedure
+
+## Before the run
+
+1. Check that the chamber is clean and dry and that no beads or tube fragments are loose inside.
+2. Balance the load: distribute tubes symmetrically in the 24-tube rack. An unbalanced
+   load makes the instrument walk across the bench and shortens the motor's life.
+3. Confirm every cap is fully tightened. Caps are the single most common failure point.
+
+## Running
+
+1. Power on at the switch on the rear.
+2. Set **Speed** (m/s), **Time** (min:s), and, if cycling, the **number of cycles**
+   and the **dwell (rest) time** between them.
+3. Close and latch the lid.
+4. Press **Start**. The instrument will not start with the lid open.
+5. Wait for the run to finish before opening. Do not open mid-run to check a sample.
+
+## After the run
+
+1. Let the tubes sit for 30 s so that aerosols settle before opening the lid.
+2. Move the rack into the biosafety cabinet before opening any tube.
+3. Centrifuge as the protocol specifies before transferring the lysate.
+4. Wipe the chamber and the rack with 70% ethanol. If a tube has leaked, decontaminate
+   with 10% bleach, 10 min contact time, then wipe with water and 70% ethanol.
+5. Record the run in the instrument log: date, operator, samples, speed, time, cycles.
+
+# Maintenance
+
+| Interval | Task |
+|---|---|
+| Every run | Wipe the chamber and rack with 70% ethanol; check for leaked tubes |
+| Weekly | Inspect the rack and lid gasket for cracks; check that the lid latches firmly |
+| Monthly | Check the ventilation slots at the rear are not blocked; vacuum dust |
+| Annually | Vendor service and verification of speed and timer |
+
+Consumables: Fisherbrand bead kits, screw-cap 2 mL tubes with O-rings, yttria-stabilised
+zirconia beads (2–2.5 mm and 0.1 mm), MagMAX CORE Glass Microbeads (A37489).
+
+# Troubleshooting
+
+| Problem | Likely cause | What to do |
+|---|---|---|
+| Instrument walks across the bench | Unbalanced load, or feet not on a level surface | Stop, rebalance the rack symmetrically, check the bench is level |
+| Tubes crack or caps pop | Wrong tube type, or over-filled | Use O-ring screw-cap tubes only; keep total volume below the tube's rated fill |
+| Sample is warm after the run | Too many cycles with no rest | Add a 1 min dwell between bursts; cool tubes on ice |
+| Poor lysis, low DNA yield | Too few beads, speed too low, or cuticle intact | Add glass microbeads, raise speed/time, confirm the tick is fully submerged in buffer |
+| Will not start | Lid not latched, or interlock fault | Re-latch the lid; if it persists, tag out of service and call the vendor |
+
+# Manufacturer resources
+
+- Product page: [Fisherbrand Bead Mill 24 Homogenizer, 15340163 (Fisher Scientific Canada)](https://www.fishersci.ca/shop/products/bead-mill-24-homogenizer-1/15340163)
+- [Fisherbrand Bead Mill 24 product fact sheet (PDF)](https://www.fishersci.it/content/dam/fssite/eu/brands/f/22640---fisherbrand/13757_Bead_Mill_24_EN_new.pdf)
+- The same instrument is sold as the Omni Bead Ruptor 24; its manual covers the same
+  mechanics: [Bead Ruptor 24 user manual (PDF)](https://resources.revvity.com/pdfs/03-241C-%20Bead%20Ruptor%2024%20User%20Manual.pdf)
+- Beads: [MSE Supplies yttria-stabilised zirconia beads](https://www.msesupplies.com/collections/yttrium-stabilized-zirconia-beads)
+
+::: callout-note
+Fisher does not publish a manual under catalogue 15340163 on its public site. If you
+need the exact document for this unit, call Fisher Scientific customer service
+(1-800-234-7437) with the catalogue number and the serial number FBU21463.
+:::
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial equipment SOP |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

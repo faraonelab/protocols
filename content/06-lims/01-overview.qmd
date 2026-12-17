@@ -1,0 +1,157 @@
+---
+title: "CTRIC LIMS (SENAITE): overview and key concepts"
+author: Faraone Lab
+date: "2026-12-17"
+version: 1.0
+---
+
+# What this section is
+
+**CTRIC** — the Canadian Tick Research and Innovation Centre — runs its tick pathogen
+testing service on **SENAITE LIMS 2.6**, a laboratory information management system.
+These pages are the working guide: from registering a client through to publishing
+the report and preparing the invoice.
+
+| | |
+|---|---|
+| System | SENAITE LIMS 2.6 |
+| Address, on the lab network | `http://10.42.0.1:8080/ctric` (Chrome recommended) |
+| Address, on the LIMS laptop itself | `http://127.0.0.1:8080/ctric` |
+| Assay | Tick pathogen testing by multiplex qPCR on the [QuantStudio 5](../02-equipments/05-quantstudio5.qmd) |
+| Guide version | Based on CTRIC LIMS User Guide v1.0, 10 December 2026 |
+
+::: callout-note
+## "SENAITE", not "senate"
+
+SENAITE is the open-source LIMS platform the system is built on. You will see the
+name throughout the interface and in these pages.
+:::
+
+# The pages in this section
+
+| Page | Covers |
+|---|---|
+| This page | Concepts, roles, sample states, settings |
+| [Clients, batches and registration](02-clients-and-registration.qmd) | The Excel form, adding clients and contacts, batches, registering samples |
+| [Samples, tick ID and storage](03-samples-and-storage.qmd) | Receiving, labels, manual tick identification, freezer storage |
+| [Worksheets, plates and results](04-plates-and-results.qmd) | Planning the plate, running it, Diomni analysis, importing results, submitting and verifying |
+| [Retests, problems and troubleshooting](05-retests-and-problems.qmd) | Retract, retest, reject, invalidate; import errors; common problems |
+| [Publishing, invoices and checklists](06-publishing-and-invoices.qmd) | Interpretation, publishing the report, invoices, daily checklist, panel list |
+
+# Who can do what
+
+Permissions come from roles. Steps marked **LAB MANAGER ONLY** are restricted.
+
+| User | Roles | In practice |
+|---|---|---|
+| Luis Anholeto (lab manager) | Analyst, LabClerk, LabManager, Preserver, Publisher, Sampler, SamplingCoordinator, Verifier, Manager | Everything, including verifying results, publishing reports, invoices and system setup |
+| Gemma Rawson (analyst) | Analyst, LabClerk, Preserver, Sampler, SamplingCoordinator, StorageAssistant, StorageManager | Registers clients, contacts, batches and samples; manages storage; creates worksheets; enters and submits results. Cannot verify or publish |
+| `qpcr-import` | LabManager | Technical account used by the automatic qPCR import program. Nobody logs in with it |
+
+::: callout-important
+## Verifying and publishing are lab-manager only
+
+**Verify** needs the Verifier role and **Publish** needs the Publisher role. New
+staff must not be given these roles unless the lab manager decides so. Worksheets
+and storage are **not** restricted: every analyst can create worksheets and manage
+storage.
+:::
+
+# Settings that shape the workflow
+
+| Setting | Value | What it means for you |
+|---|---|---|
+| Auto-receive samples | ON | A sample is **Received** the moment you save it. Register a sample only when the tube is physically in the lab |
+| Date sampled required | ON | Every sample needs a Date Sampled |
+| Max. samples per Add form | 50 | Up to 50 ticks on one registration screen |
+| Worksheet management / access | Open to analysts | Analysts create worksheets and see all of them |
+| Self-verification | Allowed, 1 verification required | In practice the lab manager verifies |
+| Automatic verification of samples | ON | A sample becomes Verified when all its analyses are |
+| Default worksheet layout | Classic | Switch to MultiWell Plate with the layout selector |
+| Currency / VAT | Can$ / 14% | |
+| Default turnaround / retention | 5 days / 90 days | |
+
+# Key concepts
+
+| Term | What it is | CTRIC example |
+|---|---|---|
+| Client | The organisation or researcher who sends samples and receives reports and invoices | Laura Ferguson (`LFerguson`) |
+| Contact | A person at the client who receives reports | Madeline Macneil |
+| Sample | **One tick in one tube** | `TICK-0511` |
+| Sample ID | Assigned by SENAITE: sample-type prefix + counter. **This is the name used in Diomni** | `TICK-0001` |
+| Client Sample ID | The client's own name for the tick, written on the tube | `NS-LUN-0001` |
+| Sample type | Tick – individual (prefix TICK, 90-day retention) | |
+| Analysis service | One test, e.g. *Borrelia* genus, Sex | |
+| Analysis profile (panel) | A bundle of tests with one price; what the client orders | Borrelia + Anaplasma/Babesia (6 pathogens) |
+| Batch | A folder grouping one submission or season | `TS2026-01` |
+| Worksheet | The analyst's working document for one qPCR plate | `WS-002` |
+| Worksheet template | A pre-defined layout for one TrueMark panel, 96 wells, 94 samples | P1 Borrelia |
+| Result | Pathogen results are **Presence** or **Absence**; qPCR also stores Cq, Cq conf, Amp score, Delta Rn | Presence, Cq 24.6 |
+| Submit / Verify / Publish | The three stages: analyst submits, lab manager verifies, lab manager publishes | |
+| Retract / Retest | Retract cancels a submitted result and creates a new analysis; Retest repeats a verified one | |
+| Remarks | Free notes on a sample. CTRIC keeps the collection site and GPS here | `NS-LUNWNL-1; 44.466; -64.616; Lunenburg` |
+| Storage | Records where a tube lives: facility, freezer, shelf, drawer, box, position | INN250 › Freezer −80 › … › A3-B1 (A8) |
+| Audit log | Automatic history of every change, with user and time | |
+
+# Sample states
+
+| State | Meaning | Who moves it on |
+|---|---|---|
+| Due | Registered but not received (does not occur while Auto-receive is ON) | Analyst receives |
+| Received | Tube is in the lab; analyses await results | Automatic on registration |
+| Stored | A storage position is recorded. Hidden from the Active list | Analyst stores / retrieves |
+| To be verified | All analyses have a submitted result | Analyst submits |
+| Verified | All analyses verified; ready for the report | Lab manager verifies |
+| Published | Report generated and sent | Lab manager publishes |
+| Rejected / Cancelled / Invalid | Sample or result set withdrawn | Analyst / lab manager |
+| Past Retention | The 90-day retention period is over | Automatic |
+
+::: callout-warning
+## "My sample disappeared"
+
+The default filter is **Active**, which hides stored and finished samples. Click
+**All** (or **Stored**) and search for the Sample ID.
+:::
+
+# The workflow at a glance
+
+| # | Step | Analyst | Lab manager | Page |
+|---|---|---|---|---|
+| 1 | Client sends the Excel form and the ticks | — | — | [Registration](02-clients-and-registration.qmd) |
+| 2 | Register client and contacts | ✓ | ✓ | [Registration](02-clients-and-registration.qmd) |
+| 3 | Create the batch | ✓ | ✓ | [Registration](02-clients-and-registration.qmd) |
+| 4 | Register samples | ✓ | ✓ | [Registration](02-clients-and-registration.qmd) |
+| 5 | Receive, print labels | ✓ | ✓ | [Samples and storage](03-samples-and-storage.qmd) |
+| 6 | Tick identification | ✓ | ✓ | [Samples and storage](03-samples-and-storage.qmd) |
+| 7 | Store samples | ✓ | ✓ | [Samples and storage](03-samples-and-storage.qmd) |
+| 8 | Create worksheet, auto-place | ✓ | ✓ | [Plates and results](04-plates-and-results.qmd) |
+| 9 | Run on the QuantStudio 5, analyse in Diomni | ✓ | ✓ | [Plates and results](04-plates-and-results.qmd) |
+| 10–11 | Export and import results | ✓ | ✓ | [Plates and results](04-plates-and-results.qmd) |
+| 12 | Review and submit results | ✓ | ✓ | [Plates and results](04-plates-and-results.qmd) |
+| 13 | Verify results | — | ✓ | [Plates and results](04-plates-and-results.qmd) |
+| 14 | Publish the report | — | ✓ | [Publishing](06-publishing-and-invoices.qmd) |
+| 15 | Invoice | — | ✓ | [Publishing](06-publishing-and-invoices.qmd) |
+| — | Retest / reject | request | ✓ | [Retests and problems](05-retests-and-problems.qmd) |
+
+# Finding your way around
+
+- The left menu has five entries: **Clients, Samples, Batches, Worksheets, Samples storage**.
+- The grey bar at the top changes with the page. On a sample it offers View,
+  Published results, Invoice, Audit Log and the status menu.
+- The magnifier at the top right searches the whole system; each list also has its
+  own search box.
+- Click a column title to sort. **Display Columns** chooses which columns are shown.
+- Tick the box at the left of one or more rows and action buttons appear at the
+  bottom of the list.
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Adapted from CTRIC LIMS User Guide v1.0 (10 December 2026) |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

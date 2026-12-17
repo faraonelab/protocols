@@ -1,0 +1,151 @@
+---
+title: "KingFisher Duo Prime purification system (CTRIC-EXT-003)"
+author: Faraone Lab
+date: last-modified
+---
+
+::: callout-important
+## Safety Requirements
+
+- Wear **gloves, lab coat and safety goggles**.
+- Prepare all plates inside the **Class II A2 biosafety cabinet**; the instrument
+  itself sits on the open bench.
+- Lysis and binding solutions contain **guanidinium salts**. Never mix guanidinium
+  waste with bleach: it releases cyanide gas. Keep a dedicated waste container.
+- Wash solutions contain **ethanol**: keep away from flames and hot plates.
+- Never put your hand under the magnetic head while the instrument is running.
+:::
+
+# What it is
+
+| | |
+|---|---|
+| Machine ID | CTRIC-EXT-003 (asset tag CTRIC-004) |
+| Instrument | Thermo Scientific KingFisher Duo Prime |
+| Catalogue / serial | 5400110 / 70682197 |
+| Location | INN 250 |
+| Criticality | High |
+| Responsible | Luis Anholeto (backup: N. Faraone) |
+| Service contact | Arun.Balachandran@thermofisher.com |
+
+The Duo Prime is an automated magnetic particle processor. It moves magnetic beads
+(and the nucleic acids bound to them) through a series of plates — lysis/binding,
+wash 1, wash 2, elution — using a 12-tip comb. It processes **up to 12 samples**
+per run in strip tubes, or 96 in deep-well plates with the appropriate head.
+
+# Where it is used
+
+- [Tick pathogen detection by multiplex real-time PCR](../04-dna-extraction/05-multplex-qpcr.qmd) — MagMAX CORE, script `MagMAX_CORE_DUO.bdz`
+- [Tick DNA extraction for TrueMark panels](../04-dna-extraction/06-truemark-panels.qmd) — MagMAX Prime Viral/Pathogen
+- [MagMAX Viral/Pathogen total nucleic acid protocol](../04-dna-extraction/08-magmax-viral-pathogen.qmd)
+
+# Scripts installed
+
+| Script | Kit | Used for |
+|---|---|---|
+| `MagMAX_CORE_DUO.bdz` | MagMAX CORE Nucleic Acid Purification Kit (A32702) | Bead-mill lysate from whole ticks |
+| `Viral-Pathogen-Kit-V1-ticks-LAA` | MagMAX Viral/Pathogen Total Nucleic Acid Kit | Total nucleic acid from tick lysate (lab-modified) |
+| MagMAX Prime script | MagMAX Prime Viral/Pathogen NA Isolation Kit (A58145) | TrueMark panel workflow, with a pause for the binding bead mix |
+
+::: callout-note
+## The lab-modified viral/pathogen script
+
+`Viral-Pathogen-Kit-V1-ticks-LAA` was modified by Luis Anholeto from the standard
+MagMAX Viral/Pathogen protocol. Its plate layout is: **A** sample (400 µL sample +
+550 µL bind mix: 530 µL binding buffer + 20 µL beads) · **C** wash 1, 500 µL wash
+buffer · **E** wash 2, 500 µL 80% ethanol · **G** wash 3, 250 µL 80% ethanol ·
+**H** tip comb · **elution strip A**, 100 µL elution solution. The proteinase K
+digest and binding step runs at **65 °C** and the elution at **70 °C**.
+Full step data is on the protocol page.
+:::
+
+# Operating procedure
+
+## 1. Before you start
+
+1. Confirm the correct script is on the instrument (**Home → protocol list**). If a
+   script is missing, load it from the USB stick.
+2. Pre-warm the elution buffer to 65 °C if the protocol asks for it.
+3. Check that the magnetic head and the tip combs are clean and dry.
+
+## 2. Prepare the plates
+
+Prepare every plate in the biosafety cabinet, in the order the script expects. For
+MagMAX CORE:
+
+| Position | Contents | Volume per sample |
+|---|---|---|
+| Sample / lysis-binding | Clarified lysate + proteinase K + lysis/binding mix | ≈840 µL |
+| Wash 1 | Wash 1 Solution (ethanol-supplemented if the kit lot requires it) | 500 µL |
+| Wash 2 | Wash 2 Solution | 500 µL |
+| Elution strip | Elution Buffer | 90 µL |
+
+Always include a **negative extraction control (NEC)**: a tube that goes through every
+step with buffer instead of a tick.
+
+## 3. Load and run
+
+1. Insert the 12-tip comb into its holder in the instrument.
+2. Load each plate and the capped elution strip in its labelled position.
+3. Select the script and press **Start**.
+4. Run time is roughly **30–40 minutes**. Do not interrupt it.
+5. If the script has a pause step (MagMAX Prime), prepare the binding-bead master mix
+   during the proteinase K digest and add it when the instrument pauses, then resume.
+
+## 4. Collect the eluates
+
+1. Remove the elution strip. Transfer eluates to labelled 1.5 mL non-stick tubes.
+2. If the eluate is light brown or cloudy, magnetic beads have carried over: put the
+   tube on a magnetic stand for ~1 min and move the clear eluate to a fresh tube.
+3. Check purity on the [NanoDrop](07-nanodrop.qmd) if time allows
+   (A~260~/A~280~ ≥ 1.8; A~260~/A~230~ ≥ 1.5).
+4. Go straight to qPCR, or store eluates at **−20 °C** (up to 12 months).
+
+## 5. Shut down
+
+1. Remove and discard all plates and the comb as biohazardous / guanidinium waste.
+2. Wipe the instrument interior and the magnet housing with 70% ethanol.
+3. Leave the lid closed. Record the run in the instrument log.
+
+# Maintenance
+
+| Interval | Task |
+|---|---|
+| Every run | Wipe the interior and magnet housing with 70% ethanol; check for spills under the plate positions |
+| After a spill | Remove the plate holders, clean with 10% bleach then water then 70% ethanol. Liquid reaching the magnet head is a service call |
+| Monthly | Run a UV decontamination cycle if the unit has one; inspect the comb holder |
+| Annually | Vendor preventive maintenance and verification |
+
+Consumables: KingFisher Duo 12-Tip Comb (97003500), Duo Elution Strip (97003520),
+caps for elution strip (97003540), KingFisher deep-well 96 plates (95040450).
+
+# Troubleshooting
+
+| Problem | Likely cause | What to do |
+|---|---|---|
+| Well-to-well yield variation | Magnetic beads not resuspended before the lysis/binding mix was made | Vortex the bead bottle thoroughly; keep the mix above 20 °C so beads disperse |
+| Eluate brown or cloudy | Bead carry-over | Magnetic stand ~1 min, transfer the clear eluate |
+| Low or no yield | Incomplete lysis upstream, or wrong script | Check the [bead mill](03-bead-mill.qmd) settings and that the correct script ran |
+| High Cq / suspected inhibition | Carry-over of lysis salts | Dilute the eluate 1:5 or 1:10 and repeat the qPCR |
+| Comb not picked up | Comb seated incorrectly | Stop, reseat the comb, restart the script from the beginning |
+| Run aborted mid-script | Power or mechanical fault | Do not re-run the same plates blind: results are unreliable. Re-extract and log the incident |
+
+# Manufacturer resources
+
+- [KingFisher Duo Prime user manual, cat. 5400110 (PDF)](https://assets.thermofisher.com/TFS-Assets/LSG/manuals/KingFisher_Duo_Prime_User_Manual_5400110.pdf)
+- Video: [KingFisher Duo Prime — how to transfer files with USB](https://videos.thermofisher.com/detail/video/6206169132001/kingfisher-duo-prime-purification-systems:-how-to-transfer-files-with-usb)
+- [MagMAX CORE Nucleic Acid Purification Kit (A32702)](https://www.thermofisher.com/order/catalog/product/A32702)
+- [MagMAX Prime Viral/Pathogen NA Isolation Kit (A58145)](https://www.thermofisher.com/order/catalog/product/A58145)
+- [MagMAX Prime Stool Lysis accessory solution (A58154)](https://www.thermofisher.com/order/catalog/product/A58154)
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial equipment SOP |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

@@ -1,0 +1,157 @@
+---
+title: "Benchtop equipment: water baths, dry bath, vortex, stirrer, pH meter, rocker, balance"
+author: Faraone Lab
+date: last-modified
+---
+
+::: callout-important
+## Safety Requirements
+
+- Water baths and dry baths are **hot surfaces**. Use tube racks and tongs, not bare
+  fingers.
+- Never let a water bath run dry: the heater will be damaged and it is a fire risk.
+- Hotplate stirrers stay hot long after being switched off, and the indicator light
+  is not a reliable guide. Treat the plate as hot.
+- pH electrodes are glass. Handle with care and never let the bulb dry out.
+:::
+
+# Water baths (CTRIC-GEN-001 and CTRIC-GEN-007)
+
+| | 18 L bath | 6 L bath |
+|---|---|---|
+| Machine ID | CTRIC-GEN-001 (tag CTRIC-014) | CTRIC-GEN-007 (tag CTRIC-020) |
+| Model / serial | VWR 77587152 / 1M2451016 | Corning 6783 / 25070074 |
+
+## Uses in this lab
+
+| Temperature | Used for |
+|---|---|
+| **34 °C** | The tick artificial feeding system — 6-well plates float in the bath |
+| **36 °C** | Warming chilled blood before a blood change |
+| **37 °C** | Thawing reagents |
+| **56 °C** | Heat-inactivating complement in bovine blood (40 min) |
+| **60 °C** | Aquagenomic lysis (45 min) and DNA resuspension (1 h) |
+| **65 °C** | Pre-warming elution buffer |
+
+## Operating procedure
+
+1. Fill with **deionised water** to the marked level. Never below the heater.
+2. Set the temperature and let it stabilise — allow 30 min before you rely on it.
+3. Verify the actual temperature with an independent thermometer, not just the
+   display, for any step where temperature matters.
+4. For the feeding system: install the supports (small glass beakers) so that the
+   6-well plate floats slightly, use a transparent cover, and add **0.02%
+   benzalkonium chloride** to the bath water to limit contamination. Maintain a
+   **16 h light / 8 h dark** cycle for the ticks.
+5. Switch off and cover when finished.
+
+## Maintenance
+
+- Top up with deionised water weekly; never use tap water, which scales the heater.
+- Empty, clean and refill **monthly**, or immediately after a spill of biological
+  material. Clean with a laboratory bath cleaner or dilute bleach, then rinse well.
+- Check the thermostat against a calibrated thermometer every 6 months.
+
+# Dry bath (CTRIC-EXT-002)
+
+Fisherbrand FS Dry Bath, serial p5bf60023009. Used for fixed-temperature incubations
+of tubes where a water bath would be inconvenient or a contamination risk.
+
+- Fit the correct block for your tube size. A tube that does not sit snugly will not
+  reach temperature.
+- Allow 20–30 min to stabilise and verify with a thermometer in a block well filled
+  with the correct volume of water.
+- Keep the blocks clean and dry; wipe with 70% ethanol after use.
+
+# Vortex mixers (CTRIC-GEN-003, -010, -011)
+
+Three mini vortex mixers: Fisherbrand (21011086), VWR (018134402218) and
+Fisher Scientific (24123947).
+
+- Touch mode for brief mixing, continuous mode for longer agitation with the rack
+  attachment.
+- Brief 3–5 s vortexing is used to decontaminate tick surfaces in bleach and ethanol,
+  and 5 s after the Aquagenomic lysis incubation.
+- **Do not vortex** after adding 70% ethanol to a DNA pellet: it dislodges the pellet.
+- Wipe the cup head with 70% ethanol after use. Replace a cracked or perished cup.
+
+# Hotplate stirrer (CTRIC-GEN-004)
+
+VWR Dyla 986950, serial C521063891. Used for dissolving agarose, buffers and reagents.
+
+- Use a stir bar sized to the vessel, and start the speed low to avoid flinging it.
+- For agarose, prefer the microwave in 30 s bursts; if using the hotplate, heat
+  gently and watch continuously.
+- Retrieve the stir bar with a magnet retriever, never by pouring.
+- Wipe the plate only when cool. Buffer burnt onto the plate is removed with a
+  plastic scraper, never a metal blade.
+
+# pH meter (CTRIC-GEN-005)
+
+VWR pH950, serial 602821CB425060019.
+
+## Calibration — do this before every session where pH matters
+
+1. Rinse the electrode with deionised water and blot (do not rub) with a lint-free wipe.
+2. Calibrate with at least **two buffers that bracket your target**: pH 7.00 and
+   pH 4.01 for acidic work, pH 7.00 and pH 10.01 for basic work.
+3. Rinse between buffers.
+4. Record the slope. A slope outside roughly **95–105%** means the electrode needs
+   cleaning or replacement.
+5. Record the calibration date and slope in the instrument log.
+
+## Use and care
+
+- Measure with gentle stirring and let the reading stabilise.
+- Rinse after every measurement.
+- **Store the electrode in storage solution (3 M KCl), never in deionised water** —
+  pure water leaches the junction and ruins the electrode.
+- Target values in our protocols: Tris-HCl **pH 7.0** for DNA resuspension;
+  Tris-EDTA homogenising buffer **pH 7.5**; SB buffer **pH 8**.
+
+# Open-air rocker (CTRIC-GEN-006)
+
+Fisherbrand 88861025, serial P5CF61025011. Gentle mixing of gels during post-staining
+and destaining, and of solutions that must not foam.
+
+- Set a low speed and a shallow tilt for gels so buffer does not slop out.
+- Keep the platform mat clean and dry; a wet mat lets containers slide off.
+
+# Culture plate warmer (CTRIC-GEN-002)
+
+SP Bel-Art 370150000, serial 26050301. Keeps plates at a set temperature on the bench.
+Verify the surface temperature with a thermometer before relying on it.
+
+# Analytical balance (CTRIC-GEN-015) and multi-platform shaker (CTRIC-GEN-016)
+
+::: callout-note
+## Details to be confirmed
+
+Make, model and serial numbers for these two items are not yet recorded in the
+register. Add them, then complete this section with the weighing and calibration
+procedure.
+:::
+
+The balance is used for weighing D-glucose (1 g per 10 mL for the 100 mg/mL stock),
+ATP (16.5 mg per 10 mL for the 3 mM stock), agarose, and ticks for the Tris-EDTA
+homogenisation workflow.
+
+General rules for the analytical balance:
+
+1. Level it: the bubble must be centred before use.
+2. Let it warm up and stabilise; close the draught shield before reading.
+3. Never weigh chemicals directly on the pan — use weighing paper or a boat.
+4. Tare, add, read, record. Clean up spills immediately with a soft brush.
+5. Internal calibration weekly; external calibration with certified weights annually.
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial equipment SOP |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

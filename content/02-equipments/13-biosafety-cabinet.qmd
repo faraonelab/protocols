@@ -1,0 +1,140 @@
+---
+title: "Class II A2 biological safety cabinet (CTRIC-ENV-001)"
+author: Faraone Lab
+date: last-modified
+---
+
+::: callout-important
+## Safety Requirements
+
+- A biosafety cabinet protects you, the sample and the room **only if the airflow is
+  intact**. Do not block the front or rear grilles, and do not work with the sash
+  above its marked working height.
+- Never use an open flame inside the cabinet: it disrupts the airflow and can damage
+  the HEPA filter.
+- The **UV lamp must never be on while anyone is in the room with the sash open**.
+  UV damages eyes and skin.
+- Volatile chemicals belong in a fume hood, not here. A Class II **A2** cabinet
+  recirculates most of its air.
+- Certification must be current. Do not use a cabinet with an expired certification
+  sticker for work with infectious material.
+:::
+
+# What it is
+
+| | |
+|---|---|
+| Machine ID | CTRIC-ENV-001 (asset tag CTRIC-013) |
+| Instrument | Thermo Scientific 1300 Series Class II, Type A2 biological safety cabinet |
+| Model / serial | 1375 / 300665054 |
+| Location | INN 250 |
+| Criticality | High |
+| Responsible | Luis Anholeto (backup: N. Faraone) |
+| Standard | Tested and certified to NSF/ANSI 49 |
+
+A 4-foot Class II Type A2 cabinet with a one-piece stainless steel interior, UV lamp
+and adjustable stand. It provides personnel, product and environmental protection by
+drawing room air through a front grille and supplying HEPA-filtered downflow over
+the work surface.
+
+# Where it is used
+
+Everything that opens a tube of tick material or blood:
+
+- [Tick surface decontamination](../04-dna-extraction/01-tick-ID-decontamination.qmd)
+- [DNA extraction from tick specimens](../04-dna-extraction/02-dna-extraction.qmd) — all homogenisation and extraction steps
+- [Bead-mill homogenisation and MagMAX CORE plate preparation](../04-dna-extraction/05-multplex-qpcr.qmd)
+- [Blood aliquoting and preparation](../03-artificial-tick-feeding/01-blood.qmd)
+- Preparation of sterile glucose, ATP and antibiotic stocks
+
+# Operating procedure
+
+## 1. Start up
+
+1. Turn **off** the UV lamp if it is on. Confirm it is off before raising the sash.
+2. Raise the sash to the marked working height. The alarm sounds if the sash is
+   above it — do not silence and ignore it.
+3. Switch on the blower and the fluorescent light. Let the cabinet **purge for at
+   least 5 minutes** before you start.
+4. Check the airflow indicator / magnehelic gauge against the value on the
+   certification sticker. If it is out of range, stop and report it.
+5. Wipe the work surface, the side walls and the inside of the sash with **70%
+   ethanol**, working from the back to the front.
+
+## 2. Working
+
+1. Put everything you need inside **before** you start, so you do not break the air
+   curtain by reaching in and out.
+2. Lay out clean items on the left, work in the middle, waste on the right (or
+   reverse, if you are left-handed). Keep a biohazard waste bag or container inside.
+3. Keep all work **at least 10 cm behind the front grille** and away from the rear grille.
+4. Move your arms slowly and in and out in a straight line. Sweeping movements break
+   the air curtain.
+5. Never block the front or rear grilles with pipette boxes, racks or paper.
+
+## 3. Shut down
+
+1. Surface-decontaminate everything before it leaves the cabinet.
+2. Remove waste; wipe the work surface, walls and sash with 70% ethanol.
+   Use 10% bleach first if there has been a spill of biological material, with
+   10 minutes contact time, then wipe with water, then 70% ethanol.
+3. Run the blower for a further **5 minutes** to purge.
+4. Lower the sash fully.
+5. Switch the UV lamp on only when the room will be clear, and switch it off before
+   anyone works there again. Record UV time in the equipment log.
+
+::: callout-warning
+## Spill inside the cabinet
+
+Leave the blower running. Cover the spill with absorbent material, apply 10% bleach
+from the outside of the spill inwards, leave 10 minutes, then clear it into
+biohazard waste, wipe with water and then 70% ethanol. If the spill reached the
+drain pan under the work surface, stop using the cabinet and tell Luis Anholeto:
+the pan has to be decontaminated and drained.
+:::
+
+# Maintenance and certification
+
+| Interval | Task |
+|---|---|
+| Every use | Wipe down before and after; confirm the airflow indicator reading |
+| Weekly | Clean under the removable work surface (if the design allows); check the UV lamp |
+| 6-monthly | Clean the UV lamp with 70% ethanol — dust cuts its output badly |
+| **Annually** | **Certification by a qualified technician to NSF/ANSI 49**: downflow velocity, inflow velocity, HEPA filter integrity, airflow smoke pattern, alarm calibration |
+| As needed | HEPA filter replacement, by the certifier only |
+
+::: callout-warning
+Certification is annual and is a requirement, not a recommendation. Check the sticker
+on the cabinet for the expiry date. If it has lapsed, book certification before any
+further work with infectious material.
+:::
+
+# Troubleshooting
+
+| Problem | Likely cause | What to do |
+|---|---|---|
+| Sash alarm sounds | Sash above or below the working height | Move the sash to the marked line |
+| Airflow alarm | Blocked grille, clogged HEPA filter, or blower fault | Clear the grilles. If it persists, stop work, tag out of service, book service |
+| Poor airflow reading | Loaded filter, or room air balance changed | Report it; certification will measure and adjust |
+| Condensation or water in the work area | Spill, or something boiling inside | Dry it; do not boil liquids inside the cabinet |
+| UV lamp does not light | Lamp at end of life | Replace it; UV lamps lose output long before they fail |
+
+# Manufacturer resources
+
+- [1300 Series A2 Class II Type A2 BSC operating manual, 7021355 (PDF)](https://assets.thermofisher.com/TFS-Assets/LED/manuals/7021355r21-Op-Manual.pdf)
+- [1300 Series A2 BSC quick start guide (PDF)](https://assets.thermofisher.com/TFS-Assets/LPD/Product-Guides/1300-A2-BSC-QuickStartGuide.pdf)
+- [1300 Series A2 BSC brochure (PDF)](https://assets.thermofisher.com/TFS-Assets/LED/brochures/1300-Series-A2-Biological-Safety-Cabinet.pdf)
+- [Thermo Fisher BSC operator manuals (knowledge base)](https://knowledge1.thermofisher.com/Lab_Equipment/Biological_Safety_Cabinets/Thermo_Fisher_Scientific_Biological_Safety_Cabinets/Thermo_Fisher_Scientific_Biological_Safety_Cabinet_Operator_Manuals/7021355_-_1300_Series_A2_Class_II_TYPE_A2_Biological_Safety_Cabinet_-_Operating_Manual)
+- [1300 Series Class II Type A2 packages, model 1375](https://www.thermofisher.com/order/catalog/product/1375)
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial equipment SOP |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

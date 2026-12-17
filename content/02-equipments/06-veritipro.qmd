@@ -1,0 +1,119 @@
+---
+title: "VeritiPro Thermal Cycler, 96-well (CTRIC-PCR-003)"
+author: Faraone Lab
+date: last-modified
+---
+
+::: callout-important
+## Safety Requirements
+
+- Wear **gloves and a lab coat**.
+- The heated lid reaches **105 °C**. Do not touch the lid or the block immediately
+  after a run.
+- Set up reactions in the **UV-irradiated PCR cabinet**, never beside the cycler.
+- Take finished tubes straight to the post-amplification area. Round 1 nested PCR
+  products are high-copy amplicons and are the main contamination risk in this lab.
+:::
+
+# What it is
+
+| | |
+|---|---|
+| Machine ID | CTRIC-PCR-003 (asset tag CTRIC-007) |
+| Instrument | Applied Biosystems VeritiPro Thermal Cycler, 96-well 0.2 mL |
+| Catalogue / serial | A47394 / 2739425110066 |
+| Location | INN 250 |
+| Criticality | High |
+| Responsible | Luis Anholeto (backup: N. Faraone) |
+| Service contact | gianluca.situm@thermofisher.com |
+
+An end-point thermal cycler with a 6-zone VeriFlex block, so a gradient across six
+temperature zones can be run in a single plate. Ramp rate is up to 6.0 °C/s. This is
+the instrument used for all **nested PCR** work; real-time work goes on the
+[QuantStudio 5](05-quantstudio5.qmd).
+
+# Where it is used
+
+- [Nested PCR for *Borrelia burgdorferi* detection in ticks](../04-dna-extraction/03-nested-pcr.qmd)
+- [Nested PCR for *Borrelia* and *Anaplasma phagocytophilum*](../04-dna-extraction/04-nested-pcr-edta.qmd)
+
+# Stored programmes
+
+Keep the lab's programmes saved on the instrument under a clear name, and check the
+parameters on screen before every run.
+
+| Programme | Steps |
+|---|---|
+| `BORR-R1` (outer primers) | 95 °C 5:00 → 40 × (95 °C 0:15, **55 °C** 0:30, 72 °C 0:45) → 72 °C 5:00 → 4 °C hold |
+| `BORR-R2` (inner primers) | 95 °C 5:00 → 40 × (95 °C 0:15, **58 °C** 0:30, 72 °C 0:45) → 72 °C 5:00 → 4 °C hold |
+| `ANAP-R1` (EC9/EC12a) | 94 °C 4:00 → 35 × (94 °C 0:30, 55 °C 0:30, 72 °C **1:30**) → 72 °C 10:00 → 4 °C hold |
+| `ANAP-R2` (SSAP2f/r) | 94 °C 4:00 → 35 × (94 °C 0:30, 55 °C 0:30, 72 °C **1:00**) → 72 °C 10:00 → 4 °C hold |
+
+Reaction volume is **25 µL** for all of these; set the volume on the instrument so
+that the lid and block control correctly.
+
+# Operating procedure
+
+1. Power on. Log in with the lab user if user accounts are in use.
+2. Open the drawer / lid and load the tubes or plate. **Balance the block**: spread
+   tubes across the block rather than clustering them in one corner.
+3. Select the saved programme, or build it from the table above. Confirm:
+   reaction volume **25 µL**, heated lid **on**, lid temperature 105 °C.
+4. Close the lid and tighten it just until snug. Over-tightening deforms tube caps.
+5. Press **Start**. The run time is roughly 2.5 h for a 40-cycle Borrelia programme.
+6. When the hold at 4 °C begins, collect the tubes. Do not leave reactions on the
+   4 °C hold overnight if you can avoid it; move them to the fridge or −20 °C.
+7. Record the run in the instrument log: programme, samples, operator, date.
+
+::: callout-note
+## Using the VeriFlex gradient
+
+For optimising a new primer pair, set the six zones to a span around the predicted
+annealing temperature (for example 52–62 °C) and load one identical reaction per zone.
+Use the gradient only for optimisation, never for a reportable assay.
+:::
+
+# Maintenance
+
+| Interval | Task |
+|---|---|
+| Every run | Wipe the exterior with 70% ethanol; check that no tube has been left in the block |
+| Weekly | Inspect the block wells for residue; clean with a cotton swab moistened with deionised water |
+| Monthly | Check the air vents for dust; vacuum if needed |
+| Annually | Vendor preventive maintenance and temperature verification of the block |
+
+::: callout-warning
+If a tube leaks into the block, stop and clean it immediately. Dried PCR product in
+a well is both a thermal problem and a contamination source: clean with 10% bleach
+on a swab, then water, then 70% ethanol.
+:::
+
+# Troubleshooting
+
+| Problem | Likely cause | What to do |
+|---|---|---|
+| No product in any lane, positive control included | Wrong annealing temperature, wrong programme, or degraded master mix | Check the programme against the table; repeat with fresh GoTaq and fresh primer dilutions |
+| Product in the NTC | Contamination of reagents (NTC-B) or aerosol during handling (NTC-A) | Discard the run. Decontaminate the cabinet, replace reagents, repeat |
+| Smeared or multiple bands | Annealing temperature too low, too much template | Raise the annealing temperature; dilute the template |
+| Caps pop open during the run | Lid too loose, or wrong tube type | Use PCR-grade strip tubes or a sealed plate; tighten the lid properly |
+| Uneven results across the block | Tubes not seated, or a dirty well | Press tubes fully into the block; clean the wells |
+| Error on the display | Instrument fault | Write down the exact message, tag out of service, call the vendor |
+
+# Manufacturer resources
+
+- [VeritiPro Thermal Cycler user guide, MAN0019157 (PDF)](https://assets.thermofisher.com/TFS-Assets/LSG/manuals/MAN0019157_veritipro_UG.pdf)
+- [VeritiPro quick reference, MAN0024775 (PDF)](https://assets.thermofisher.com/TFS-Assets/LSG/manuals/MAN0024775_100099319_veritipro_QR.pdf)
+- [Applied Biosystems thermal cycler support by instrument](https://www.thermofisher.com/us/en/home/technical-resources/technical-reference-library/pcr-thermal-cyclers-support-by-instrument/models.html)
+- [VeritiPro Thermal Cycler, 96-well product page](https://www.thermofisher.com/order/catalog/product/A47396)
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial equipment SOP |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

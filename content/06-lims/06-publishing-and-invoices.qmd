@@ -1,0 +1,134 @@
+---
+title: "LIMS: publishing reports, invoices and daily checklist"
+author: Faraone Lab
+date: "2026-12-17"
+version: 1.0
+---
+
+# Results interpretation
+
+Before publishing, add the comment that goes on the report. In the sample view,
+below the Analyses table, open **Results interpretation** (there is a tab per
+department plus General), write the comment and **Save**.
+
+Use it to say in plain words what the results mean for this tick: what was detected,
+what was not, and anything the client should know about the quality of the result —
+a weak Ixodida control, a borderline Cq, a retested target.
+
+::: callout-important
+## Keep to what was tested
+
+Report what the assay detected in the tick. Do not give medical advice, and do not
+state what the result means for a person or an animal that was bitten; point the
+client to a physician or veterinarian instead. A pathogen detected in a tick is not
+a diagnosis of infection.
+:::
+
+# Publishing the report
+
+::: callout-important
+## LAB MANAGER ONLY
+
+Publishing needs the **Publisher** role.
+:::
+
+1. **Samples**, filter **Verified**. Select the samples to report. Samples of one
+   client can be published together; a batch can be published in one go from the
+   batch view.
+2. Click **Publish**. The publication preview opens.
+3. Check the preview: client and contact, Client Sample ID, Date Sampled, each
+   analysis with its result, the interpretation comment, and the lab's details.
+4. Choose the template and whether to group by client or by batch.
+5. Click **Email** to send the PDF to the contact (and the CC contacts), or
+   **Save** / **Download** to keep the PDF without sending it.
+6. The samples become **Published**. The PDF is kept under **Published results** in
+   the sample's top bar.
+
+If the email does not reach the client, check the contact's email address and the
+publication 'From' address in the site setup, then send the saved PDF by hand.
+
+To re-send a report, open the sample → **Published results** → download the PDF and
+email it. To correct a published report, **invalidate** the sample (see
+[Retests and problems](05-retests-and-problems.qmd)) and publish the retest.
+
+# Invoices
+
+Prices come from the analysis profile chosen at registration, so the invoice follows
+the panel ordered.
+
+- A sample's own invoice: open the sample → **Invoice** in the top bar.
+- Client invoices: open the client → **Invoices** tab.
+- A batch: open the batch and use the invoice action.
+
+Check the client's address and the Invoice comment (the purchase order, for example)
+before sending. VAT is 14% and the currency is Can$. Rejected and cancelled samples
+are not invoiced.
+
+# The 18 analysis profiles
+
+The client chooses one of these per tick. Each pathogen panel also runs the Ixodida
+tick-DNA control, and every profile includes the three manual
+[tick identification](03-samples-and-storage.qmd) analyses.
+
+| Profile | Panels run |
+|---|---|
+| Tick identification only | — (morphology only) |
+| Borrelia (3 targets) | P1 |
+| Anaplasma and Babesia (3 targets) | P2 |
+| Coxiella, Francisella, Rickettsia (3 targets) | P3 |
+| Babesia duncani, Bartonella, Ehrlichia muris (3 targets) | P4 |
+| Ehrlichia (3 targets) | P5 |
+| Powassan virus (2 targets, RNA) | P6 |
+| Borrelia + Anaplasma/Babesia (6 pathogens) | P1 + P2 |
+| Borrelia + Coxiella/Francisella/Rickettsia | P1 + P3 |
+| Borrelia + Ehrlichia | P1 + P5 |
+| Borrelia + Powassan | P1 + P6 |
+| Anaplasma/Babesia + Ehrlichia | P2 + P5 |
+| Lyme and co-infection screen (9 pathogens) | P1 + P2 + P5 |
+| Tick-borne bacteria screen (12 pathogens) | P1 + P2 + P3 + P5 |
+| Babesia and Bartonella add-on | P2 + P4 |
+| Comprehensive bacterial and protozoan (15 pathogens) | P1 + P2 + P3 + P4 + P5 |
+| Full panel without virus (15 pathogens) | P1–P5 |
+| Complete tick-borne pathogen screen (17 targets) | P1–P6 |
+
+A sample that ordered several panels appears on one worksheet per panel; the report
+collects all of its results.
+
+# Daily checklist
+
+## Analyst
+
+- [ ] New submission: check the Excel form, create the batch, register the samples
+- [ ] Print labels; check the tube labels against the Client Sample IDs
+- [ ] Do the tick identification and enter Life stage, Sex and Species
+- [ ] Store the tubes and record the positions
+- [ ] Create the worksheet, auto-place, print it
+- [ ] Prepare and run the plate; **have a second person check the plate grid against the worksheet**
+- [ ] Analyse in Diomni (Presence Absence), check the controls, export one file per panel
+- [ ] Copy the file into `input_results`; wait for the notification
+- [ ] Read the QC report; look at the curves of anything flagged
+- [ ] Check every Ixodida control is Presence
+- [ ] Submit the results
+- [ ] Tell the lab manager the plate is ready for verification
+
+## Lab manager
+
+- [ ] Review and verify the submitted results
+- [ ] Write the results interpretation
+- [ ] Publish the reports and check they were emailed
+- [ ] Check the invoices
+- [ ] Close finished batches
+- [ ] Check the import logs and the watcher
+- [ ] Check instrument maintenance and calibration due dates
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Adapted from CTRIC LIMS User Guide v1.0 |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

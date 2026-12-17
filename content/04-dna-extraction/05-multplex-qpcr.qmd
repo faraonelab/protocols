@@ -1,0 +1,695 @@
+---
+title: Tick Pathogen Detection by Multiplex Real-Time PCR
+subtitle: "From bead-mill lysis to qPCR: MagMAX™ CORE + TrueMark™ Borrelia 4-plex (Cat. No. A40000627)"
+author: Luís Adriano Anholeto
+date: "2026-06-19"
+version: 1.1
+
+editor:
+  markdown:
+    wrap: 72
+
+format:
+  html: default
+---
+
+::: callout-important
+## Safety Requirements
+
+- Wear **gloves, lab coat, and safety goggles** at all times.
+- Perform all tick homogenisation and extraction steps inside a **BSL-2
+  biological safety cabinet**.
+- Set up all qPCR reactions in a dedicated, UV-irradiated PCR cabinet,
+  cleaned with 10% bleach followed by an RO water wipe before and after
+  each use.
+- Keep **extraction, qPCR setup, and post-amplification areas physically
+  separated** at all times.
+- Treat all tick specimens and derived nucleic acids as **potentially
+  infectious biological material**.
+- Dispose of reaction plates, tubes, and tick material according to
+  **institutional biosafety and chemical waste regulations**.
+:::
+
+# Purpose
+
+This protocol describes the end-to-end workflow for **multiplex
+real-time PCR (qPCR) detection of tick-borne *Borrelia* pathogens**
+directly from individual ixodid tick specimens. It covers three
+sequential stages:
+
+1.  **Bead-mill homogenisation** — mechanical lysis of whole tick
+    specimens using a bead mill and the MagMAX™ CORE Mechanical Lysis
+    Module (Cat. No. A32836; Clarifying Solution + Bead Beating Tubes,
+    optionally supplemented with MagMAX™ CORE Glass Microbeads).
+2.  **Automated nucleic acid extraction** — magnetic bead-based
+    purification using the Applied Biosystems™ MagMAX™ CORE Nucleic Acid
+    Purification Kit on the KingFisher™ Duo Prime instrument.
+3.  **Multiplex real-time PCR** — simultaneous detection of four targets
+    using the TrueMark™ Multiplex Panel (Cat. No. **A40000627 - Assay ID
+    Ba00000292_gmplx**) on the Applied Biosystems™ QuantStudio™ 5 (QS5;
+    96-well, 0.2 mL block).
+
+::: callout-note
+## Panel confirmation
+
+Confirm the panel ID (Ba00000292_gmplx) and all target-to-dye
+assignments against the TrueMark™ documentation shipped with your
+A40000627 order before first use. Dye assignments in this protocol
+reflect the standard pre-designed panel structure and must be verified
+against your panel-specific data sheet. **The panel is not compatible
+with TP DURAPLEX WITH ROX 1X0.5 ML 1X0.5 ML.**
+:::
+
+::: callout-warning
+## Off-label adaptation of the Mechanical Lysis Module
+
+The MagMAX™ CORE Mechanical Lysis Module (MAN0015945) is validated by
+the manufacturer for **bovine and non-bovine fecal samples** (MAP
+detection), not for arthropod specimens. Stage 1 below adapts the kit's
+Clarifying Solution / Bead Beating Tube chemistry to **whole tick
+specimens**, replacing the prior in-house Tris-EDTA bead-mill lysis
+buffer. Bead-beating speed/time, glass microbead use, and Clarifying
+Solution volume per tick should be **verified by the laboratory**
+(yield, A~260~/A~280~, downstream Cq) before this becomes the validated
+standard, especially across tick life stages (larva, nymph, adult).
+:::
+
+# Scope
+
+This protocol applies to:
+
+- **molecular detection of *Borrelia* genus, *Borrelia burgdorferi*
+  sensu stricto**, and ***Borrelia miyamotoi*** in DNA extracts from
+  individual ixodid ticks
+- **surveillance studies** measuring *Borrelia* infection prevalence in
+  field-collected or passively received tick populations
+
+The protocol is validated for the following tick species:
+
+- *Ixodes scapularis*
+- *Ixodes cookei*
+- *Dermacentor variabilis*
+- other ixodid species
+
+|  |  |  |
+|----|----|----|
+|  | **Organism Name** | **Multiplex ID** |
+| **Multiplex 1: 4-plex** | Borrelia genus | Ba00000292_gmplx |
+| Borrelia burgdorferi sensu stricto |  |  |
+| Borrelia miyamotoi |  |  |
+| Ixodida spp. - Mitochondrial Control Targe |  |  |
+
+# Roles and Responsibilities
+
+### Principal Investigator
+
+- Ensures the protocol follows laboratory biosafety and experimental
+  standards.
+- Interprets ambiguous or equivocal results.
+- Approves revisions to the SOP.
+
+### Laboratory Personnel
+
+- Perform tick homogenisation and extraction in the BSL-2 cabinet.
+- Set up qPCR reactions in the designated UV-irradiated PCR cabinet.
+- Maintain strict spatial separation between all workflow stages.
+- Record all results including controls.
+
+### Laboratory Manager
+
+- Maintains inventory of the MagMAX™ CORE Mechanical Lysis Module
+  (A32836), MagMAX™ CORE kit, TrueMark™ Panel A40000627, and master mix;
+  monitors freeze-thaw cycle counts.
+- Ensures PCR cabinet UV lamp is functional; irradiation times recorded
+  in the equipment log.
+- Oversees KingFisher™ Duo Prime and QS5 calibration and preventive
+  maintenance schedules.
+- Confirms `MagMAX_CORE_DUO.bdz` script is installed and current on the
+  KingFisher™ Duo Prime.
+
+# Definitions
+
+**Bead-mill homogenisation**\
+Mechanical disruption of tick tissue using beads oscillating at high
+speed, releasing intracellular nucleic acids into the surrounding
+solution.
+
+**MagMAX™ CORE Mechanical Lysis Module**\
+A supplemental kit (Cat. No. A32836) comprising Clarifying Solution and
+Bead Beating Tubes, used to mechanically lyse tough-to-lyse sample
+matrices prior to MagMAX™ CORE purification. Optionally supplemented
+with MagMAX™ CORE Glass Microbeads (A37489) for difficult matrices.
+
+**MagMAX™ CORE Kit**\
+A magnetic bead-based nucleic acid purification system compatible with
+the KingFisher™ Duo Prime; captures nucleic acids on paramagnetic beads
+through a bind–wash–elute workflow.
+
+**KingFisher™ Duo Prime**\
+An automated magnetic particle processor that executes the MagMAX™ CORE
+purification protocol using 12-tip combs and strip tubes or deep- well
+plates, processing up to 12 samples simultaneously.
+
+**TrueMark™ Multiplex Panel (20X)**\
+A concentrated, pre-formulated primer and probe mix (Cat. No. A40000627)
+detecting four targets simultaneously via spectral multiplexing; diluted
+1:20 in the final reaction.
+
+**Amplification control**\
+A positive control added to each qPCR plate that monitors reaction setup
+and reagent integrity, independent of extracted sample DNA.
+
+**No-template control (NTC)**\
+A negative control containing reaction mix and nuclease-free water only;
+detects contamination during qPCR setup.
+
+**Negative extraction control (NEC)**\
+A sample-free tube processed through the complete extraction workflow
+(Clarifying Solution + bead-beating tube, no tick material); detects
+cross-contamination during homogenisation or extraction.
+
+**Cq value**\
+Quantification cycle; the PCR cycle at which fluorescence crosses the
+defined threshold. Equivalent to legacy Ct.
+
+# Materials
+
+## Stage 1 — Homogenisation (MagMAX™ CORE Mechanical Lysis Module)
+
+| Item | Cat. No. | Notes |
+|:---|:---|:---|
+| MagMAX™ CORE Mechanical Lysis Module | A32836 | Supplies Clarifying Solution (45 mL) and Bead Beating Tubes, 2 mL (100 tubes) |
+| (Optional, recommended) MagMAX™ CORE Glass Microbeads | A37489 | Recommended for tough/non-fecal matrices; 3 beads per tube |
+| Microcentrifuge tubes, 1.5 mL, non-stick, RNase-free | MLS | For storing clarified lysate prior to extraction |
+| Bead mill (Fisher Scientific Bead Mill 24 Homogenizer recommended, or equivalent) | — | See [Troubleshooting note](#bead-mill-settings) on settings |
+| Microcentrifuge | — | ≥ 15,000 × *g* |
+| Sterile forceps | MLS | For tick transfer |
+| Nuclease-free water | AM9932 / AM9938 | NEC tube |
+
+## Stage 2 — MagMAX™ CORE Extraction
+
+| Item | Cat. No. | Notes |
+|:---|:---|:---|
+| MagMAX™ CORE Nucleic Acid Purification Kit | A32702 | Includes Lysis Solution, Binding Solution, Wash 1, Wash 2, Elution Buffer, Magnetic Beads, Proteinase K (20 mg/mL) |
+| KingFisher™ Duo Prime instrument | — | Script `MagMAX_CORE_DUO.bdz` must be installed |
+| KingFisher™ Duo 12-Tip Comb (50 pcs) | 97003500 |  |
+| KingFisher™ Duo Elution Strip (40 pcs) | 97003520 |  |
+| KingFisher™ Duo Cap for Elution Strip (40 pcs) | 97003540 |  |
+| KingFisher™ Deepwell 96-well plate or strip tubes | 95040450 | Per kit protocol |
+| 96% (or 100%) ethanol (molecular grade) | MLS | For Wash 1 supplementation if required by kit lot |
+| Nuclease-free water | AM9932 / AM9938 |  |
+
+## Stage 3 — Multiplex qPCR
+
+| Item | Cat. No. | Notes |
+|:---|:---|:---|
+| **TrueMark™ Multiplex Panel (20X)** | **A40000627** | ≤ 5 freeze-thaw cycles; stable 8 h at 2–8 °C after thawing |
+| **TaqPath™ DuraPlex™ 1-Step RT-qPCR Master Mix (No ROX™)** | **A58669 or A58670** | ⚠️ Do **not** use A58666 — contains ROX, which conflicts with the JUN™ dye channel |
+| Amplification control (TrueMark™ Custom DNA Control) | A50319 or A50375–A50381 | Dilute to validated working concentration on ice |
+| Nuclease-free water, not DEPC-treated | AM9932 / AM9938 |  |
+| MicroAmp™ Optical 96-Well Reaction Plate, 0.2 mL | N8010560 / 4316813 |  |
+| MicroAmp™ Optical Adhesive Film | 4311971 or 4360954 | ⚠️ Only this film — no caps, no Clear Adhesive Film, no heat sealing |
+| MicroAmp™ Optical Film Compression Pad | 4312639 | Required for QS5; max 20 uses per pad |
+| Pipette tips, sterile, filtered (aerosol barrier), all sizes | MLS |  |
+| Reagent reservoirs for multichannel pipettes | MLS |  |
+
+## Equipment
+
+- Applied Biosystems™ QuantStudio™ 5 Real-Time PCR System (96-well, 0.2
+  mL block) with Design and Analysis Software v2.7 or later
+- KingFisher™ Duo Prime
+- Bead mill homogeniser (Fisher Scientific Bead Mill 24 Homogenizer
+  recommended, or equivalent)
+- BSL-2 biological safety cabinet
+- UV-irradiated PCR cabinet
+- Centrifuge accommodating standard microplates (≥ 650 × *g*)
+- Microcentrifuge (≥ 15,000 × *g*)
+- Vortex mixer with flat rubber platform adapter
+- Single- and multichannel adjustable pipettors (2–1000 µL)
+- Cold block or ice bucket
+
+## Personal Protective Equipment
+
+- Nitrile gloves (change between workflow areas)
+- Lab coat
+- Safety goggles
+
+# Procedure
+
+## 1. PCR Cabinet and Workspace Preparation
+
+::: callout-warning
+## Spatial separation is mandatory
+
+All three workflow stages must be conducted in physically separated
+areas with independent air flow:
+
+1.  **Tick homogenisation and extraction** → BSL-2 biosafety cabinet
+2.  **qPCR reaction setup** → UV-irradiated, amplicon-free PCR cabinet
+3.  **Post-amplification / gel analysis** → separate area
+
+Never bring extracted DNA into the qPCR setup area without following
+standard decontamination procedures. Never bring PCR products back into
+the extraction or setup areas.
+:::
+
+1.  Clean the biosafety cabinet and all bench surfaces with **10% bleach
+    (1% v/v NaOCl)**, allow 10 minutes contact time, then wipe with
+    **70% ethanol**.
+
+2.  Clean the PCR cabinet with **10% bleach (1% v/v NaOCl)**, allow 10
+    minutes contact time, then wipe with **distilled water**. Irradiate
+    with **UV light for 30 minutes** before reaction setup.
+
+3.  Confirm all consumables for qPCR have never been exposed to
+    post-amplification areas.
+
+4.  Change gloves between the extraction and qPCR setup areas.
+
+## 2. Tick Homogenisation (MagMAX™ CORE Mechanical Lysis Module)
+
+::: callout-important
+Perform all steps in the BSL-2 biosafety cabinet. Keep clarified lysate
+at room temperature (do not freeze) and proceed to extraction promptly.
+:::
+
+1.  Label one 2 mL MagMAX™ CORE Bead Beating Tube per tick specimen.
+    Include one additional tube for the **NEC** (Clarifying Solution
+    only — no tick material).
+
+2.  Using sterile forceps, transfer one whole tick specimen into the
+    corresponding labelled Bead Beating Tube.
+
+3.  Add **400 µL of MagMAX™ CORE Clarifying Solution** to each tube.
+
+    ::: callout-note
+    This fixed volume follows the kit's low-input fecal workflow ratio.
+    For unusually large adult specimens, consider scaling Clarifying
+    Solution volume upward and validating yield before adopting as
+    standard.
+    :::
+
+4.  (Optional, recommended for the chitinous tick cuticle) Add **3
+    MagMAX™ CORE Glass Microbeads** to each tube.
+
+5.  Secure tube caps. Load tubes into the bead mill.
+
+6.  Disrupt (bead-beat) the samples.
+
+    | Option | Settings |
+    |:---|:--:|
+    | Fisher Scientific™ Bead Mill 24 Homogenizer (manufacturer default) | 6 m/s; 3 minutes |
+
+    ::: callout-warning
+    The manufacturer's 6 m/s / 3 min setting was validated for bacteria
+    in fecal matrices, not tick cuticle. Run a side-by-side comparison
+    against the previously validated 4 m/s / 1.5 min setting (DNA yield,
+    A~260~/A~280~, downstream Cq) before standardising on either setting
+    for ticks.
+    :::
+
+7.  Centrifuge at **15,000 × *g* for 3 minutes**.
+
+8.  Transfer **300 µL of the clarified lysate** to a new labelled 1.5 mL
+    non-stick tube, avoiding the pellet.
+
+    ::: callout-note
+    Store the clarified lysate at room temperature. Re-centrifuge if the
+    sample sits for ≥ 1 hour before extraction. Do not store on ice or
+    freeze the lysate at this stage.
+    :::
+
+## 3. Nucleic Acid Extraction (KingFisher™ Duo Prime + MagMAX™ CORE)
+
+::: callout-important
+Confirm the `MagMAX_CORE_DUO.bdz` script is installed on the KingFisher™
+Duo Prime before beginning plate preparation.
+:::
+
+### 3.1 Prepare the Lysis/Binding Mix
+
+Combine the following components for the required number of samples
+(ticks + NEC) plus 10% overage:
+
+| Component                     | Volume per sample |
+|:------------------------------|:-----------------:|
+| MagMAX™ CORE Lysis Solution   |      350 µL       |
+| MagMAX™ CORE Binding Solution |      350 µL       |
+| MagMAX™ CORE Magnetic Beads   |       20 µL       |
+| **Total Lysis/Binding Mix**   |    **720 µL**     |
+
+Mix by inverting at least 10 times. Lysis/Binding Mix may be stored at
+room temperature for up to 24 hours; do **not** store on ice.
+
+### 3.2 Combine the clarified lysate with Proteinase K and Lysis/Binding Mix
+
+1.  Add **10 µL of MagMAX™ CORE Proteinase K** to each well/tube (sample
+    and NEC).
+
+2.  Add **100 µL of clarified lysate** (from Stage 1, step 8).
+
+3.  Mix by pipetting up and down several times, then incubate **2
+    minutes at room temperature**.
+
+4.  Add **720 µL of Lysis/Binding Mix** to each sample.
+
+5.  Proceed immediately to load the instrument (next section).
+
+### 3.3 Set up extraction plates
+
+| Position | Contents | Volume per sample |
+|:---|:---|:--:|
+| Sample / Lysis-Binding plate | Clarified lysate + Proteinase K + Lysis/Binding Mix (from 3.2) | ≈840 µL |
+| Wash 1 plate/strip | Wash 1 Solution (ethanol-supplemented if required by kit lot) | 500 µL |
+| Wash 2 plate/strip | Wash 2 Solution | 500 µL |
+| Elution strip | Elution Buffer (pre-warmed to 65 °C recommended) | 90 µL |
+
+6.  Pipet the full combined sample volume (≈840 µL) from step 3.2 into
+    the corresponding wells of the sample/lysis-binding plate.
+
+7.  Prepare Wash 1 and Wash 2 plates/strips with the volumes above.
+
+8.  Pipet Elution Buffer into each position of the elution strip. Cap
+    the elution strip.
+
+### 3.4 Load and run the KingFisher™ Duo Prime
+
+9.  Insert the 12-tip comb into the Duo Prime.
+
+10. Load all plates and the elution strip into the correct instrument
+    positions.
+
+11. Select and run the **`MagMAX_CORE_DUO.bdz`** protocol.
+
+    ::: callout-note
+    Run time is approximately 30–40 minutes depending on the protocol
+    version. Do not interrupt the run.
+    :::
+
+### 3.5 Collect eluates
+
+12. When the run is complete, remove the elution strip from the
+    instrument.
+
+13. Transfer eluates to new labelled 1.5 mL non-stick tubes.
+
+14. Proceed immediately to qPCR, or store eluates at **−20 °C** for up
+    to 12 months.
+
+    ::: callout-note
+    If time permits, assess DNA purity by NanoDrop™ spectrophotometry.
+    Target A~260~/A~280~ ≥ 1.8 and A~260~/A~230~ ≥ 1.5 for downstream
+    PCR compatibility. If inhibition is suspected, try a 1:5 or 1:10
+    dilution of eluate before the qPCR reaction.
+    :::
+
+## 4. Multiplex Real-Time PCR — Target Panel {#target-panel}
+
+The following four targets are detected simultaneously in a single 20 µL
+reaction using the TrueMark™ Multiplex Panel (Cat. No. A40000627, Panel
+ID Ba00000292_gmplx):
+
+| Target | Organism / Purpose | Reporter Dye | Quencher |
+|:---|:---|:--:|:--:|
+| *Borrelia* genus | Multiple *Borrelia* spp. | FAM™ | None |
+| *B. burgdorferi* s.s. | *Borrelia burgdorferi* sensu stricto | VIC™ | None |
+| *B. miyamotoi* | *Borrelia miyamotoi* | ABY™ | None |
+| *Ixodida* spp. (mitochondrial) | Tick endogenous extraction control | JUN™ | None |
+| Amplification internal control | Exogenous process control | Cy5™ | None |
+
+## 5. qPCR Reaction Setup
+
+::: callout-important
+## Keep everything on ice
+
+Prepare and keep the reaction plate on ice or in a cold block throughout
+setup. Run the plate within **1 hour** of preparation. Failure to do so
+may result in sample degradation.
+:::
+
+1.  In the UV-irradiated PCR cabinet, remove the TrueMark™ Panel
+    (A40000627) and master mix from the freezer. Thaw on ice.
+
+2.  Gently vortex each reagent, then briefly centrifuge to collect
+    liquid at the bottom of the tube. Return to ice.
+
+3.  Dilute the amplification control to the validated working
+    concentration. Keep on ice.
+
+    ::: callout-note
+    The optimal amplification control concentration should be determined
+    empirically for each assay by the laboratory.
+    :::
+
+4.  Calculate the total number of wells: *n* = number of samples + 1
+    amplification control + 1 NTC + 1 NEC.
+
+5.  Prepare the reaction mix master batch with **20% overage**:
+
+    | Component | Per well | For *n* wells (+ 20% overage) |
+    |:---|:--:|:--:|
+    | TaqPath™ DuraPlex™ 1-Step RT-qPCR MM (No ROX™) | 5.0 µL | 5.0 × (1.2 × *n*) µL |
+    | TrueMark™ Panel A40000627 (20X) | 1.0 µL | 1.0 × (1.2 × *n*) µL |
+    | Nuclease-free water | 9.0 µL | 9.0 × (1.2 × *n*) µL |
+    | **Reaction mix subtotal** | **15.0 µL** | — |
+    | Sample / control (added per well) | 5.0 µL | — |
+    | **Total per well** | **20.0 µL** | — |
+
+    ::: callout-note
+    ## Improved sensitivity option
+
+    If higher sensitivity is needed, increase sample input to 14 µL by
+    replacing 9 µL of water from the reaction mix with 9 µL of
+    additional sample eluate, then add 14 µL of sample to the well
+    instead of 5 µL.
+    :::
+
+## 6. Plate Assembly and Sealing
+
+1.  Pipet **15 µL** of reaction mix into each well of the MicroAmp™
+    Optical 96-Well Reaction Plate. Prepare on ice or a cold block.
+
+2.  Add **5 µL** of the appropriate material to each designated well:
+
+    - Extracted tick DNA eluate → sample wells
+    - Diluted amplification control → positive control well
+    - Nuclease-free water → NTC well
+    - Extracted NEC eluate → NEC well
+
+3.  Seal the plate with **MicroAmp™ Optical Adhesive Film** (Cat. No.
+    4311971 or 4360954).
+
+    ::: callout-important
+    - Use **only** MicroAmp™ Optical Adhesive Film.
+    - Do **not** use optical caps, MicroAmp™ Clear Adhesive Film, or any
+      other film or sealing method.
+    - Do **not** heat-seal the plate.
+    - Apply firm, even pressure across the entire plate and every
+      individual well. An improperly sealed well risks well-to-well
+      contamination during vortexing and evaporation during PCR.
+    :::
+
+4.  Vortex the sealed plate on a **flat rubber surface at maximum speed
+    for 30–60 seconds** using the following pattern: 5–10 sec center →
+    5–10 sec each corner → 5–10 sec center again. Move the plate to
+    ensure equal contact with the vortex platform at all areas.
+
+5.  Centrifuge at **≥ 650 × *g* for 1–2 minutes** to remove bubbles and
+    collect liquid at the bottom of each well.
+
+6.  Keep at **2–8 °C** until immediately before loading into the QS5.
+
+## 7. QuantStudio™ 5 Setup and Run
+
+### 7.1 Software configuration
+
+1.  Open **Design and Analysis Software v2.7** or later. Select **Set Up
+    Plate**.
+
+2.  In the **Systems Templates** tab, select the
+    **Quantification-TaqMan** template:
+
+    | Setting    | Value          |
+    |:-----------|:---------------|
+    | Instrument | QuantStudio™ 5 |
+    | Block      | 96-Well 0.2-mL |
+    | Run Mode   | Standard       |
+    | Analysis   | Standard Curve |
+
+3.  In the **Run Method** tab, set:
+
+    - Reaction Volume: **20 µL**
+    - Heated Cover Temperature: **105.0 °C**
+
+### 7.2 Thermal cycling protocol
+
+| Step                     | Temperature | Duration | Cycles | Ramp Rate |
+|:-------------------------|:-----------:|:--------:|:------:|:---------:|
+| UNG incubation           |    25 °C    |  2 min   |   1    | 1.6 °C/s  |
+| Reverse transcription^a^ |    53 °C    |  10 min  |   1    | 1.6 °C/s  |
+| Preincubation            |    85 °C    |  10 min  |   1    | 1.6 °C/s  |
+| Activation               |    95 °C    |  2 min   |   1    | 1.6 °C/s  |
+| Denaturation             |    95 °C    |  3 sec   |  × 40  | 1.6 °C/s  |
+| Annealing / Extension    |    60 °C    |  32 sec  |  × 40  | 1.6 °C/s  |
+
+^a^ This *Borrelia* panel targets DNA; include or omit per your
+A40000627 panel documentation.
+
+### 7.3 Optical filter configuration (default, QS5 96-well 0.2-mL block)
+
+|    Excitation    | Emission channels            |
+|:----------------:|:-----------------------------|
+| x1 (470 ± 15 nm) | m1 (520), m2 (558), m3 (586) |
+| x2 (520 ± 10 nm) | m2 (558), m3 (586), m4 (623) |
+| x3 (550 ± 11 nm) | m3 (586), m4 (623)           |
+| x4 (580 ± 10 nm) | m4 (623), m5 (682)           |
+| x5 (640 ± 10 nm) | m5 (682)                     |
+| x6 (662 ± 10 nm) | —                            |
+
+### 7.4 Plate setup tab
+
+4.  Confirm **Passive Reference = None**.
+
+5.  In the **Targets** table, confirm targets, reporter dyes, and
+    quencher (see [Section 4](#target-panel)). Set quencher to **None**
+    for all targets. Rename generic target labels to organism names.
+
+6.  Assign targets to each well in the plate layout.
+
+7.  Save plate file as **.EDT**; transfer to the instrument.
+
+### 7.5 Load plate and start run
+
+8.  Place the **MicroAmp™ Optical Film Compression Pad** (Cat. No.
+
+    4312639) on top of the sealed plate:
+
+    - **Gray side down**, brown side up
+    - Centered and wrinkle-free
+    - Inspect for deterioration before use; discard after **20 uses**
+
+    ::: callout-important
+    Deteriorated compression pads cause inconsistencies in reaction
+    volumes and may lead to run failure.
+    :::
+
+9.  Load the plate onto the QS5 and touch **Start Run**. Confirm plate
+    insertion when prompted.
+
+## 8. Data Analysis
+
+::: callout-important
+Each laboratory is responsible for designing and validating its own
+analysis parameters, Cq thresholds, and result interpretation criteria
+before reporting results.
+:::
+
+1.  Open the run data file (**.EDS**) in Design and Analysis Software
+    v2.7 or later.
+
+2.  Immediately save a copy: **Actions → Save As** with a unique
+    filename.
+
+3.  Set baseline correction: **Automatic baseline**, start cycle **5**,
+    end cycle **Auto** — or per your laboratory validation.
+
+4.  Set **manual threshold** values for each target as validated by your
+    laboratory.
+
+    ::: callout-important
+    Do **not** use automatic threshold values.
+    :::
+
+5.  Determine **Cq cutoff** values for samples and controls per your
+    validated parameters.
+
+    ::: callout-note
+    Design and Analysis Software v2.7+ reports **Cq** values in place of
+    the legacy **Ct** designation. The two are equivalent.
+    :::
+
+6.  Analyze results per [Section 9](#interpretation) below.
+
+# Troubleshooting (Mechanical Lysis / Extraction)
+
+| Observation | Possible cause | Recommended action |
+|:---|:---|:---|
+| Poor or no DNA signal (Cq higher than expected) | Inhibitors carried into the eluate | Dilute eluate 10-fold and repeat qPCR; compare against NEC |
+| Poor or no DNA signal | Insufficient lysis of the tick cuticle | Increase bead-mill speed/time (see [bead-mill settings](#bead-mill-settings)); confirm glass microbeads were added |
+| Well-to-well yield variation | Magnetic beads not fully resuspended before adding to Lysis/Binding Mix | Vortex Magnetic Beads thoroughly before preparing the Lysis/Binding Mix; mixture should be \> 20 °C for easier bead dispersion |
+| Eluate is light brown / cloudy | Magnetic beads carried over into eluate | Place tube/strip on a magnetic stand (\~1 min), transfer clean eluate to a new nuclease-free tube |
+
+# Result Interpretation {#interpretation}
+
+| *Ixodida* control | Target channel | Amplification control | Interpretation |
+|:--:|:--:|:--:|:---|
+| Positive | Positive | Positive | Pathogen detected; extraction and PCR valid |
+| Positive | Negative | Positive | Pathogen not detected; extraction and PCR valid |
+| Negative | Any | Positive | Extraction failure or inhibition — result invalid; re-extract |
+| Any | Any | Negative | qPCR failure — reagent or setup error; repeat plate |
+
+::: callout-warning
+## Control failures
+
+- **NTC amplification:** Contamination during qPCR reaction setup.
+  Decontaminate the PCR cabinet; discard the run and repeat.
+- **NEC amplification:** Cross-contamination during homogenisation or
+  extraction. Investigate workflow; repeat affected samples from
+  homogenisation.
+- **Amplification control failure:** Reagent degradation or setup error.
+  Invalidate plate and repeat.
+- **Cq values near cutoff (equivocal):** Re-extract and re-test.
+  Reproducibly equivocal results should be reported as such.
+:::
+
+# Expected Outcomes
+
+A correctly executed run will produce:
+
+- amplification curves with Cq values within the validated range for
+  positive samples
+- *Ixodida* mitochondrial control amplifying in all wells with valid
+  tick DNA
+- no amplification in NTC or NEC wells
+- amplification control Cq within the expected range
+
+*Borrelia* infection prevalence in *I. scapularis* from endemic Canadian
+Maritime regions is typically **9–21%**, which serves as a benchmark for
+assay performance.
+
+Typical processing time (batch of 12 samples):
+
+| Step | Duration |
+|:---|:--:|
+| Workspace preparation | 20–30 min |
+| Bead-mill homogenisation (Clarifying Solution, including centrifugation) | 20–30 min |
+| Proteinase K digestion + Lysis/Binding Mix combination | 10–15 min |
+| KingFisher™ Duo Prime run (MagMAX™ CORE) | 30–40 min |
+| qPCR reaction setup and plate sealing | 20–40 min |
+| QS5 run | \~2 h |
+| Data analysis | 30–60 min |
+| **Total** | **\~4.5–5.5 h** |
+
+# Related Protocols
+
+For tick surface decontamination and identification prior to extraction
+see: [Tick identification and surface
+decontamination](01-tick-ID-decontamination.qmd)
+
+For confirmatory nested PCR detection of *B. burgdorferi* see: [Nested
+PCR for *Borrelia burgdorferi* detection in ticks](03-nested-pcr.qmd)
+
+For long-term storage of tick specimens see: [Storage and preservation
+of tick specimens](../06-lims/03-samples-and-storage.qmd)
+
+# Revision History
+
+| Version | Date | Author | Description |
+|:--:|:--:|:--:|:---|
+| 1.0 | 2026-06-16 | L. A. Anholeto | Initial full protocol: bead-mill lysis + MagMAX™ CORE KingFisher™ Duo Prime extraction + TrueMark™ A40000627 multiplex qPCR on QS5 |
+
+<button onclick="window.print()" class="print-button" title="Print Protocol">
+
+<i class="bi bi-printer"></i>
+
+</button>

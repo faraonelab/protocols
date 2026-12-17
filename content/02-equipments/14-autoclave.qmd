@@ -1,0 +1,153 @@
+---
+title: "Steam steriliser / autoclave (CTRIC-GEN-008)"
+author: Faraone Lab
+date: last-modified
+---
+
+::: callout-important
+## Safety Requirements
+
+- An autoclave is a **pressure vessel containing superheated steam**. Only trained
+  users may operate it.
+- Wear **heat-resistant gloves, a lab coat, long trousers, closed shoes and a face
+  shield** when unloading.
+- **Never open the door until the pressure reads zero and the cycle is complete.**
+  Liquids can be above 100 °C and will flash-boil.
+- After a liquid cycle, let the load stand **at least 10 minutes** before opening,
+  then stand back and open the door slowly to let steam escape away from you.
+- **Never autoclave**: flammable or volatile solvents, bleach or any chlorine
+  compound, radioactive material, sealed containers, or anything containing
+  guanidinium.
+:::
+
+# What it is
+
+| | |
+|---|---|
+| Machine ID | CTRIC-GEN-008 (asset tag CTRIC-021) |
+| Instrument | Tuttnauer 2840ELP-B/L-D electronic laboratory steam steriliser |
+| Serial | 25080414 |
+| Location | INN 250 |
+| Criticality | High |
+| Responsible | Luis Anholeto (backup: N. Faraone) |
+
+A 28 × 40 cm chamber electronic autoclave used to sterilise feeding chambers,
+glassware, tips and tools, and to decontaminate biohazard waste.
+
+# Where it is used
+
+- [Artificial membrane feeding](../03-artificial-tick-feeding/02-feeding.qmd) —
+  feeding chambers and O-rings at **121 °C for 20 minutes**
+- Sterilising filter paper, glassware and buffers
+- Decontaminating solid biohazard waste before disposal
+
+# Standard cycles
+
+| Cycle | Temperature | Time | Dry | Use |
+|---|---|---|---|---|
+| Wrapped instruments | 121 °C | 20 min | yes | Feeding chambers, O-rings, forceps, glassware |
+| Unwrapped goods | 134 °C | 5–7 min | short | Tools needed quickly |
+| **Liquids** | 121 °C | 20–30 min | **no dry, slow exhaust** | Water, buffers, media |
+| Waste | 121 °C | 30–60 min | yes | Biohazard bags |
+
+::: callout-warning
+## Liquids need the liquid cycle
+
+Running liquids on an instrument cycle with fast exhaust makes them boil over
+violently inside the chamber. Always select the liquid cycle, fill bottles to no
+more than **two-thirds**, and leave caps **loose** — never sealed.
+:::
+
+# Operating procedure
+
+## 1. Before loading
+
+1. Check the water reservoir level and top up with **distilled water** only. Tap
+   water scales the chamber and voids the warranty.
+2. Check the door gasket for cracks, debris and deformation.
+3. Confirm the chamber and the drain strainer are clean.
+
+## 2. Load
+
+1. Use autoclave-safe containers: borosilicate glass, polypropylene, stainless steel.
+   Polystyrene and most polycarbonate will melt or craze.
+2. Leave space between items; do not stack trays tightly. Steam must reach every
+   surface.
+3. Loosen all caps. Place bags upright and open, not sealed.
+4. Put **autoclave indicator tape** on every package, and a **chemical indicator
+   strip inside** at least one package per load.
+5. Place a tray or secondary container under anything that might spill.
+
+## 3. Run
+
+1. Close and latch the door firmly.
+2. Select the cycle (table above). Confirm temperature, time and dry setting on the
+   display.
+3. Press **Start**. Record the cycle in the autoclave log: date, operator, load
+   contents, cycle, start time.
+4. Do not leave the room for the first minutes; confirm the chamber builds pressure
+   normally.
+
+## 4. Unload
+
+1. Confirm the cycle is complete and **pressure is zero**.
+2. For liquids, wait at least 10 minutes more.
+3. Wearing heat-resistant gloves and a face shield, crack the door and stand back;
+   let the steam clear before opening fully.
+4. Check the indicator tape has changed and read the internal chemical indicator.
+   **An unchanged indicator means the load is not sterile** — do not use it; rerun it
+   and report the failure.
+5. Carry hot liquids in a secondary container. Let them cool on a heat-safe surface.
+6. Complete the log: end time, indicator result, operator initials.
+
+# Maintenance and validation
+
+| Interval | Task |
+|---|---|
+| Every cycle | Log the run; check the indicator tape and the internal chemical indicator |
+| Daily (days of use) | Check the water level; wipe the gasket and the door seat |
+| Weekly | Clean the chamber and the drain strainer; check the safety valve is free |
+| **Monthly** | **Biological indicator test** (*Geobacillus stearothermophilus* spore vial) — this is the only way to prove the autoclave actually sterilises. Log the result |
+| Every 6 months | Drain and clean the reservoir; descale per the manual |
+| Annually | Vendor service, pressure vessel inspection and calibration of the temperature and pressure sensors |
+
+::: callout-warning
+Do not attempt to service the autoclave yourself. Tuttnauer's manuals are explicit on
+this point. Report any steam leak, unusual noise, or door that does not latch cleanly,
+and take the unit out of service until it is checked.
+:::
+
+# Troubleshooting
+
+| Problem | Likely cause | What to do |
+|---|---|---|
+| Cycle will not start | Door not latched, water level low | Re-latch the door; top up with distilled water |
+| Fails to reach temperature or pressure | Door gasket leaking, scale in the chamber, heater fault | Inspect the gasket; descale; if it persists, tag out of service |
+| Liquids boil over | Wrong cycle, bottles overfilled or sealed | Use the liquid cycle; fill to two-thirds; loosen caps |
+| Load is wet after a dry cycle | Overloaded, wrapped too tightly, dry time too short | Reduce the load; extend the dry time |
+| Indicator tape unchanged | The load did not reach sterilising conditions | Treat the load as non-sterile; rerun; report it |
+| Steam escapes around the door | Gasket worn or dirty | Clean it; if it still leaks, stop and book service |
+
+# Manufacturer resources
+
+- [Tuttnauer manuals library](https://tuttnauer.com/support/manuals)
+- [Tuttnauer 2840 EL series operator manual (PDF)](https://tuttnauer.com/sites/default/files/2021-10/E_Operators_Manual_Rev_N.pdf)
+- [Tuttnauer 2840 ELV/ELVC/ELVP manual (PDF, Labrepco)](https://labrepco.com/wp-content/uploads/2023/07/2840ELVP-WR-Manual_023210744.pdf)
+
+::: callout-note
+Tuttnauer does not publish a manual under the exact designation 2840ELP-B/L-D on its
+public site. Check the model plate on the unit and request the matching manual and
+log booklet from Tuttnauer support with the serial number 25080414.
+:::
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial equipment SOP |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

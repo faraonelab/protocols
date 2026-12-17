@@ -1,5 +1,156 @@
 ---
-title: "01-index"
-format: html
+title: Equipment and instrument manuals
+author: Faraone Lab
+date: last-modified
 ---
 
+# Purpose
+
+This section is the lab's **equipment hub**. Every instrument in the CTRIC inventory
+has a page here with: what the machine is for, who is responsible for it, how to
+start and shut it down safely, routine maintenance, common problems, and a link to
+the manufacturer's manual and training material.
+
+::: callout-important
+## Before you touch an instrument for the first time
+
+1. Read this page and the instrument's own page.
+2. Ask **Luis Anholeto** (equipment manager) or **Dr. Nicoletta Faraone** for hands-on training.
+3. Sign the training record for that instrument.
+4. Record every use in the instrument log (paper log beside the machine, or the
+   shared Common Lab Space Spreadsheet for departmental equipment).
+
+Nobody runs an instrument alone before being trained on it.
+:::
+
+# How the inventory is organised
+
+Every item has two identifiers:
+
+| Identifier | Example | What it is |
+|---|---|---|
+| **Machine ID** | `CTRIC-PCR-004` | Category-based ID used in SOPs and logs |
+| **Asset tag** | `CTRIC-008` | The sticker physically on the machine |
+
+Category codes: **STO** storage · **EXT** extraction · **PCR** PCR and molecular ·
+**MIC** microscopy · **IMG** imaging · **ENV** environmental · **CEN** centrifuges ·
+**GEN** general lab · **CMP** computing.
+
+# Equipment register
+
+Rooms: **INN 250** (main CTRIC lab), **INN 250 containment room**, **INN 251** (office),
+**INN 248** (shared service room).
+
+## Extraction and PCR
+
+| Machine ID | Equipment | Brand / model | Room | Page |
+|---|---|---|---|---|
+| CTRIC-EXT-001 | Bead Mill 24 Homogenizer | Fisherbrand 15340163 | INN 250 | [Bead Mill 24](03-bead-mill.qmd) |
+| CTRIC-EXT-002 | Dry bath | Fisherbrand FS Dry Bath | INN 250 | [Benchtop equipment](12-benchtop-equipment.qmd) |
+| CTRIC-EXT-003 | KingFisher Duo Prime purification system | Thermo Scientific 5400110 | INN 250 | [KingFisher Duo Prime](04-kingfisher-duo-prime.qmd) |
+| CTRIC-PCR-001 | Microplate heat sealer | Fisherbrand MS1000 | INN 250 | [Plate handling](11-plate-handling.qmd) |
+| CTRIC-PCR-002 | NanoDrop Ultra spectrophotometer | Thermo Scientific | INN 250 | [NanoDrop Ultra](07-nanodrop.qmd) |
+| CTRIC-PCR-003 | VeritiPro Thermal Cycler, 96-well | Applied Biosystems A47394 | INN 250 | [VeritiPro](06-veritipro.qmd) |
+| CTRIC-PCR-004 | QuantStudio 5 Real-Time PCR, 96-well 0.2 mL | Applied Biosystems A28134 | INN 250 | [QuantStudio 5](05-quantstudio5.qmd) |
+| CTRIC-PCR-005 | Electrophoresis power supply | Thermo Scientific EC300XL | INN 250 | [Gel electrophoresis](09-electrophoresis.qmd) |
+| CTRIC-IMG-001 | iBright CL750 Imaging System | Invitrogen A44116 | INN 250 | [iBright CL750](08-ibright.qmd) |
+
+## Microscopy, biosafety and sterilisation
+
+| Machine ID | Equipment | Brand / model | Room | Page |
+|---|---|---|---|---|
+| CTRIC-MIC-001 | SZ61 stereomicroscope on SZ2-ILST stand | Olympus | INN 250 | [Stereomicroscope](10-stereomicroscope.qmd) |
+| CTRIC-ENV-001 | Biological Safety Cabinet, Class II A2 | Thermo Scientific 1375 | INN 250 | [Biosafety cabinet](13-biosafety-cabinet.qmd) |
+| CTRIC-GEN-008 | Steam steriliser (autoclave) | Tuttnauer 2840ELP-B/L-D | INN 250 | [Autoclave](14-autoclave.qmd) |
+
+## Environmental chambers and cold storage
+
+| Machine ID | Equipment | Brand / model | Room | Page |
+|---|---|---|---|---|
+| CTRIC-STO-001 | Ultra-low temperature freezer (−80 °C) | Thermo Scientific TSX40086FA | INN 250 | [Cold storage](02-cold-storage.qmd) |
+| CTRIC-STO-002 | Laboratory fridge | Electrolux FFHT1814YW | INN 248 | [Cold storage](02-cold-storage.qmd) |
+| CTRIC-GEN-014 | Ice machine | Scotsman UF1415AX-1A | INN 248 | [Cold storage](02-cold-storage.qmd) |
+| CTRIC-ENV-002 | Heratherm 750 L light chamber | Thermo Scientific ELG750 | INN 250 containment | [Environmental chambers](15-environmental-chambers.qmd) |
+| CTRIC-ENV-003 | Environmental chamber | Canden IRC20 | INN 250 | [Environmental chambers](15-environmental-chambers.qmd) |
+
+## Centrifuges and general bench equipment
+
+| Machine ID | Equipment | Brand / model | Room | Page |
+|---|---|---|---|---|
+| CTRIC-CEN-001 | Mini centrifuge | Fisherbrand Sprout Plus | INN 250 | [Plate handling](11-plate-handling.qmd) |
+| CTRIC-CEN-002 | Plate centrifuge | Axygen Axyspin | INN 250 | [Plate handling](11-plate-handling.qmd) |
+| CTRIC-GEN-001 | Water bath, 18 L | VWR 77587152 | INN 250 | [Benchtop equipment](12-benchtop-equipment.qmd) |
+| CTRIC-GEN-007 | Water bath, 6 L | Corning 6783 | INN 250 | [Benchtop equipment](12-benchtop-equipment.qmd) |
+| CTRIC-GEN-002 | Culture plate warmer | SP Bel-Art 370150000 | INN 250 | [Benchtop equipment](12-benchtop-equipment.qmd) |
+| CTRIC-GEN-003 / 010 / 011 | Mini vortex mixers (×3) | Fisherbrand, VWR, Fisher Scientific | INN 250 | [Benchtop equipment](12-benchtop-equipment.qmd) |
+| CTRIC-GEN-004 | Hotplate stirrer | VWR Dyla 986950 | INN 250 | [Benchtop equipment](12-benchtop-equipment.qmd) |
+| CTRIC-GEN-005 | pH meter | VWR pH950 | INN 250 | [Benchtop equipment](12-benchtop-equipment.qmd) |
+| CTRIC-GEN-006 | Open-air rocker | Fisherbrand 88861025 | INN 250 | [Benchtop equipment](12-benchtop-equipment.qmd) |
+| CTRIC-GEN-015 | Analytical balance | *to be confirmed* | INN 250 | [Benchtop equipment](12-benchtop-equipment.qmd) |
+| CTRIC-GEN-016 | Multi-platform shaker | *to be confirmed* | INN 250 | [Benchtop equipment](12-benchtop-equipment.qmd) |
+
+## Computing and furniture
+
+| Machine ID | Equipment | Brand / model | Room |
+|---|---|---|---|
+| CTRIC-CMP-001 | Dell laptop (QuantStudio 5 workstation), tag 4HRRLD4 | Dell | INN 250 |
+| CTRIC-CMP-002 | Monitor | LG 27US500-W | INN 251 |
+| CTRIC-GEN-012 | Stainless steel cart | Lakeside 311 | INN 250 |
+| CTRIC-GEN-009 / 013 | Office chairs | IKEA | INN 250 / 251 |
+
+::: callout-note
+## The LIMS laptop is separate
+
+The CTRIC laboratory information system (SENAITE) runs on its own laptop. It is
+documented in the [CTRIC LIMS](../06-lims/01-overview.qmd) section, not here.
+:::
+
+# Shared departmental equipment
+
+Some instruments are shared with the Department of Chemistry and are **not** in the
+CTRIC register. Book them and log your use in the Common Lab Space Spreadsheet.
+
+| Equipment | Typical use in our work |
+|---|---|
+| Sonicator | DNA shearing |
+| TapeStation | DNA/RNA quality assessment |
+| Plate reader | High-throughput DNA quantification |
+| Large-volume centrifuge | Large-volume processing |
+
+# Maintenance and calibration
+
+Each instrument page lists its own schedule. The register also tracks, per machine:
+last and next maintenance, last and next calibration, warranty expiry, responsible
+person and backup owner, vendor service contact, and the purchase order.
+
+- Responsible person for all CTRIC equipment: **Luis Anholeto**
+- Backup owner: **Dr. Nicoletta Faraone**
+- Thermo Fisher service contacts on file: `gianluca.situm@thermofisher.com`,
+  `Arun.Balachandran@thermofisher.com`
+
+::: callout-warning
+## Overdue maintenance
+
+Most instruments were purchased in **December 2025** with the first service and
+calibration due in **June 2026**. As of this revision several items are flagged
+**Overdue** in the register. Do not assume an instrument is within calibration:
+check the sticker on the machine and the register before generating data that will
+be reported to a client.
+:::
+
+# Reporting a fault
+
+1. Stop using the instrument and put a dated **"OUT OF SERVICE"** sign on it.
+2. Tell Luis Anholeto the same day.
+3. Write what happened in the instrument log: date, your name, what you were doing,
+   the error message word for word, and any sample affected.
+4. Do not open an instrument or attempt a repair yourself. Service is arranged with
+   the vendor.
+5. If client samples were affected, follow the retest and invalidation rules in the
+   [LIMS guide](../06-lims/05-retests-and-problems.qmd).
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

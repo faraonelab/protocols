@@ -1,0 +1,327 @@
+---
+title: "LIMS: worksheets, running the plate, and results"
+author: Faraone Lab
+date: "2026-12-17"
+version: 1.0
+---
+
+# 1. Worksheets: planning the qPCR plate
+
+A worksheet is the working document for one qPCR plate: which sample is in which
+well, who is responsible, and which instrument is used. SENAITE builds it from a
+worksheet template. Analysts and the lab manager can both create worksheets, and
+every analyst sees all of them.
+
+## The six templates
+
+| Template | Panel | qPCR targets |
+|---|---|---|
+| P1 | Borrelia | *Borrelia* genus, *B. burgdorferi* s.s., *B. miyamotoi*, Ixodida control 1 |
+| P2 | Anaplasma and Babesia | *A. phagocytophilum*, *B. odocoilei*, *B. microti*, Ixodida control 2 |
+| P3 | Coxiella, Francisella, Rickettsia | the three targets, Ixodida control 3 |
+| P4 | *Babesia duncani*, *Bartonella*, *Ehrlichia muris eauclairensis* | panel targets, Ixodida control 4 |
+| P5 | Ehrlichia | *E. chaffeensis*, *E. ewingii*, *E. canis*, Ixodida control 5 |
+| P6 | Powassan virus (**RNA**) | lineage I and II, Ixodida control 6 |
+
+All targets of a sample share one well (multiplex): **one tick = one well per panel**.
+A sample that ordered several panels appears on several worksheets.
+
+## Create a worksheet
+
+1. **Worksheets** in the left menu. In the bar at the top choose **Select analyst**,
+   **Select template** (e.g. "P1 Borrelia – 96-well plate (94 samples)") and
+   **Select instrument** (QuantStudio 5), then **Add**.
+2. SENAITE creates the worksheet and opens it. **UNPLATED** (left) lists the analyses
+   waiting for this panel; the centre shows the empty plate A1–H12 with wells
+   numbered 1–96; **PLATED** (right) lists what is already placed.
+3. Switch layouts with the **Layout** selector (MultiWell Plate / Classic / Transposed).
+
+## Auto-place the samples
+
+1. In the MultiWell Plate layout click **Auto-place samples**.
+2. SENAITE fills the plate one sample per well, skipping H11 and H12. The 94th sample
+   lands in G12.
+3. Check: wells 1–94 filled, **H11 (95) and H12 (96) empty**. Those two are the
+   positive control and the NTC, which you prepare physically but SENAITE does not hold.
+4. Click **Print Worksheet** for the bench.
+
+You can also drag individual analyses from the unplated list to a well for a custom
+layout.
+
+::: callout-warning
+## Well numbering and old templates
+
+Wells are numbered **row by row**: A1–A12 = 1–12, B1 = 13, … H1 = 85, H11 = 95,
+H12 = 96. A worksheet copies the template rule when it is created. Worksheets
+created before the rule was corrected to 1–94 (test worksheets WS-002 and WS-003)
+keep the old rule and must not be used for real samples.
+:::
+
+# 2. Running the plate and analysing in Diomni
+
+The plate is prepared, run and exported in **Diomni Design and Analysis (RUO) 3.2**,
+opened from Thermo Connect (`apps.thermofisher.com`). The instrument itself is
+documented on the [QuantStudio 5 page](../02-equipments/05-quantstudio5.qmd) and the
+wet-lab steps in the
+[multiplex qPCR protocol](../04-dna-extraction/05-multplex-qpcr.qmd).
+
+::: callout-important
+## Three rules that decide whether the import works
+
+1. **Sample names = SENAITE Sample IDs**, exactly as shown in SENAITE (`TICK-0123`).
+   Never leave the placeholder numbers or the word REPLACE in the plate.
+2. **Control names**: positive control **PAC-1** in H11, negative control **NTC-1**
+   in H12, extraction blank **NEC-1**. The import program recognises controls only by
+   the name (NTC / NEC / PAC / PC / POS at the start). A well called "Negative
+   Control" is treated as a normal sample.
+3. **Export from the Presence Absence module**, one panel per file. The result
+   written to SENAITE is the call Diomni shows.
+:::
+
+## Panels, dyes and settings files
+
+Every panel has the internal control **Ixodida spp-control (CY5)**. Target names must
+be spelled exactly as below, or the sample-call rules will not match.
+
+| Panel | Targets (name = dye) | Settings file | Test code |
+|---|---|---|---|
+| P1 Borrelia | *Borrelia* genus = FAM; *Borrelia burgdorferi* ss = VIC; *Borrelia miyamotoi* = JUN; Ixodida spp-control = CY5 | `PAAnalysisSettings_P1_Borrelia.json` | BORR-P1 |
+| P2 Anaplasma and Babesia | *Anaplasma phagocytophilum* = FAM; *Babesia odocoilei* = VIC; *Babesia microti* = JUN; Ixodida = CY5 | `PAAnalysisSettings_P2_Anaplasma_Babesia.json` | ANAP-P2 |
+| P3 Coxiella, Francisella, Rickettsia | *Coxiella burnetii* = FAM; *Francisella tularensis* = VIC; *Rickettsia rickettsii* = JUN; Ixodida = CY5 | `PAAnalysisSettings_P3_Coxiella_Francisella_Rickettsia.json` | CFR-P3 |
+| P4 Babesia duncani, Bartonella, Ehrlichia muris | *Babesia duncani* = FAM; *Bartonella* genus = VIC; *Ehrlichia muris eauclairensis* = JUN; Ixodida = CY5 | `PAAnalysisSettings_P4_BabesiaDuncani_Bartonella_EhrlichiaMuris.json` | BBE-P4 |
+| P5 Ehrlichia | *Ehrlichia chaffeensis* = FAM; *E. ewingii* = VIC; *E. canis* = JUN; Ixodida = CY5 | `PAAnalysisSettings_P5_Ehrlichia.json` | EHRL-P5 |
+| P6 Powassan virus | Powassan lineage I = FAM; Powassan lineage II (deer tick virus) = VIC; Ixodida = CY5 (three targets, no JUN) | `PAAnalysisSettings_P6_Powassan.json` | POWV-P6 |
+
+Quencher **NFQ-MGB**, passive reference **NONE** for all targets. P6 is an RNA panel
+and adds a reverse transcription step.
+
+Run conditions, the primary analysis threshold (20000) and the Presence/Absence
+settings (Cq cutoff 37, delta Rn −1, consolidate by Positive priority) are on the
+[QuantStudio 5 page](../02-equipments/05-quantstudio5.qmd).
+
+## Plate templates
+
+One ready template per panel, holding placeholder samples SAMPLE-001 to SAMPLE-094,
+the controls PAC-1 (H11) and NTC-1 (H12), the targets and dyes, the run method and
+the analysis settings. The analyst only changes the sample names.
+
+| Panel | Template file | Run method |
+|---|---|---|
+| P1 | `CTRIC_P1_Borrelia_96well_TEMPLATE.edt` | DNA, 40 cycles |
+| P2 | `CTRIC_P2_Anaplasma_Babesia_96well_TEMPLATE.edt` | DNA, 40 cycles |
+| P3 | `CTRIC_P3_Coxiella_Francisella_Rickettsia_96well_TEMPLATE.edt` | DNA, 40 cycles |
+| P4 | `CTRIC_P4_BabesiaDuncani_Bartonella_EhrlichiaMuris_96well_TEMPLATE.edt` | DNA, 40 cycles |
+| P5 | `CTRIC_P5_Ehrlichia_96well_TEMPLATE.edt` | DNA, 40 cycles |
+| P6 | `CTRIC_P6_Powassan_RNA_96well_TEMPLATE.edt` | RNA, with 53 °C 10:00 reverse transcription |
+
+**Opening a template.** In Diomni (Thermo Connect, Chrome): **Run templates →
+My Plate Files →** the panel's card. A new plate called *Untitled* opens; the
+template itself is not changed. In the desktop software, open the `.edt` file and
+**Save As** immediately under the run name. Check **Actions → Primary Analysis
+Setting**: threshold 20000, Auto Threshold off, Baseline Start 5.
+
+If a template is missing, import the matching `CTRIC_P*_PlateSetup.txt` into a new
+plate (three dots above the plate grid → **Import Plate Setup**), set the run method
+and the Primary Analysis Setting, and **Save As** a new template.
+
+## Plate Setup: naming the samples
+
+1. **Targets**: confirm the four targets with the correct names, dyes and quencher,
+   and that every well contains all four. Passive Reference must be **NONE**.
+2. **Sample order**: open the worksheet in SENAITE (MultiWell Plate view). Wells are
+   numbered row by row; the worksheet says which SENAITE ID is in which well.
+3. **Rename**: in the Samples list double-click a name, type the SENAITE ID and press
+   Enter. Repeat up to H10.
+4. **Controls**: rename well H11 to **PAC-1** and H12 to **NTC-1**. An extraction
+   blank is **NEC-1**.
+5. Check the grid once more: no number-only names, no duplicate IDs, no ID that is
+   not on the worksheet.
+
+::: callout-warning
+## Typing 94 names by hand is the weak point
+
+A typo sends a result to the wrong tick. The import refuses a name that is not a
+SENAITE ID, but it cannot detect two IDs that were swapped. **A second person must
+read the plate grid against the worksheet before the run.**
+:::
+
+::: callout-note
+Use **Actions → Save As** (Personal Files, folder Results) with a clear run name such
+as `2026-12-10 P1 Borrelia TICK-0101 to TICK-0194`. Never **Save** over a template card.
+:::
+
+## Run and analyse
+
+1. Get the plate onto the QuantStudio 5 — either by USB drive, or by signing in to
+   Thermo Connect on the instrument screen and loading the saved run. Check the run
+   name, block and cycling steps on screen before starting.
+2. When the run finishes, open it in Diomni (**Runs**, or Dashboard → Recent Runs).
+3. **Quality Check**: look at the amplification plot and the Well Table. Ixodida must
+   amplify (Cq ≈ 14–30) in every tick sample; PAC-1 must be positive; NTC-1 must be
+   flat. Use **Omit** for a well that must not be used (e.g. a bubble) — omitted wells
+   are not imported.
+4. **Actions → Analysis Modules →** add **Presence Absence** if the run does not have
+   that tab.
+5. In the **Presence Absence** tab: **Actions → Presence Absence Analysis Setting →
+   Import** the settings file of the panel. Check the Default Setting row:
+   Consolidate by = Positive priority, Cq Cutoff = 37.000, delta Rn Threshold = −1,
+   Analyze Data = Real-time Rn Data. **Apply**, then **Analyze**.
+6. Review **Target Call**, **Well Call**, **Sample Call** and **Control Status**.
+   Control Status must show the NTC valid. Repeat INVALID and WARNING samples.
+
+::: callout-note
+## What SENAITE receives
+
+Presence → result **Presence**; Absence → **Absence**. An Inconclusive or empty call
+is left blank for the analyst. Cq, Cq Conf, Amp Score and Delta Rn are stored beside
+the result. The Cq cutoff 37 and the primary threshold 20000 therefore decide what
+the analyst sees — do not change them without the lab manager.
+:::
+
+## Export for the LIMS
+
+1. In the Presence Absence tab: **Actions → Export**.
+2. **File Format = XLSX**, folder Personal Files, a name with the date and panel,
+   e.g. `pa_reaction_results-2026-12-10-P1`.
+3. **Customize…**: View = Result, Analysis Module = Presence Absence, tab
+   **Target Call**, all columns ticked — Well, Omit, Sample, Target, Task, Call,
+   Consolidated Target Call, Cq, Cq Conf, Amp Score, Delta Rn.
+4. **Options**: Use double quote ticked; Round values and Use two digits in well
+   position unticked; Section header, Empty wells and Omitted wells unticked.
+   **Export**.
+5. Download the `.xlsx` from **Data Storage → Personal Files** (tick the row, three
+   dots → Download) and wait for the final filename before copying it.
+
+### What the exported file must look like
+
+One row per well and target — a plate with 94 ticks plus PAC-1 and NTC-1 and four
+targets gives 384 rows. Header: Well, Omit, Sample, Target, Task, Call, Consolidated
+Target Call, Cq, Cq Conf, Amp Score, Delta Rn.
+
+| Check | Correct | Wrong — fix before exporting |
+|---|---|---|
+| Analysis module | Presence Absence, Target Call tab | Primary or Standard Curve (no Call column) |
+| Sample names | SENAITE IDs: `TICK-0123` | Numbers, `REPLACE-…`, "Sample 1" |
+| Controls | PAC-1 in H11, NTC-1 in H12 (NEC-1 for a blank) | "Negative Control", "Positive control", or a tick in H11/H12 |
+| Targets | The names in the table above | Old spellings; aliases are accepted on import but Diomni's call rules will not match |
+| One panel per file | All wells carry one panel's targets | Two panels in one export |
+| Cutoff and thresholds | Cq cutoff 37, delta Rn −1, primary threshold 20000 | Default cutoff 35, or Auto Threshold |
+| Omitted wells | Not exported | Omit ticked in the file |
+
+# 3. Importing results into SENAITE
+
+A small program on the LIMS laptop (the **qPCR watcher**) watches the folder
+`input_results`. When an Excel file appears it converts it, checks the run controls
+and sends the results to SENAITE. There is no manual upload.
+
+## Step by step
+
+1. Export from Diomni as `.xlsx`, **one panel per file**.
+2. Save it onto the USB stick in the folder `qpcr`. Do not rename columns or edit the
+   file in Excel. Close Excel before removing the stick.
+3. Eject the stick, plug it into the LIMS laptop, open the `qpcr` folder.
+4. **Copy** (do not move) the file into
+   `/home/lanholeto/senaite/qpcr/input_results/`. Not into a sub-folder, and nothing
+   into `result_output`.
+5. Wait about a minute. A desktop notification says "qPCR results imported" or
+   "qPCR file NOT imported".
+6. Check: the original moves to `input_results/processed/`. If it moved to
+   `input_results/failed/`, read the matching `*.error.txt` — see
+   [Retests and problems](05-retests-and-problems.qmd).
+7. Open the QC report: `qpcr/reports/<time>_<file name>/<name>_qc.txt`. **Read it
+   before you trust the results.**
+8. In SENAITE the qPCR analyses now show Presence/Absence with Cq, Cq conf, Amp score
+   and Delta Rn.
+
+::: callout-warning
+Copy one file per panel, each file only once. A file mixing panels is refused.
+Excel temporary files (`~$…`) and `map.csv` are ignored on purpose.
+**SENAITE never overwrites an existing result**: a repeated import changes nothing.
+To replace a result, use a retest.
+:::
+
+## What the program checks
+
+| Item | Rule |
+|---|---|
+| Result written to SENAITE | The instrument's own call: Presence = 1, Absence = 0. No lab cutoff changes it |
+| Inconclusive / empty call | Left blank. Listed under "NEEDS ANALYST DECISION" in the QC report |
+| Numbers imported | Cq, Cq conf, Amp score, Delta Rn, per target |
+| Run controls | If an NTC/NEC well amplifies, **the whole file is refused** and nothing reaches SENAITE. A positive control that does not amplify is reported as a problem |
+| Ixodida control | Imported as its own analysis. If absent in a tick, the report notes that its Absence results may be unreliable |
+| Hints only | Presence above Cq 37, Cq confidence < 0.5, amplification score < 1.0, replicates that disagree, a target detected without the target it implies |
+| Omitted wells | Not imported; listed so you can retest or decide by hand |
+| Run history | Every run is written to `reports/` and one line per event to `logs/history.txt` |
+
+Example from a real P1 run with 91 samples:
+
+```
+Run controls: passed   Cq cutoff used: 37.0   Panel: P1 Borrelia panel
+BORRGEN 61/30/0/0; BBSS 50/41/0/0; BMIYA 2/89/0/0; IXODIDA1 91/0/0/0
+Please review: TICK-0063 / BBSS: Detected at Cq 33.31, Cq confidence 0.45 -> look at the curve
+TICK-0013 / BBSS: instrument call is Absence but Cq 37.09 reported -> imported as Absence
+```
+
+## Folders
+
+| Folder (inside `~/senaite/qpcr/`) | Purpose |
+|---|---|
+| `input_results/` | Drop the Excel files here |
+| `input_results/processed/` | Converted originals, time-stamped |
+| `input_results/failed/` | Files not imported, plus `*.error.txt` |
+| `result_output/` | Converted files for SENAITE. Do not touch |
+| `reports/<time>_<file>/` | `converter_output.txt`, `*_qc.txt`, `*_senaite.csv`, `*_wells.csv` |
+| `logs/` | `history.txt` and `senaite_autoimport.log` |
+
+# 4. Reviewing and submitting results
+
+1. **Worksheets →** your worksheet. Choose layout **Classic** for one row per analysis
+   with Cq, Cq conf, Amp score, Delta Rn, Result, Method and Instrument. The Result
+   column is a drop-down: **Absence (0)** or **Presence (1)**, pre-filled from the import.
+2. Read the QC report. Look at: Run controls (must be "passed"), NEEDS ANALYST
+   DECISION, Omitted in Diomni, Notes, and Please review.
+3. For each flagged sample, look at the amplification curve in Diomni, then decide:
+   keep the instrument's call, enter your own, or request a retest.
+4. Check every sample's **Ixodida control** is Presence. Absence means the extraction
+   or the tick DNA is doubtful.
+5. Check the tick-ID analyses are filled.
+6. Tick the rows and click **Submit**. The analyses move to **To be verified**; when
+   all analyses of a sample are submitted the sample follows.
+
+::: callout-note
+If **Submit** does not appear, an analysis in your selection has no result — a blank
+inconclusive call or a missing tick ID. Fill it, or untick that row.
+:::
+
+# 5. Verifying results
+
+::: callout-important
+## LAB MANAGER ONLY
+
+Verification needs the **Verifier** role. It is the second check before a client sees
+a result.
+:::
+
+1. **Samples**, filter **To be verified** (or Worksheets → To be verified).
+2. Open a sample or worksheet and review every analysis: result, Cq, Cq conf, Amp
+   score, Delta Rn, tick ID, remarks.
+3. Tick the analyses and click **Verify**. For a whole plate it is faster from the
+   worksheet.
+4. When all analyses of a sample are verified, the sample becomes **Verified**
+   automatically.
+5. If something is wrong, choose **Retract** instead of Verify.
+
+Before verifying, read the interpretation comment and check that Client Reference,
+Contact and Date Sampled are correct — they are printed on the report.
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Adapted from CTRIC LIMS User Guide v1.0 |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

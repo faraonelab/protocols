@@ -1,0 +1,135 @@
+---
+title: "Plate handling: heat sealer and centrifuges"
+author: Faraone Lab
+date: last-modified
+---
+
+::: callout-important
+## Safety Requirements
+
+- The heat sealer's plate reaches **up to 190 °C**. Never reach into it and never
+  leave it unattended while hot.
+- Never open a centrifuge lid while the rotor is spinning; wait for it to stop
+  by itself.
+- **Always balance a centrifuge.** An unbalanced rotor can fail catastrophically.
+- Open tubes and plates containing tick material only in the biosafety cabinet.
+:::
+
+# The three instruments
+
+| | Microplate heat sealer | Plate centrifuge | Mini centrifuge |
+|---|---|---|---|
+| Machine ID | CTRIC-PCR-001 | CTRIC-CEN-002 | CTRIC-CEN-001 |
+| Asset tag | CTRIC-005 | CTRIC-026 | CTRIC-022 |
+| Model | Fisherbrand MS1000 | Axygen Axyspin | Fisherbrand Sprout Plus |
+| Serial | 1091603125110002 | PV25BZA0000718 | HSG44551 |
+| Room | INN 250 | INN 250 | INN 250 |
+| Criticality | Medium | High | High |
+
+# Microplate heat sealer (CTRIC-PCR-001)
+
+Seals PCR and storage plates with heat-seal film: a permanent, evaporation-proof seal
+for storage and for end-point PCR.
+
+::: callout-warning
+## Never heat-seal a QuantStudio 5 qPCR plate
+
+TrueMark qPCR plates must be sealed with **MicroAmp Optical Adhesive Film**
+(4311971 or 4360954) only — not heat-sealed, not capped, not sealed with clear film.
+Heat sealing a qPCR plate will cost you the run. See [QuantStudio 5](05-quantstudio5.qmd).
+:::
+
+## Operating procedure
+
+1. Power on and set the temperature and time for the film and plate you are using.
+   Typical: **175–185 °C for 2–3 s** for polypropylene PCR plates with aluminium foil
+   seal; check the film manufacturer's chart.
+2. Wait for the ready indicator. The block takes several minutes to reach temperature.
+3. Put the plate in the correct adapter for its skirt type. The adapter must match or
+   the seal will be uneven.
+4. Lay the film over the plate, **sealing side down**. Most films are printed on the
+   non-sealing side.
+5. Slide the drawer in and press down the handle for the set time.
+6. Remove and let it cool for a few seconds. Check every well edge: a good seal is
+   uniform and the film cannot be lifted at a corner.
+7. Switch off at the end of the session and let it cool before covering.
+
+## Maintenance
+
+- Wipe the sealing block when cool. Never scrape it with metal.
+- Check the adapter for warping and cracks monthly.
+- If seals are patchy, raise the temperature or the time in small steps and confirm
+  the adapter matches the plate.
+
+[Fisherbrand MS1000 microplate heat sealer — product page](https://www.fishersci.ca/shop/products/microplate-heat-sealer/15129530)
+
+# Plate centrifuge (CTRIC-CEN-002)
+
+An Axyspin plate spinner used to bring liquid to the bottom of PCR plates and remove
+bubbles before a qPCR run.
+
+## Operating procedure
+
+1. Load **two plates of similar weight, opposite each other**. Never run a single
+   plate alone: use an empty plate of the same type as a balance.
+2. Close the lid and press start.
+3. For qPCR plates, spin at **≥ 650 × *g* for 1–2 minutes** after vortexing.
+4. Wait for the rotor to stop before opening.
+5. Wipe the rotor and chamber with 70% ethanol after use.
+
+## Maintenance
+
+- Inspect the rotor and buckets monthly for cracks or corrosion.
+- Clean up any spill at once: buffer left in a rotor corrodes it.
+- Annual service and speed verification.
+
+# Mini centrifuge (CTRIC-CEN-001)
+
+A Sprout Plus personal microcentrifuge for quick pulse-spins of 1.5/2.0 mL tubes and
+0.2 mL PCR strips.
+
+## Operating procedure
+
+1. Fit the correct rotor: the standard rotor for 1.5/2.0 mL tubes, or the strip rotor
+   for PCR strips.
+2. **Balance:** put a tube of equal volume opposite the sample. Water in a spare tube
+   is fine.
+3. Close the lid. The unit starts when the lid is closed, or when you press the
+   button, depending on the mode.
+4. For a pulse-spin (consolidating a PCR reaction before cycling), **2–5 seconds** is
+   enough.
+5. Wait for the rotor to stop before opening.
+
+::: callout-note
+This mini centrifuge does not reach the 13,300 rpm (~16,000 × *g*) needed for the
+Aquagenomic DNA extraction or the 15,000 × *g* clarification step in the MagMAX CORE
+workflow. Use the shared departmental benchtop microcentrifuge for those steps.
+:::
+
+## Maintenance
+
+- Wipe the rotor and chamber weekly with 70% ethanol.
+- Remove and clean the rotor monthly; check for cracks.
+- Replace the rotor if it is scratched, corroded or has any crack. Do not run it.
+
+# Troubleshooting
+
+| Problem | Likely cause | What to do |
+|---|---|---|
+| Centrifuge vibrates loudly | Unbalanced load | Stop, rebalance, restart |
+| Rotor will not lock on | Debris on the spindle | Clean the spindle and the rotor hub |
+| Seal lifts off a plate corner | Adapter mismatch, temperature too low, film upside down | Check the adapter, raise temperature or time, confirm the film orientation |
+| Heat sealer melts the plate | Temperature too high or dwell too long | Lower both; check the film chart |
+| Liquid still on the plate walls after spinning | Spin too short or too slow | Spin ≥ 650 × *g* for 1–2 min |
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial equipment SOP |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

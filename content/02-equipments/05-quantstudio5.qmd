@@ -1,0 +1,142 @@
+---
+title: "QuantStudio 5 Real-Time PCR System (CTRIC-PCR-004)"
+author: Faraone Lab
+date: last-modified
+---
+
+::: callout-important
+## Safety Requirements
+
+- Wear **gloves and a lab coat**. Change gloves between the setup cabinet and the
+  instrument room.
+- Set up every plate in the **UV-irradiated PCR cabinet**, never at the instrument.
+- **Never open a plate after amplification** anywhere near the setup area. Amplicon
+  carry-over is the main cause of false positives.
+- The block reaches 105 °C at the heated cover. Do not touch it immediately after a run.
+:::
+
+# What it is
+
+| | |
+|---|---|
+| Machine ID | CTRIC-PCR-004 (asset tag CTRIC-008) |
+| Instrument | Applied Biosystems QuantStudio 5, 96-well 0.2 mL block |
+| Catalogue / serial | A28134 / 2725214465 |
+| Workstation | Dell laptop, tag 4HRRLD4 (CTRIC-CMP-001) |
+| Location | INN 250 |
+| Criticality | High |
+| Responsible | Luis Anholeto (backup: N. Faraone) |
+| Service contact | gianluca.situm@thermofisher.com |
+
+The QS5 is the lab's real-time PCR instrument and the source of every pathogen result
+CTRIC reports. It runs the six TrueMark multiplex panels; results are analysed in
+**Diomni Design and Analysis (RUO)** and imported into SENAITE.
+
+# Where it is used
+
+- [Tick pathogen detection by multiplex real-time PCR](../04-dna-extraction/05-multplex-qpcr.qmd)
+- [Tick DNA extraction and TrueMark panels 1 and 2](../04-dna-extraction/06-truemark-panels.qmd)
+- [LIMS: running the plate and analysing in Diomni](../06-lims/04-plates-and-results.qmd)
+
+# Standard CTRIC run conditions
+
+| Item | Setting |
+|---|---|
+| Block / experiment | 96-well 0.2 mL; Quantification – TaqMan; run mode Standard; analysis Standard Curve, with the Presence Absence module added after the run |
+| Reaction volume | 20 µL |
+| Heated cover | 105.0 °C |
+| Ramp rate | 1.6 °C/s, all steps |
+| Passive reference | **None** (the TrueMark panels use the JUN channel; ROX conflicts with it) |
+| Quencher | NFQ-MGB |
+| Cycling, panels P1–P5 (DNA) | 25 °C 2:00 (UNG) → 85 °C 10:00 → 95 °C 2:00 → 40 × (95 °C 0:03, 60 °C 0:32) |
+| Cycling, panel P6 (RNA) | as above with 53 °C 10:00 reverse transcription after the 25 °C step |
+| Plate layout | 94 samples in A1–H10, PAC-1 in H11, NTC-1 in H12 |
+| Primary analysis | Auto Threshold off, threshold 20000; Auto Baseline on, start 5, end AUTO |
+| Presence/Absence | Cq cutoff 37; delta Rn threshold −1; consolidate by Positive priority |
+
+::: callout-warning
+## Two different numbers, do not mix them
+
+**20000** is the amplification threshold in the *Primary Analysis Setting*.
+**−1** is the delta Rn threshold in the *Presence Absence* settings. A Cq above **37**
+is never called Presence. Do not change any of these without the lab manager.
+:::
+
+# Operating procedure
+
+## 1. Prepare the plate
+
+1. Prepare the reaction mix in the UV-irradiated PCR cabinet, on ice. See the
+   [multiplex qPCR protocol](../04-dna-extraction/05-multplex-qpcr.qmd).
+2. Seal with **MicroAmp Optical Adhesive Film** (4311971 or 4360954) only. No caps,
+   no clear film, no heat sealing.
+3. Vortex the sealed plate on a flat rubber platform, 30–60 s: centre, each corner,
+   centre again.
+4. Centrifuge at ≥ 650 × *g* for 1–2 min.
+5. Start the run **within 1 hour** of preparation; hold at 2–8 °C until then.
+
+## 2. Load and run
+
+1. Place the **MicroAmp Optical Film Compression Pad** (4312639) on the plate,
+   **grey side down**, centred and wrinkle-free. Discard a pad after 20 uses.
+2. Press the instrument's touchscreen to open the drawer. Load the plate with
+   **A1 at the top left**.
+3. Load the run: either from the USB drive, or by signing in to Thermo Connect on
+   the instrument screen and opening the saved run.
+4. Check the run name, block type and cycling steps on screen against the table above.
+5. Press **Start Run**. A 40-cycle run takes about 2 hours.
+
+## 3. After the run
+
+1. Remove the plate. **Take it straight to the post-amplification area** — never back
+   into the setup cabinet.
+2. Open the run in Diomni, check the Quality Check tab, add the Presence Absence
+   module, import the panel settings file, and export as described in the
+   [LIMS guide](../06-lims/04-plates-and-results.qmd).
+3. Record the run in the instrument log.
+
+# Maintenance and calibration
+
+| Interval | Task |
+|---|---|
+| Every run | Check the block for residue; wipe the exterior with 70% ethanol |
+| Monthly | Clean the sample block wells with deionised water and lint-free swabs; check the compression pad's condition and use count |
+| Every 6 months | Background calibration |
+| Annually | Full calibration (ROI/uniformity, background, dye) and vendor preventive maintenance; instrument verification plate |
+| As needed | Dye calibration whenever a new dye is introduced |
+
+::: callout-warning
+Calibrations are overdue in the register. Book Thermo Fisher service before
+generating client-reportable data.
+:::
+
+# Troubleshooting
+
+| Problem | Likely cause | What to do |
+|---|---|---|
+| No amplification in any well, including the positive control | Reagent degradation, plate sealed wrong, or run method wrong | Check the run method against the table above; repeat with fresh master mix |
+| NTC amplifies | Contamination in reagents or in the setup cabinet | Discard the run. Decontaminate the cabinet, discard reagents, repeat |
+| Irregular or noisy curves | Bubbles, or an uneven compression pad | Centrifuge the plate before loading; replace a deteriorated pad |
+| Ixodida control absent in a tick sample | Extraction failure or inhibition | Result invalid: re-extract, or dilute the eluate 1:10 and repeat |
+| High variability between wells | Poor sealing, evaporation | Re-seal with the correct optical film and press every well firmly |
+| Drawer will not open | Run in progress or mechanical fault | Wait for the run; if it persists, tag out of service and call the vendor |
+
+# Manufacturer resources
+
+- [QuantStudio 5 Installation, Use and Maintenance Guide, MAN0028412 (PDF)](https://assets.thermofisher.com/TFS-Assets/LSG/manuals/MAN0028412-QS5-InstallUseMaint-UG-RUO-EN.pdf)
+- [QuantStudio 3 and 5 Installation, Use and Maintenance Guide, MAN0010407 (PDF)](https://assets.thermofisher.com/TFS-Assets/LSG/manuals/MAN0010407_QuantStudio3_5_InstallUseMaint_UG.pdf)
+- [QuantStudio 5 product overview (Thermo Fisher)](https://www.thermofisher.com/us/en/home/life-science/pcr/real-time-pcr/real-time-pcr-instruments/quantstudio-3-5-real-time-pcr-system/quantstudio-5.html)
+- [QuantStudio 5, 96-well 0.2 mL — FAQs](https://www.thermofisher.com/order/catalog/product/A28139/faqs)
+- [TrueMark multiplex panels (Thermo Fisher)](https://www.thermofisher.com/us/en/home/life-science/pcr/real-time-pcr/real-time-pcr-assays/truemark-assays.html)
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial equipment SOP |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>

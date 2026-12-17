@@ -1,0 +1,306 @@
+---
+title: Tick identification and surface decontamination for PCR
+author: Luís Adriano Anholeto
+date: "2026-03-20"
+version: 1.0
+
+editor: 
+  markdown: 
+    wrap: 72
+
+format:
+  html: default
+bibliography: references.bib
+---
+
+::: callout-important
+## Safety Requirements
+
+- Wear **gloves, lab coat, and safety goggles** at all times.
+- Disinfect working surfaces before and after use with **freshly
+  prepared 10% solution of household bleach (equivalent to 0.5% to 1%
+  sodium hypochlorite)**.
+- Handle all tick specimens as **potentially infectious biological
+  material**.
+- Dispose of biological waste according to **institutional biosafety
+  regulations**.
+:::
+
+# Purpose
+
+This protocol describes the **morphological identification and surface
+decontamination of ixodid ticks** prior to downstream processing (e.g.,
+DNA/RNA extraction, pathogen detection, or culture).
+
+Surface decontamination with **5% sodium hypochlorite (bleach)** removes
+external contaminants — including environmental bacteria, fungi, and
+exogenous nucleic acids — from the tick cuticle without compromising
+internal biological material.
+
+This protocol supports the integrity of:
+
+- microbiome studies requiring separation of surface vs. internal
+  microbiota
+- molecular assays sensitive to environmental contamination
+- experiments requiring sterile tick material
+
+# Scope
+
+This protocol applies to laboratory work involving:
+
+- **morphological identification of hard ticks (Ixodidae)**
+- **surface decontamination of tick specimens prior to molecular or
+  microbiological processing**
+
+The protocol is suitable for:
+
+- *Ixodes scapularis*
+- *Dermacentor variabilis*
+- other ixodid ticks collected in the field or reared in the laboratory
+
+# Roles and Responsibilities
+
+### Principal Investigator
+
+- Ensures the protocol follows laboratory biosafety and experimental
+  standards.
+- Approves revisions to the SOP.
+
+### Laboratory Personnel
+
+- Perform morphological identification using appropriate keys.
+- Carry out surface decontamination following aseptic technique.
+- Record species, life stage, sex, and engorgement status for each
+  specimen.
+
+### Laboratory Manager
+
+- Maintains required equipment and reagents.
+- Ensures availability of bleach solutions prepared within acceptable
+  shelf life.
+
+# Definitions
+
+**Surface decontamination**\
+The removal or inactivation of exogenous microbial and nucleic acid
+contaminants from the external surface of a tick specimen.
+
+**Engorgement status**\
+The degree to which a tick has fed, assessed visually and categorized as
+unfed, partially fed, or fully engorged.
+
+**Morphological identification**\
+Determination of tick species, life stage, and sex using taxonomic keys
+based on external anatomical features (scutum, basis capituli, palps,
+etc.).
+
+**Scutum**\
+The hardened dorsal shield that partially covers the tick body; used as
+a key morphological feature for identification.
+
+**Aliquot**\
+A measured portion of a reagent (e.g., bleach solution or sterile water)
+prepared for a single processing step.
+
+# Materials
+
+## Identification
+
+- Dissecting microscope or stereomicroscope (10–40× magnification)
+- Fine-tipped forceps (two pairs)
+- Standard taxonomic keys for ixodid ticks (e.g., Keirans & Litwak 1989;
+  Keirans & Clifford 1978)
+- Data recording sheet or laboratory notebook
+
+## Surface decontamination
+
+- **5% sodium hypochlorite solution** (NaOCl; prepared fresh from
+  commercial bleach stock)
+- Sterile distilled water or nuclease-free water
+- 70% ethanol
+- 1.5 mL or 2 mL microcentrifuge tubes
+- Sterile pipette tips
+- Micropipettes
+- Vortex mixer
+- Microcentrifuge (bench-top)
+- Timer
+
+## Personal protective equipment
+
+- Nitrile gloves
+- Lab coat
+- Safety goggles
+
+# Procedure
+
+## 1. Preparation of 5% bleach solution
+
+::: callout-warning
+## Stability
+
+Prepare bleach solutions **fresh on the day of use**. Sodium
+hypochlorite degrades over time; solutions older than 24 hours should be
+discarded.
+:::
+
+1.  Determine the concentration of the commercial bleach stock
+    (typically 5–12% NaOCl; verify on label).
+
+2.  Prepare a **5% NaOCl working solution** by dilution in sterile
+    distilled water using the formula:
+
+    $$C_1 V_1 = C_2 V_2$$
+
+    **Example:** to prepare 10 mL of 5% NaOCl from a 10% stock:
+
+    - combine **5 mL stock** + **5 mL sterile water**
+
+## 2. Morphological identification
+
+1.  Place the tick specimen in a clean Petri dish under the
+    stereomicroscope.
+
+2.  Using forceps, position the tick **dorsal side up** for initial
+    examination.
+
+3.  Record the following for each specimen:
+
+    | Feature            | Notes                                   |
+    |--------------------|-----------------------------------------|
+    | Life stage         | Larva, nymph, or adult                  |
+    | Sex (adults only)  | Male or female                          |
+    | Engorgement status | Unfed, partially fed, or fully engorged |
+    | Scutum pattern     | Ornate or inornate                      |
+    | Species            | Based on taxonomic key                  |
+
+4.  Consult the appropriate dichotomous key to confirm species identity.
+    Key features for common species:
+
+    | Species | Distinguishing feature |
+    |------------------------------------|------------------------------------|
+    | *Ixodes scapularis* | Inornate; anal groove anterior to anus; palps elongated |
+    | *Dermacentor variabilis* | Ornate; short, blunt palps; rectangular basis capituli |
+
+5.  Record identification and specimen metadata before proceeding.
+
+::: callout-note
+## Tip
+
+Samples that could not be reliably identified because of damage,
+decomposition, or morphology inconsistent with published information
+must be identified to the genus level or designated as unknown when the
+genus cannot be determined, and morphological identification should be
+supplemented with molecular methods if required.
+:::
+
+## 3. Surface decontamination [@hoffmann2020; @ammazzalorso2015a]
+
+Perform all steps in a **biological safety cabinet** using aseptic
+technique.
+
+1.  Label three 1.5 mL microcentrifuge tubes per specimen:
+
+    - Tube A: **5% NaOCl**
+    - Tube B: **70% ethanol**
+    - Tube C: **sterile water (rinse 1)**
+    - Tube D: **sterile water (rinse 2)**
+
+2.  Add **500 µL** of the appropriate reagent to each tube.
+
+3.  Using sterile forceps, transfer the tick into **Tube A (5% NaOCl)**.
+
+4.  Vortex briefly (**3–5 seconds**) to ensure contact with all
+    surfaces.
+
+5.  Incubate for **5 minutes** at room temperature.
+
+6.  Remove the tick with sterile forceps and transfer to **Tube B (70%
+    ethanol)**.
+
+7.  Vortex briefly and incubate for **1 minute**.
+
+8.  Transfer to **Tube C (sterile water)** — rinse for **1 minute** with
+    gentle vortex.
+
+9.  Transfer to **Tube D (sterile water)** — rinse for **1 minute** with
+    gentle vortex.
+
+10. Remove the tick and place it into a clean microtube and allow the
+    tick to air-dry.
+
+11. Proceed immediately to downstream processing, or store at **−80
+    °C**.
+
+Decontamination workflow summary:
+
+| Step | Reagent                 | Duration |
+|------|-------------------------|----------|
+| 1    | 5% NaOCl                | 5 min    |
+| 2    | 70% ethanol             | 1 min    |
+| 3    | Sterile water (rinse 1) | 1 min    |
+| 4    | Sterile water (rinse 2) | 1 min    |
+
+::: callout-warning
+## Troubleshooting
+
+**Bleach exposure causes tissue damage at higher concentrations or
+longer incubation times.** Do not exceed:
+
+- **5% NaOCl** concentration
+- **5 minutes** incubation
+
+If downstream DNA/RNA yields are low, verify bleach concentration is not
+above 5% and reduce incubation to **3 minutes** if needed.
+:::
+
+<!-- ## 4. Verification of decontamination (optional) -->
+
+<!-- To confirm that surface contaminants have been removed without internal -->
+
+<!-- sample compromise: -->
+
+<!-- 1. After the final rinse (Step D), **retain the last rinse water**. -->
+
+<!-- 2. Plate 100 µL onto **LB agar** and incubate at 37 °C for 24–48 hours. -->
+
+<!-- 3. Absence of colony growth confirms successful decontamination. -->
+
+<!-- 4. Alternatively, use the final rinse water as a **no-template control** -->
+
+<!--    in downstream PCR assays. -->
+
+# Expected outcomes
+
+A correctly decontaminated tick specimen will show:
+
+- no bacterial or fungal growth on verification agar plates
+- intact morphology suitable for dissection
+- high-quality DNA/RNA yield from internal tissue following extraction
+
+Typical processing time per specimen:
+
+| Step                         | Duration |
+|------------------------------|----------|
+| Morphological identification | 5–10 min |
+| Bleach decontamination       | \~10 min |
+| Total per specimen           | \~20 min |
+
+# Related protocols
+
+For preparation of tick specimens for DNA/RNA extraction see: [Preparing
+tick samples for DNA/RNA extraction](02-dna-extraction.qmd)
+
+For long-term storage of tick specimens see: [Storage and preservation
+of tick specimens](../06-lims/03-samples-and-storage.qmd)
+
+# Revision History
+
+| Version | Date       | Author         | Description      |
+|---------|------------|----------------|------------------|
+| 1.0     | 2026-03-20 | L. A. Anholeto | Initial protocol |
+
+<button onclick="window.print()" class="print-button" title="Print Protocol">
+
+<i class="bi bi-printer"></i>
+
+</button>

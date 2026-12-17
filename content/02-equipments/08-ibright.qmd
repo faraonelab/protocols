@@ -1,0 +1,116 @@
+---
+title: "iBright CL750 Imaging System (CTRIC-IMG-001)"
+author: Faraone Lab
+date: last-modified
+---
+
+::: callout-important
+## Safety Requirements
+
+- Wear **gloves** when handling gels. Treat any gel containing **ethidium bromide**
+  as hazardous: handle it only in the designated EtBr area and dispose of it as
+  hazardous chemical waste.
+- Prefer **SYBR Safe** (Invitrogen S33102) over ethidium bromide. It is non-mutagenic
+  and in most Canadian jurisdictions may be disposed of as non-hazardous lab waste —
+  confirm with the Acadia EHS office.
+- Never place a dripping gel directly on the imaging tray. Blot it first.
+- The iBright uses enclosed LED and laser-free illumination; there is no UV exposure
+  risk to the user when the door is closed.
+:::
+
+# What it is
+
+| | |
+|---|---|
+| Machine ID | CTRIC-IMG-001 (asset tag CTRIC-012) |
+| Instrument | Invitrogen iBright CL750 Imaging System |
+| Catalogue / serial | A44116 / 2462425110008 |
+| Location | INN 250 |
+| Criticality | High |
+| Responsible | Luis Anholeto (backup: N. Faraone) |
+
+A benchtop gel and blot imager with a 22.5 × 18.0 cm imaging area. It images
+chemiluminescent western blots, colorimetric and fluorescent stained gels, and
+nucleic acid gels. In this lab it documents **nested PCR agarose gels**.
+
+# Where it is used
+
+- [Nested PCR for *Borrelia burgdorferi*](../04-dna-extraction/03-nested-pcr.qmd) — Round 2 product gels
+- [Nested PCR for *Borrelia* and *Anaplasma*](../04-dna-extraction/04-nested-pcr-edta.qmd) — Section C, gel electrophoresis
+- [Gel electrophoresis](09-electrophoresis.qmd)
+
+# Operating procedure
+
+## 1. Image a nucleic acid gel
+
+1. Power on and let the instrument initialise. Log in with your user account.
+2. Choose **Nucleic acid gel** as the application, then the stain:
+   - **SYBR Safe** → blue-light excitation (470 nm), the preferred setting
+   - **Ethidium bromide** → the EtBr preset
+3. Blot the gel lightly, then place it on the clean imaging tray, oriented so that
+   lane 1 is on the left. Slide the tray in and close the door.
+4. Use **Preview / Smart Exposure** to let the instrument choose an exposure, then
+   adjust manually if bands are saturated or too faint.
+5. Capture the image.
+
+## 2. Save and annotate
+
+1. Annotate the image **before** you save it: run date, gel percentage, buffer,
+   voltage, duration, and the sample ID in each lane including ladder and controls.
+2. Save as **TIFF** for the record (16-bit, unadjusted) and PNG or JPEG for reports.
+   Never report measurements from a JPEG.
+3. Export to USB or to the network location for the project. Name files
+   `YYYY-MM-DD_assay_gel-n`.
+4. Record the run in the instrument log.
+
+::: callout-warning
+## Do not adjust brightness before judging a result
+
+Contrast and brightness adjustments are for presentation only, and must be applied
+to the whole image, never to part of it. Keep the unadjusted TIFF: it is the raw data
+behind a reported result.
+:::
+
+# Maintenance
+
+| Interval | Task |
+|---|---|
+| Every use | Wipe the imaging tray with 70% ethanol; check for gel fragments and buffer drips |
+| Weekly | Clean the tray glass thoroughly; check the door seal |
+| Monthly | Check for free disk space and archive old images; confirm the software version |
+| Annually | Vendor service |
+
+::: callout-warning
+Buffer that runs off a gel and into the instrument is the most common cause of
+damage. Always blot the gel and never overfill the tray.
+:::
+
+# Troubleshooting
+
+| Problem | Likely cause | What to do |
+|---|---|---|
+| Faint or no bands | Under-staining, too little product loaded, or wrong excitation setting | Confirm the stain preset matches the dye; post-stain the gel (1:5,000 SYBR Safe in 1× TAE, 30 min) and re-image |
+| High background | Too much stain, or the gel is dirty | Rinse the gel briefly in water before imaging; use 1:10,000 SYBR Safe in the gel |
+| Saturated bands | Exposure too long | Reduce exposure; use Smart Exposure |
+| Bands smeared | Electrophoresis problem, not imaging | See [Gel electrophoresis](09-electrophoresis.qmd) |
+| Image will not export | Full storage or USB not recognised | Archive images; try a different FAT32-formatted USB stick |
+
+# Manufacturer resources
+
+- [iBright CL750 user guide, MAN0018652 (PDF)](https://assets.thermofisher.com/TFS-Assets%2FLSG%2Fmanuals%2FMAN0018652_iBright_CL750_UG.pdf)
+- [iBright CL750 quick reference, 100085110 (PDF)](https://assets.thermofisher.com/TFS-Assets/LSG/manuals/100085110_iBr750_QR.pdf)
+- [iBright CL750 product page, A44116](https://www.thermofisher.com/order/catalog/product/A44116)
+- [iBright CL750 — FAQs](https://www.thermofisher.com/order/catalog/product/A44116/faqs)
+- [SYBR Safe DNA Gel Stain, S33102](https://www.thermofisher.com/order/catalog/product/S33102)
+
+# Revision History
+
+| Version | Date | Author | Description |
+|---|---|---|---|
+| 1.0 | 2026-12-17 | Faraone Lab | Initial equipment SOP |
+
+<button onclick="window.print()" class="print-button" title="Print page">
+
+<i class="bi bi-printer"></i>
+
+</button>
