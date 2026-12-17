@@ -7,13 +7,10 @@ website:
   site-url: https://faraonelab.github.io/protocols/
   back-to-top-navigation: true
   page-navigation: true
-  # Site search is OFF on purpose: Quarto's search index (search.json) holds the
-  # full text of every page and cannot be password-protected, so publishing it
-  # would expose the whole site to anyone with the URL.
-  search: false
+  search: true
 
   navbar:
-    search: false
+    search: true
     title: false
     logo: images/faraone-logo.jpg
     background: "#FFF"
@@ -24,7 +21,7 @@ website:
 
   sidebar:
     style: "floating"
-    search: false
+    search: true
     collapse-level: 99
     contents:
       - section: "Welcome"
