@@ -125,8 +125,16 @@ person and backup owner, vendor service contact, and the purchase order.
 
 - Responsible person for all CTRIC equipment: **Luis Anholeto**
 - Backup owner: **Dr. Nicoletta Faraone**
-- Thermo Fisher service contacts on file: `gianluca.situm@thermofisher.com`,
-  `Arun.Balachandran@thermofisher.com`
+- Vendor service contacts: held in the equipment register, not published here. Ask
+  the lab manager before calling a vendor
+
+::: callout-note
+## What this site does not publish
+
+This is a public site. Serial numbers, vendor service contact details and purchase
+orders are kept in the equipment register spreadsheet held by the lab manager, not on
+these pages. Quote them from the register when you contact a vendor.
+:::
 
 ::: callout-warning
 ## Overdue maintenance

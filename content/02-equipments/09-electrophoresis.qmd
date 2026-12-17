@@ -22,7 +22,6 @@ date: last-modified
 |---|---|
 | Machine ID | CTRIC-PCR-005 (asset tag CTRIC-011) |
 | Instrument | Thermo Scientific EC300XL electrophoresis power supply |
-| Serial | M1596251101970 |
 | Location | INN 250 |
 | Criticality | High |
 | Responsible | Luis Anholeto (backup: N. Faraone) |

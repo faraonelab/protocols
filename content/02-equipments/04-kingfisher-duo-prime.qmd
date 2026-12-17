@@ -22,11 +22,11 @@ date: last-modified
 |---|---|
 | Machine ID | CTRIC-EXT-003 (asset tag CTRIC-004) |
 | Instrument | Thermo Scientific KingFisher Duo Prime |
-| Catalogue / serial | 5400110 / 70682197 |
+| Catalogue number | 5400110|
 | Location | INN 250 |
 | Criticality | High |
 | Responsible | Luis Anholeto (backup: N. Faraone) |
-| Service contact | Arun.Balachandran@thermofisher.com |
+| Service contact | On file in the equipment register (not published) |
 
 The Duo Prime is an automated magnetic particle processor. It moves magnetic beads
 (and the nucleic acids bound to them) through a series of plates — lysis/binding,

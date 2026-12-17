@@ -34,15 +34,15 @@ Text you can forward to a client:
 
 | Column (SENAITE field) | Required | How to fill it | Example |
 |---|---|---|---|
-| Contact | Yes | From the list built from the Contacts table of sheet 1 | Madeline Macneil |
-| Client Sample ID | Yes | The client's own unique ID, same as on the tube. No duplicates in the file | `NS-LUN-0001` |
+| Contact | Yes | From the list built from the Contacts table of sheet 1 | the client's named contact |
+| Client Sample ID | Yes | The client's own unique ID, same as on the tube. No duplicates in the file | `SITE-0001` |
 | Date Sampled | Yes | When the tick was collected, YYYY-MM-DD, not in the future | 2026-06-16 |
 | Time Sampled | No | 24-hour HH:MM | 14:30 |
 | Sample Type | Yes | Always **Tick – individual** (pre-filled) | |
 | Panel (Analysis profile) | Yes | One of the 18 panels; the grey column shows the profile key | Borrelia + Anaplasma/Babesia (6 pathogens) |
 | Sample Condition | No | One of the seven conditions | Dead – intact |
 | Client Reference | No | The client's project or submission name | Tick Surveillance 2026 |
-| Collection site / GPS | No | Site code; latitude; longitude (decimal degrees); municipality. Goes into **Remarks**. The site is the client's responsibility | `NS-LUNWNL-1; 44.46598788; -64.61619613; Lunenburg` |
+| Collection site / GPS | No | Site code; latitude; longitude (decimal degrees); municipality. Goes into **Remarks**. The site is the client's responsibility | `SITE-01; 45.0000; -64.0000; Town` |
 | Priority | No | Highest, High, Medium (default), Low, Lowest | Medium |
 | Invoice comment | No | Printed on the invoice, e.g. a purchase order | PO 2026-0457 |
 
@@ -113,9 +113,9 @@ A batch groups samples that belong together — one client submission, or one se
 Example:
 
 > Client Batch ID: `TS2026-01`
-> Title: LFerguson – Tick Surveillance 2026 – submission 01
-> Client: Laura Ferguson
-> Description: 94 ticks from Lunenburg and Wolfville, received 2026-12-08
+> Title: ECLIENT – Tick Surveillance 2026 – submission 01
+> Client: Example Client
+> Description: 94 ticks from two collection sites, received 2026-12-08
 
 When every sample of a batch is published, open the batch and **Close** it.
 

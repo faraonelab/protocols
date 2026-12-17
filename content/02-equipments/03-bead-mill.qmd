@@ -22,11 +22,11 @@ date: last-modified
 |---|---|
 | Machine ID | CTRIC-EXT-001 (asset tag CTRIC-002) |
 | Instrument | Fisherbrand Bead Mill 24 Homogenizer |
-| Catalogue / serial | 15340163 / FBU21463 |
+| Catalogue number | 15340163|
 | Location | INN 250 |
 | Criticality | High |
 | Responsible | Luis Anholeto (backup: N. Faraone) |
-| Service contact | Arun.Balachandran@thermofisher.com |
+| Service contact | On file in the equipment register (not published) |
 
 The Bead Mill 24 disrupts tissue by shaking tubes filled with beads at a set speed
 for a set time. In this lab it is the **first step of every tick nucleic-acid
@@ -116,7 +116,8 @@ zirconia beads (2–2.5 mm and 0.1 mm), MagMAX CORE Glass Microbeads (A37489).
 ::: callout-note
 Fisher does not publish a manual under catalogue 15340163 on its public site. If you
 need the exact document for this unit, call Fisher Scientific customer service
-(1-800-234-7437) with the catalogue number and the serial number FBU21463.
+(1-800-234-7437) with the catalogue number and the unit's serial number from the
+equipment register.
 :::
 
 # Revision History

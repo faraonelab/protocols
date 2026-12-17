@@ -26,7 +26,7 @@ date: last-modified
 |---|---|
 | Machine ID | CTRIC-ENV-001 (asset tag CTRIC-013) |
 | Instrument | Thermo Scientific 1300 Series Class II, Type A2 biological safety cabinet |
-| Model / serial | 1375 / 300665054 |
+| Model | 1375 |
 | Location | INN 250 |
 | Criticality | High |
 | Responsible | Luis Anholeto (backup: N. Faraone) |

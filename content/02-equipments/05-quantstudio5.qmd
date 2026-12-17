@@ -21,12 +21,12 @@ date: last-modified
 |---|---|
 | Machine ID | CTRIC-PCR-004 (asset tag CTRIC-008) |
 | Instrument | Applied Biosystems QuantStudio 5, 96-well 0.2 mL block |
-| Catalogue / serial | A28134 / 2725214465 |
+| Catalogue number | A28134|
 | Workstation | Dell laptop, tag 4HRRLD4 (CTRIC-CMP-001) |
 | Location | INN 250 |
 | Criticality | High |
 | Responsible | Luis Anholeto (backup: N. Faraone) |
-| Service contact | gianluca.situm@thermofisher.com |
+| Service contact | On file in the equipment register (not published) |
 
 The QS5 is the lab's real-time PCR instrument and the source of every pathogen result
 CTRIC reports. It runs the six TrueMark multiplex panels; results are analysed in

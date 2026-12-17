@@ -15,8 +15,7 @@ the report and preparing the invoice.
 | | |
 |---|---|
 | System | SENAITE LIMS 2.6 |
-| Address, on the lab network | `http://10.42.0.1:8080/ctric` (Chrome recommended) |
-| Address, on the LIMS laptop itself | `http://127.0.0.1:8080/ctric` |
+| Address | On the lab network only. Ask the lab manager for the address; Chrome is recommended |
 | Assay | Tick pathogen testing by multiplex qPCR on the [QuantStudio 5](../02-equipments/05-quantstudio5.qmd) |
 | Guide version | Based on CTRIC LIMS User Guide v1.0, 10 December 2026 |
 
@@ -45,7 +44,7 @@ Permissions come from roles. Steps marked **LAB MANAGER ONLY** are restricted.
 | User | Roles | In practice |
 |---|---|---|
 | Luis Anholeto (lab manager) | Analyst, LabClerk, LabManager, Preserver, Publisher, Sampler, SamplingCoordinator, Verifier, Manager | Everything, including verifying results, publishing reports, invoices and system setup |
-| Gemma Rawson (analyst) | Analyst, LabClerk, Preserver, Sampler, SamplingCoordinator, StorageAssistant, StorageManager | Registers clients, contacts, batches and samples; manages storage; creates worksheets; enters and submits results. Cannot verify or publish |
+| Analyst | Analyst, LabClerk, Preserver, Sampler, SamplingCoordinator, StorageAssistant, StorageManager | Registers clients, contacts, batches and samples; manages storage; creates worksheets; enters and submits results. Cannot verify or publish |
 | `qpcr-import` | LabManager | Technical account used by the automatic qPCR import program. Nobody logs in with it |
 
 ::: callout-important
@@ -75,11 +74,11 @@ storage.
 
 | Term | What it is | CTRIC example |
 |---|---|---|
-| Client | The organisation or researcher who sends samples and receives reports and invoices | Laura Ferguson (`LFerguson`) |
-| Contact | A person at the client who receives reports | Madeline Macneil |
+| Client | The organisation or researcher who sends samples and receives reports and invoices | Example Client (`ECLIENT`) |
+| Contact | A person at the client who receives reports | the client's named contact |
 | Sample | **One tick in one tube** | `TICK-0511` |
 | Sample ID | Assigned by SENAITE: sample-type prefix + counter. **This is the name used in Diomni** | `TICK-0001` |
-| Client Sample ID | The client's own name for the tick, written on the tube | `NS-LUN-0001` |
+| Client Sample ID | The client's own name for the tick, written on the tube | `SITE-0001` |
 | Sample type | Tick – individual (prefix TICK, 90-day retention) | |
 | Analysis service | One test, e.g. *Borrelia* genus, Sex | |
 | Analysis profile (panel) | A bundle of tests with one price; what the client orders | Borrelia + Anaplasma/Babesia (6 pathogens) |
@@ -89,7 +88,7 @@ storage.
 | Result | Pathogen results are **Presence** or **Absence**; qPCR also stores Cq, Cq conf, Amp score, Delta Rn | Presence, Cq 24.6 |
 | Submit / Verify / Publish | The three stages: analyst submits, lab manager verifies, lab manager publishes | |
 | Retract / Retest | Retract cancels a submitted result and creates a new analysis; Retest repeats a verified one | |
-| Remarks | Free notes on a sample. CTRIC keeps the collection site and GPS here | `NS-LUNWNL-1; 44.466; -64.616; Lunenburg` |
+| Remarks | Free notes on a sample. CTRIC keeps the collection site and GPS here | `SITE-01; 45.0000; -64.0000; Town` |
 | Storage | Records where a tube lives: facility, freezer, shelf, drawer, box, position | INN250 › Freezer −80 › … › A3-B1 (A8) |
 | Audit log | Automatic history of every change, with user and time | |
 

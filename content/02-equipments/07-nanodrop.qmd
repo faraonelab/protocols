@@ -23,7 +23,7 @@ date: last-modified
 | Location | INN 250 |
 | Criticality | High |
 | Responsible | Luis Anholeto (backup: N. Faraone) |
-| Service contact | gianluca.situm@thermofisher.com |
+| Service contact | On file in the equipment register (not published) |
 
 Measures nucleic acid concentration and purity from **1–2 µL** without dilution or
 cuvettes. Used to check extraction yield and purity before qPCR.

@@ -145,7 +145,7 @@ entries of published samples.
 ::: callout-note
 ## Who manages storage
 
-Analysts with the **StorageManager** role (Gemma, and the lab manager) can add a
+Analysts with the **StorageManager** role (the analysts and the lab manager) can add a
 facility, freezer, shelf, drawer or box and print Box Lid/Side stickers, as well as
 storing and retrieving tubes. A user without the role can only store and retrieve;
 ask the lab manager to add **StorageAssistant / StorageManager** in Users and Groups.

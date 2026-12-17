@@ -23,7 +23,7 @@ date: last-modified
 |---|---|---|
 | Machine ID | CTRIC-ENV-002 | CTRIC-ENV-003 |
 | Asset tag | CTRIC-029 | CTRIC-030 |
-| Model / serial | Thermo Scientific ELG750 / 300673524 | Canden IRC20 / CP-24-THL-10 |
+| Model | Thermo Scientific ELG750 | Canden IRC20 |
 | Capacity | 750 L, glass door | — |
 | Room | INN 250 **containment room** | INN 250 |
 | Criticality | High | High |
@@ -99,7 +99,7 @@ programme can be reproduced after a lamp change.
 - [Heratherm environmental chamber operating instructions (Thermo Fisher knowledge base)](https://knowledge1.thermofisher.com/Lab_Equipment/Microbiological_Incubators_and_Environmental_Chambers/Environmental_Chambers/Environmental_Chambers_Operator_Manuals/Heratherm_Enviornmental_Chamber_Operating_Instructions_Manual)
 - [Heratherm Light Chamber 750 L, ELG750 — product page](https://www.thermofisher.com/order/catalog/product/ELG750)
 - [Heratherm environmental chambers brochure (PDF)](https://assets.thermofisher.com/TFS-Assets/LPD/brochures/heratherm-environmental-chambers-brochure%20.pdf)
-- Canden IRC20: request the manual from the supplier with serial CP-24-THL-10.
+- Canden IRC20: request the manual from the supplier quoting the serial number from the equipment register.
 
 # Revision History
 

@@ -26,7 +26,6 @@ date: last-modified
 |---|---|
 | Machine ID | CTRIC-GEN-008 (asset tag CTRIC-021) |
 | Instrument | Tuttnauer 2840ELP-B/L-D electronic laboratory steam steriliser |
-| Serial | 25080414 |
 | Location | INN 250 |
 | Criticality | High |
 | Responsible | Luis Anholeto (backup: N. Faraone) |
@@ -137,7 +136,7 @@ and take the unit out of service until it is checked.
 ::: callout-note
 Tuttnauer does not publish a manual under the exact designation 2840ELP-B/L-D on its
 public site. Check the model plate on the unit and request the matching manual and
-log booklet from Tuttnauer support with the serial number 25080414.
+log booklet from Tuttnauer support with the 25080414.
 :::
 
 # Revision History

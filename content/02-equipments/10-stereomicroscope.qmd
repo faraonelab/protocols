@@ -21,7 +21,7 @@ date: last-modified
 |---|---|
 | Machine ID | CTRIC-MIC-001 (asset tag CTRIC-009) |
 | Instrument | Olympus SZ61 zoom stereomicroscope on an SZ2-ILST LED illuminator stand |
-| Model / serial | SZ2-ILST / 5G46372 |
+| Model | SZ2-ILST |
 | Location | INN 250 |
 | Criticality | High |
 | Responsible | Luis Anholeto (backup: N. Faraone) |

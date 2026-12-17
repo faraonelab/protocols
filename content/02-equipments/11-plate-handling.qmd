@@ -22,7 +22,6 @@ date: last-modified
 | Machine ID | CTRIC-PCR-001 | CTRIC-CEN-002 | CTRIC-CEN-001 |
 | Asset tag | CTRIC-005 | CTRIC-026 | CTRIC-022 |
 | Model | Fisherbrand MS1000 | Axygen Axyspin | Fisherbrand Sprout Plus |
-| Serial | 1091603125110002 | PV25BZA0000718 | HSG44551 |
 | Room | INN 250 | INN 250 | INN 250 |
 | Criticality | Medium | High | High |
 

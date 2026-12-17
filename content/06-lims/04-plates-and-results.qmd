@@ -221,7 +221,7 @@ and sends the results to SENAITE. There is no manual upload.
    file in Excel. Close Excel before removing the stick.
 3. Eject the stick, plug it into the LIMS laptop, open the `qpcr` folder.
 4. **Copy** (do not move) the file into
-   `/home/lanholeto/senaite/qpcr/input_results/`. Not into a sub-folder, and nothing
+   `~/senaite/qpcr/input_results/` on the LIMS laptop. Not into a sub-folder, and nothing
    into `result_output`.
 5. Wait about a minute. A desktop notification says "qPCR results imported" or
    "qPCR file NOT imported".

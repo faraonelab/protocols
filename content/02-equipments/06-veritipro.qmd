@@ -21,11 +21,11 @@ date: last-modified
 |---|---|
 | Machine ID | CTRIC-PCR-003 (asset tag CTRIC-007) |
 | Instrument | Applied Biosystems VeritiPro Thermal Cycler, 96-well 0.2 mL |
-| Catalogue / serial | A47394 / 2739425110066 |
+| Catalogue number | A47394|
 | Location | INN 250 |
 | Criticality | High |
 | Responsible | Luis Anholeto (backup: N. Faraone) |
-| Service contact | gianluca.situm@thermofisher.com |
+| Service contact | On file in the equipment register (not published) |
 
 An end-point thermal cycler with a 6-zone VeriFlex block, so a gradient across six
 temperature zones can be run in a single plate. Ramp rate is up to 6.0 °C/s. This is

@@ -24,7 +24,7 @@ date: last-modified
 |---|---|
 | Machine ID | CTRIC-IMG-001 (asset tag CTRIC-012) |
 | Instrument | Invitrogen iBright CL750 Imaging System |
-| Catalogue / serial | A44116 / 2462425110008 |
+| Catalogue number | A44116|
 | Location | INN 250 |
 | Criticality | High |
 | Responsible | Luis Anholeto (backup: N. Faraone) |

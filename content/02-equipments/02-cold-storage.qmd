@@ -22,11 +22,10 @@ date: last-modified
 | Machine ID | CTRIC-STO-001 | CTRIC-STO-002 | CTRIC-GEN-014 |
 | Asset tag | CTRIC-001 | CTRIC-033 | CTRIC-032 |
 | Model | Thermo Scientific TSX40086FA | Electrolux FFHT1814YW | Scotsman UF1415AX-1A |
-| Serial | 1160321701260100 | 8A52702976 | 25121320012389 |
 | Room | INN 250 | INN 248 | INN 248 |
 | Criticality | **High** | Low | Low |
 | Responsible | Luis Anholeto | Luis Anholeto | Luis Anholeto |
-| Service contact | gianluca.situm@thermofisher.com | — | — |
+| Service contact | On file in the equipment register (not published) | — | — |
 
 # The −80 °C freezer (CTRIC-STO-001)
 
