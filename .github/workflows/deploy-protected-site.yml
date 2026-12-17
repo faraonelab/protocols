@@ -61,18 +61,29 @@ jobs:
         run: npm ci
 
       - name: Render Quarto site
-        run: quarto render
+        # HTML only: a rendered PDF cannot be encrypted, so it would be
+        # readable by anyone with the URL.
+        run: quarto render --to html
 
-      - name: Add .nojekyll to output
-        run: touch _site/.nojekyll
+      - name: Remove the full-text search index
+        # search.json contains the complete text of every page and cannot be
+        # encrypted. Site search is disabled in _quarto.yml for the same reason.
+        run: rm -f _site/search.json
 
-      - name: Protect homepage with Staticrypt
+      - name: Fail if anything unencryptable is about to be published
+        run: |
+          leaks=$(find _site -type f \( -name '*.pdf' -o -name 'search.json' \) | head -20)
+          if [ -n "$leaks" ]; then
+            echo "These files cannot be password-protected:"; echo "$leaks"; exit 1
+          fi
+
+      - name: Protect every page with Staticrypt
         env:
           STATICRYPT_PASSWORD: ${{ secrets.STATICRYPT_PASSWORD }}
           STATICRYPT_SALT: ${{ secrets.STATICRYPT_SALT }}
         run: |
-          npx staticrypt _site/index.html \
-            -d _site \
+          npx staticrypt _site --recursive \
+            -d _encrypted \
             --salt "$STATICRYPT_SALT" \
             --remember 30 \
             --template-title "Faraone Lab Protocols" \
@@ -84,6 +95,20 @@ jobs:
             --template-toggle-show "Show password" \
             --template-color-primary "#1b4f9c" \
             --template-color-secondary "#0b3d91"
+
+      - name: Swap in the encrypted site
+        run: |
+          rm -rf _site
+          mv _encrypted/_site _site
+          touch _site/.nojekyll
+
+      - name: Verify every page is encrypted
+        run: |
+          unprotected=$(grep -rL "staticrypt" --include='*.html' _site || true)
+          if [ -n "$unprotected" ]; then
+            echo "These pages are NOT password-protected:"; echo "$unprotected"; exit 1
+          fi
+          echo "All $(find _site -name '*.html' | wc -l) pages are encrypted."
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

@@ -7,10 +7,13 @@ website:
   site-url: https://faraonelab.github.io/protocols/
   back-to-top-navigation: true
   page-navigation: true
-  search: true
-  
+  # Site search is OFF on purpose: Quarto's search index (search.json) holds the
+  # full text of every page and cannot be password-protected, so publishing it
+  # would expose the whole site to anyone with the URL.
+  search: false
+
   navbar:
-    search: true
+    search: false
     title: false
     logo: images/faraone-logo.jpg
     background: "#FFF"
@@ -21,7 +24,7 @@ website:
 
   sidebar:
     style: "floating"
-    search: true
+    search: false
     collapse-level: 99
     contents:
       - section: "Welcome"
@@ -31,10 +34,16 @@ website:
         contents: 
           - section: "General Procedures"
             contents: content/01-general/*.qmd
-          - section: "Equipment SOP"
-            contents: content/02-equipments/*.qmd
           - section: "Artificial Tick Feeding"
             contents: content/03-artificial-tick-feeding/*.qmd
+          - section: "Tick Pathogen Testing"
+            contents: content/04-dna-extraction/*.qmd
+      - section: "Equipment & Instrument SOPs"
+        contents: content/02-equipments/*.qmd
+      - section: "Lab Management"
+        contents: content/05-lab-management/*.qmd
+      - section: "CTRIC LIMS (SENAITE)"
+        contents: content/06-lims/*.qmd
 
   page-footer: 
     background: "#F6F5F3"
